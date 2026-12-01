@@ -5,6 +5,7 @@
     margin: 0;
 }
 body{
+    zoom: 80%;
     scroll-behavior: smooth;
     overflow-x: hidden!important;
     width: 100%;
