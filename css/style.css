@@ -441,6 +441,9 @@
 }
 
 @media screen and (max-width: 767px) {
+       body{
+        zoom: normal!important;
+    }
         .burger-menu {
         position: fixed;
         right: 0!important;
