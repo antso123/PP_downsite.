@@ -1,0 +1,17 @@
+@import url("../css/compenents/variable.css");
+*{
+    box-sizing: border-box;
+    padding: 0;
+    margin: 0;
+}
+body{
+    scroll-behavior: smooth;
+    overflow-x: hidden!important;
+    width: 100%;
+    height: 100vh;
+    position: relative;
+    background-color: var(--creme);
+}
+a{
+    text-decoration: none;
+}

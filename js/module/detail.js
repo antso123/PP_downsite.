@@ -1,0 +1,136 @@
+async function getDetail() {
+  const id = Number(new URLSearchParams(window.location.search).get("id"));
+  const url = await fetch("../data/apkvision7.json");
+  const resp = await url.json();
+  // console.log(resp);
+  const allGames = resp.games;
+  const jeu = allGames.find((game) => {
+    return game.id === id;
+  });
+  if (!jeu) {
+    document.querySelector(".d-title").textContent = "Introuvable";
+    return;
+  }
+
+  document.querySelector("#d-img").style.backgroundImage =
+    `url("${jeu.thumbnail}")`;
+  document.querySelector("#d-img").style.backgroundRepeat = "no-repeat";
+  document.querySelector("#d-img").style.backgroundSize = "cover";
+  document.querySelector(".d-title").textContent = jeu.title || "Inconnu";
+  document.querySelector(".d-version").textContent = jeu.version || "Inconnu";
+  document.querySelector(".d-edition").textContent = jeu.edition || "Inconnu";
+  document.querySelector(".d-size").textContent =
+    `Emulator : ${jeu.download_size || "Inconnu"}`;
+
+  const sizeZip = jeu.download_links?.find((s) => s.type === "zip");
+  const tailleZip = sizeZip ? sizeZip.size : null;
+  console.log(tailleZip);
+
+  const size7Z = jeu.download_links?.find((s) => s.type === "7z");
+  const taille7Z = size7Z ? size7Z.size : null;
+  console.log(taille7Z);
+
+  const sizeObb = jeu.download_links?.find((s) => s.type === "obb");
+  const tailleObb = sizeObb ? sizeObb.size : null;
+  console.log(tailleObb);
+
+  const sizeOther = jeu.download_links?.find((s) => s.type === "other");
+  const tailleOther = sizeOther ? sizeOther.size : null;
+  console.log(tailleOther);
+
+  const afficheObb = document.querySelector(".d-obb");
+  const downObb = document.querySelector(".download-obb button");
+  const downEmu = document.querySelector(".download-emu button");
+
+  if (tailleObb) {
+    afficheObb.textContent = `Obb & Cache : ${tailleObb}`;
+    afficheObb.style.display = "";
+  } else if (
+    tailleObb === null &&
+    tailleZip === null &&
+    tailleOther === null &&
+    taille7Z
+  ) {
+    afficheObb.textContent = `7z : ${taille7Z}`;
+  } else if (
+    tailleObb === null &&
+    tailleZip &&
+    tailleOther === null &&
+    taille7Z === null
+  ) {
+    afficheObb.textContent = `Zip : ${tailleZip}`;
+  } else if (
+    tailleObb === null &&
+    tailleZip === null &&
+    tailleOther &&
+    taille7Z === null
+  ) {
+    afficheObb.textContent = `ISO : ${tailleOther}`;
+  } else {
+    downEmu.classList.add("active");
+    afficheObb.style.display = "none";
+  }
+
+  document.querySelector(".d-detail").textContent = jeu.description;
+  document.querySelector(".d-value-true").textContent =
+    `Note : ${jeu.rating.value}`;
+  document.querySelector(".d-vote-true").textContent =
+    `Vote : ${jeu.rating.votes}`;
+  document.querySelector(".d-osversion span").textContent =
+    jeu.min_config.os_version;
+  document.querySelector(".d-other span").textContent =
+    jeu.min_config.other_requirements[0];
+
+  const linksObb = jeu.download_links?.filter((item) => item.type === "obb");
+  const linksZip = jeu.download_links?.filter((item) => item.type === "zip");
+  const links7z = jeu.download_links?.filter((item) => item.type === "7z");
+  const linksIso = jeu.download_links?.filter((item) => item.type === "other");
+  const linksObbNull = jeu.obb_missing;
+  const linksZipNull = jeu.has_data_files;
+  const linksApks = jeu.download_links?.find((item) => item.type === "apk");
+
+   if (linksZipNull === true) {
+    downObb.style.display = "block"
+   }else{
+    downObb.style.display = "none"
+   }
+  // console.log(linksObbNull);
+  // console.log(afficheObb);
+
+  downObb.addEventListener("click", (e) => {
+    e.preventDefault();
+    window.location.href =
+      linksObb[0]?.url ||
+      linksZip[0]?.url ||
+      links7z[0]?.url ||
+      linksIso[0]?.url;
+  });
+  downEmu.addEventListener("click", () => {
+    window.location.href = linksApks.url;
+  });
+  console.log(linksObb[0].final_url);
+  console.log(linksApks.final_url);
+}
+getDetail();
+
+const ratio = 0.6;
+const options = {
+  root: null,
+  rootMargin: "0px",
+  threshold: ratio,
+};
+const handleIntersect = function (entries, observer) {
+  entries.forEach((entry) => {
+    if (entry.intersectionRatio > ratio) {
+      entry.target.classList.add("reveal-visible");
+      observer.unobserve(entry.target);
+    }
+  });
+  console.log("handleIntersect");
+};
+
+const observer = new IntersectionObserver(handleIntersect, options);
+const revealElSpect = document.querySelectorAll('[class*="reveal-"], .reveal');
+revealElSpect.forEach((el) => {
+  observer.observe(el);
+});
