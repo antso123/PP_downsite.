@@ -16,6 +16,18 @@
 body{
     overflow-x: hidden!important;
 }
+.box-1 .new.active{
+    font-size: 0.875rem;
+    margin-left: 0px;
+    border-radius: 50px;
+    padding: 10px 14px;
+    color: var(--creme);
+    background: var(--bordeaux);
+    opacity: 1!important;
+}
+.box-1 .new{
+    opacity: 0;
+}
 
 .hidden-box {
     position: fixed;
