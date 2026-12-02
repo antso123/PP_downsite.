@@ -32,6 +32,10 @@ jobs:
           else
             python scripts/update_games_v2.py
           fi
+      - name: Verifier le format du JSON
+        env:
+          JSON_PATH: data/apkvision7.json
+        run: python scripts/update_games_v2.py --check      # echoue (rien n'est commit) si un jeu n'a pas le format de reference
       - name: Enregistrer les changements
         run: |
           git config user.name "github-actions"
