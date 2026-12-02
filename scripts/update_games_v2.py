@@ -2,6 +2,7 @@
 """Mise a jour incrementale du JSON des jeux (apkvision ports).
 - ajoute seulement les NOUVEAUX jeux (catalogue parcouru jusqu'aux jeux deja connus)
 - --recheck : reverifie lentement les liens de telechargement existants
+- --full : accepte pour compatibilite (c'est le mode par defaut)
 Regles de securite : ne jamais reduire le nombre de jeux, ne rien ecrire si trop d'echecs."""
 import argparse, json, os, re, sys, time
 from pathlib import Path
@@ -9,7 +10,7 @@ from urllib.parse import urljoin, urlparse
 import requests
 from bs4 import BeautifulSoup
 
-JSON_PATH = Path(os.environ.get("JSON_PATH", "json/apkvision7.json"))
+JSON_PATH = Path(os.environ.get("JSON_PATH", "data/apkvision7.json"))
 CATALOG = "https://apkvision.org/ports/"
 HEAD = {"Referer": "https://apkvision.org/"}
 session = requests.Session()
@@ -160,7 +161,10 @@ def recheck(data):
     print(f"{n} liens reverifies", flush=True)
 
 def main():
-    ap = argparse.ArgumentParser(); ap.add_argument("--recheck", action="store_true"); a = ap.parse_args()
+    ap = argparse.ArgumentParser()
+    ap.add_argument("--recheck", action="store_true", help="reverifier les liens existants")
+    ap.add_argument("--full", action="store_true", help="mode par defaut (accepte pour compatibilite)")
+    a = ap.parse_args()
     data = json.loads(JSON_PATH.read_text(encoding="utf-8")); old = len(data["games"])
     if a.recheck:
         recheck(data)
