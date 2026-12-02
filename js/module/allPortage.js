@@ -43,6 +43,17 @@ async function getName() {
       im.style.backgroundSize = "cover";
       im.style.position = "relative";
       im.style.overflow = "hidden";
+
+      const newGame = cart.querySelector(".new");
+      const statutnew = jeu.new_game_status;
+      if (statutnew) {
+        newGame.classList.add("active");
+        newGame.textContent = "New";
+        console.log(statutnew);
+        console.log(newGame);
+      } else {
+        newGame.classList.remove("active");
+      }
     });
   }
 
