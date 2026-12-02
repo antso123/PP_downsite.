@@ -28,9 +28,9 @@ jobs:
           JSON_PATH: data/apkvision7.json
         run: |
           if [ "${{ github.event.schedule }}" = "0 4 * * 0" ] || [ "${{ github.event.inputs.recheck }}" = "true" ]; then
-            python script/update_games_v2.py --recheck
+            python scripts/update_games_v2.py --recheck
           else
-            python script/update_games_v2.py
+            python scripts/update_games_v2.py
           fi
       - name: Enregistrer les changements
         run: |
