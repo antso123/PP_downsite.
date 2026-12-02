@@ -418,6 +418,9 @@
 }
 
 @media screen and (max-width: 767px) {
+       body{
+        zoom: normal!important;
+    }
       .burger-menu {
         position: fixed;
         right: 0!important;
@@ -446,7 +449,7 @@
 
     .hidden-box {
         position: fixed;
-        transform: translateX(500px);
+        transform: translateX(800px);
         border-radius: 7px;
         padding: 25px 26px;
         gap: 25px;

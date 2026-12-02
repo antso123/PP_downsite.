@@ -13,6 +13,9 @@
     transform: translateY(0);
     transition: 1.6s cubic-bezier(0.16, 1, 0.3, 1);
 }
+body{
+    overflow-x: hidden!important;
+}
 
 .hidden-box {
     position: fixed;
@@ -429,13 +432,13 @@
 
 }
 
-@media screen and (max-width: 767px) {
+@media screen and (max-width: 575.98px) {
      body{
         zoom: 0!important;
     }
     .burger-menu {
         position: fixed;
-        right: 0!important;
+        right: 50px!important;
         top: 0!important;
         z-index: 999;
     }
