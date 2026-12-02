@@ -25,7 +25,7 @@ jobs:
       - run: pip install requests beautifulsoup4
       - name: Lancer le script
         env:
-          JSON_PATH: data/apkvision4.json
+          JSON_PATH: data/apkvision7.json
         run: |
           if [ "${{ github.event.schedule }}" = "0 4 * * 0" ] || [ "${{ github.event.inputs.recheck }}" = "true" ]; then
             python script/update_games_v2.py --recheck
