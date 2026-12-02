@@ -456,6 +456,7 @@ body{
     letter-spacing: .7;
 }
      body{
+        overflow-x: hidden!important;
         zoom: 0!important;
     }
     .burger-menu {
