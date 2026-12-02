@@ -61,7 +61,8 @@
       "download_size": "151.37 MB",
       "obb_expected": true,
       "obb_missing": true,
-      "has_data_files": false
+      "has_data_files": false,
+      "new_game_status": true
     },
     {
       "thumbnail": "https://apkvision.org/wp-content/uploads/2026/12/resident_evil_6-square.jpg-140x140.png",
@@ -155,7 +156,9 @@
       "download_size": "4.59 MB",
       "obb_expected": false,
       "obb_missing": false,
-      "has_data_files": true
+      "has_data_files": true,
+      "new_game_status": true
+
     },
     {
       "thumbnail": "https://apkvision.org/wp-content/uploads/2026/12/far-cry-3-140x140.jpg",
@@ -238,7 +241,8 @@
       "download_size": "49.9 MB",
       "obb_expected": true,
       "obb_missing": false,
-      "has_data_files": true
+      "has_data_files": true,
+      "new_game_status": true
     },
     {
       "thumbnail": "https://apkvision.org/wp-content/uploads/2026/11/silver-pines-140x140.png",
@@ -295,7 +299,8 @@
       "download_size": "125.58 MB",
       "obb_expected": false,
       "obb_missing": false,
-      "has_data_files": false
+      "has_data_files": false,
+      "new_game_status": true
     },
     {
       "thumbnail": "https://apkvision.org/wp-content/uploads/2026/11/2dd58d30-b4e7-54ce-56fc-01ff706c-140x140.webp",
