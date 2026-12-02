@@ -26,6 +26,10 @@ async function getDetail() {
   const tailleZip = sizeZip ? sizeZip.size : null;
   console.log(tailleZip);
 
+  const sizeRar = jeu.download_links?.find((s) => s.type === "rar");
+  const tailleRar = sizeRar ? sizeRar.size : null;
+  console.log(tailleRar);
+
   const size7Z = jeu.download_links?.find((s) => s.type === "7z");
   const taille7Z = size7Z ? size7Z.size : null;
   console.log(taille7Z);
@@ -43,29 +47,41 @@ async function getDetail() {
   const downEmu = document.querySelector(".download-emu button");
 
   if (tailleObb) {
-    afficheObb.textContent = `Obb & Cache : ${tailleObb}`;
+    afficheObb.textContent = `OBB/CACHE : ${tailleObb}`;
     afficheObb.style.display = "";
   } else if (
     tailleObb === null &&
     tailleZip === null &&
     tailleOther === null &&
-    taille7Z
+    taille7Z &&
+    tailleRar === null
   ) {
-    afficheObb.textContent = `7z : ${taille7Z}`;
+    afficheObb.style.display = "";
+    afficheObb.textContent = `7Z : ${taille7Z}`;
   } else if (
     tailleObb === null &&
     tailleZip &&
     tailleOther === null &&
-    taille7Z === null
+    taille7Z === null &&
+    tailleRar === null
   ) {
-    afficheObb.textContent = `Zip : ${tailleZip}`;
+    afficheObb.textContent = `ZIP : ${tailleZip}`;
   } else if (
     tailleObb === null &&
     tailleZip === null &&
     tailleOther &&
-    taille7Z === null
+    taille7Z === null &&
+    tailleRar === null
   ) {
     afficheObb.textContent = `ISO : ${tailleOther}`;
+  } else if (
+    tailleObb === null &&
+    tailleZip === null &&
+    tailleOther === null &&
+    taille7Z === null &&
+    tailleRar
+  ) {
+    afficheObb.textContent = `RAR : ${tailleRar}`;
   } else {
     downEmu.classList.add("active");
     afficheObb.style.display = "none";
@@ -85,6 +101,7 @@ async function getDetail() {
   const linksZip = jeu.download_links?.filter((item) => item.type === "zip");
   const links7z = jeu.download_links?.filter((item) => item.type === "7z");
   const linksIso = jeu.download_links?.filter((item) => item.type === "other");
+  const linksRar = jeu.download_links?.filter((item) => item.type === "rar");
   const linksObbNull = jeu.obb_missing;
   const linksZipNull = jeu.has_data_files;
   const linksApks = jeu.download_links?.find((item) => item.type === "apk");
@@ -103,7 +120,8 @@ async function getDetail() {
       linksObb[0]?.url ||
       linksZip[0]?.url ||
       links7z[0]?.url ||
-      linksIso[0]?.url;
+      linksIso[0]?.url ||
+      linksRar[0]?.url;
   });
   downEmu.addEventListener("click", () => {
     window.location.href = linksApks.url;
