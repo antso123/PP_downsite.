@@ -445,6 +445,16 @@ body{
 }
 
 @media screen and (max-width: 575.98px) {
+    .box-1 .new.active{
+    font-size: 8px;
+    margin-left: 5px;
+    border-radius: 50px;
+    padding: 5px 6px;
+    color: var(--creme);
+    background: var(--bordeaux);
+    opacity: 1!important;
+    letter-spacing: .7;
+}
      body{
         zoom: 0!important;
     }
