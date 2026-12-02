@@ -40,7 +40,8 @@
           "button": "Download APK v0.1-dev 151.37 MB · Full APK",
           "verified": true,
           "status": 200,
-          "bytes": 158723696
+          "bytes": 158723696,
+          "size": "151.37 MB"
         }
       ],
       "emu_link": "https://dl.apkvision.org/prey/Prey-v0.1-dev-APKVISION.apk",
@@ -59,7 +60,8 @@
       ],
       "download_size": "151.37 MB",
       "obb_expected": true,
-      "obb_missing": true
+      "obb_missing": true,
+      "has_data_files": false
     },
     {
       "thumbnail": "https://apkvision.org/wp-content/uploads/2026/12/resident_evil_6-square.jpg-140x140.png",
@@ -99,7 +101,8 @@
           "button": "Download APK v0.1.14 4.59 MB · Full APK",
           "verified": true,
           "status": 200,
-          "bytes": 4811633
+          "bytes": 4811633,
+          "size": "4.59 MB"
         },
         {
           "label": "Download 7Z · APKVision Server 1 16.8 GB · 7Z",
@@ -109,7 +112,8 @@
           "button": "Download 7Z v0.1.14 16.8 GB 7Z",
           "verified": true,
           "status": 200,
-          "bytes": 18040739807
+          "bytes": 18040739807,
+          "size": "16.8 GB"
         },
         {
           "label": "Download 7Z · APKVision Server 2 16.8 GB · 7Z",
@@ -119,7 +123,8 @@
           "button": "Download 7Z v0.1.14 16.8 GB 7Z",
           "verified": true,
           "status": 200,
-          "bytes": 18040739807
+          "bytes": 18040739807,
+          "size": "16.8 GB"
         }
       ],
       "emu_link": "https://dl.apkvision.org/resident-evil-6/RE6-port-v0.1.14-full-apkvision.apk",
@@ -128,15 +133,13 @@
       "data_links": [
         {
           "type": "7Z",
+          "role": "data",
           "size": "16.8 GB",
+          "bytes": 18040739807,
           "url": "https://dl.apkvision.net/resident-evil-6/RE6-port-apkvision.7z",
-          "verified": true
-        },
-        {
-          "type": "7Z",
-          "size": "16.8 GB",
-          "url": "https://dl2.apkvision.net/resident-evil-6/RE6-port-apkvision.7z",
-          "verified": true
+          "mirror": "https://dl2.apkvision.net/resident-evil-6/RE6-port-apkvision.7z",
+          "verified": true,
+          "label": "Download 7Z · APKVision Server 1 16.8 GB · 7Z"
         }
       ],
       "size_candidates": [
@@ -151,7 +154,8 @@
       ],
       "download_size": "4.59 MB",
       "obb_expected": false,
-      "obb_missing": false
+      "obb_missing": false,
+      "has_data_files": true
     },
     {
       "thumbnail": "https://apkvision.org/wp-content/uploads/2026/12/far-cry-3-140x140.jpg",
@@ -191,7 +195,8 @@
           "button": "Download APK v0.3.8 49.9 MB · Full APK",
           "verified": true,
           "status": 200,
-          "bytes": 52328731
+          "bytes": 52328731,
+          "size": "49.9 MB"
         },
         {
           "label": "Download OBB / Cache · APKVision Server 1 6.83 GB · ZIP",
@@ -201,7 +206,8 @@
           "button": "Download OBB/Cache v0.3.8 6.83 GB OBB",
           "verified": true,
           "status": 200,
-          "bytes": 7328640074
+          "bytes": 7328640074,
+          "size": "6.83 GB"
         }
       ],
       "emu_link": "https://dl.apkvision.org/far-cry-3/Far-Cry-3-Mobile-v0.3.8-APKVISION.apk",
@@ -210,9 +216,13 @@
       "data_links": [
         {
           "type": "ZIP",
+          "role": "obb",
           "size": "6.83 GB",
+          "bytes": 7328640074,
           "url": "https://dl.apkvision.net/far-cry-3/Far_Cry_3-apkvision.zip",
-          "verified": true
+          "mirror": null,
+          "verified": true,
+          "label": "Download OBB / Cache · APKVision Server 1 6.83 GB · ZIP"
         }
       ],
       "size_candidates": [
@@ -227,7 +237,8 @@
       ],
       "download_size": "49.9 MB",
       "obb_expected": true,
-      "obb_missing": false
+      "obb_missing": false,
+      "has_data_files": true
     },
     {
       "thumbnail": "https://apkvision.org/wp-content/uploads/2026/11/silver-pines-140x140.png",
@@ -267,7 +278,8 @@
           "button": "Download APK v1.0 125.58 MB · Full APK",
           "verified": true,
           "status": 200,
-          "bytes": 131676777
+          "bytes": 131676777,
+          "size": "125.58 MB"
         }
       ],
       "emu_link": "https://dl.apkvision.org/silver-pines/Silver-Pines-v1.0-APKVISION.apk",
@@ -282,7 +294,8 @@
       ],
       "download_size": "125.58 MB",
       "obb_expected": false,
-      "obb_missing": false
+      "obb_missing": false,
+      "has_data_files": false
     },
     {
       "thumbnail": "https://apkvision.org/wp-content/uploads/2026/11/2dd58d30-b4e7-54ce-56fc-01ff706c-140x140.webp",
@@ -761,7 +774,7 @@
       "download_size": "18.12 MB",
       "obb_expected": false,
       "obb_missing": false,
-      "has_data_files": false
+      "has_data_files": true
     },
     {
       "thumbnail": "https://apkvision.org/wp-content/uploads/2026/11/call_of_duty_black_ops-square_1-140x140.png",
