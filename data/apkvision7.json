@@ -1,7 +1,695 @@
 {
   "source": "https://apkvision.org/ports/",
-  "total_games": 327,
+  "total_games": 336,
   "games": [
+    {
+      "thumbnail": "https://apkvision.org/wp-content/uploads/2026/12/have-a-nice-death-140x140.jpg",
+      "id": 136205,
+      "title": "Have a Nice Death",
+      "url": "https://apkvision.org/games/action/have-a-nice-death-136205/",
+      "genre": "action",
+      "edition": "Full",
+      "version": "v1.0",
+      "description": "Have a Nice Death is a fast-paced 2D roguelike action platformer where players take control of Death, the overworked CEO of Death Inc. Armed with a deadly",
+      "short_description": "Have a Nice Death is a fast-paced 2D roguelike action platformer where players take control of Death, the overworked CEO of Death Inc. Armed with a deadly",
+      "rating": {
+        "value": 4.03,
+        "votes": 37,
+        "scale": 5
+      },
+      "works_percent": {
+        "votes": 66,
+        "percent": 85
+      },
+      "developer": "Magic Design Studios",
+      "min_config": {
+        "os_version": "Android 5.0",
+        "other_requirements": [
+          "arm64-v8a"
+        ]
+      },
+      "images": [
+        "https://apkvision.org/wp-content/uploads/2026/12/have-a-nice-death-140x140.jpg"
+      ],
+      "download_links": [
+        {
+          "label": "Download APK · APKVision Server 1 125.56 MB · Full · APK",
+          "url": "https://dl.apkvision.org/have-a-nice-death/Have-a-Nice-Death-v1.0-APKVISION.apk",
+          "type": "apk",
+          "file": "APK",
+          "button": "Download APK v1.0 125.56 MB · Full APK",
+          "verified": true,
+          "status": 200,
+          "bytes": 131656602,
+          "size": "125.56 MB"
+        }
+      ],
+      "emu_link": "https://dl.apkvision.org/have-a-nice-death/Have-a-Nice-Death-v1.0-APKVISION.apk",
+      "direct_apk": "https://dl.apkvision.org/have-a-nice-death/Have-a-Nice-Death-v1.0-APKVISION.apk",
+      "obb_link": null,
+      "data_links": [],
+      "size_candidates": [
+        {
+          "text": "Download APK v1.0 125.56 MB · Full APK",
+          "size": "125.56 MB"
+        }
+      ],
+      "download_size": "125.56 MB",
+      "obb_expected": false,
+      "obb_missing": false,
+      "has_data_files": false
+    },
+    {
+      "thumbnail": "https://apkvision.org/wp-content/uploads/2026/12/batman_arkham_asylum_2-square-140x140.png",
+      "id": 136193,
+      "title": "Batman: Arkham City",
+      "url": "https://apkvision.org/games/action/batman-arkham-city-136193/",
+      "genre": "action",
+      "edition": "Full",
+      "version": "v0.1.2",
+      "description": "Batman: Arkham City – Game of the Year Edition is an open-world action-adventure game that puts players in the role of Batman as he explores Arkham City,",
+      "short_description": "Batman: Arkham City – Game of the Year Edition is an open-world action-adventure game that puts players in the role of Batman as he explores Arkham City,",
+      "rating": {
+        "value": 4.34,
+        "votes": 50,
+        "scale": 5
+      },
+      "works_percent": {
+        "votes": 78,
+        "percent": 85
+      },
+      "developer": "Rocksteady Studios",
+      "min_config": {
+        "os_version": "Android 11",
+        "other_requirements": [
+          "arm64-v8a"
+        ]
+      },
+      "images": [
+        "https://apkvision.org/wp-content/uploads/2026/12/batman_arkham_asylum_2-square-140x140.png"
+      ],
+      "download_links": [
+        {
+          "label": "Download APK · APKVision Server 1 52.9 MB · Full · APK",
+          "url": "https://dl.apkvision.org/batman-arkham-city/Batman-Arkham-City-v0.1.2-full-apkvision.apk",
+          "type": "apk",
+          "file": "APK",
+          "button": "Download APK v0.1.2 52.9 MB · Full APK",
+          "verified": true,
+          "status": 200,
+          "bytes": 55467567,
+          "size": "52.9 MB"
+        },
+        {
+          "label": "Download RAR · APKVision Server 1 16.76 GB · RAR",
+          "url": "https://dl.apkvision.net/batman-arkham-city/Batman-Arkham-City-Game-of-the-Year-Edition-apkvision.rar",
+          "type": "rar",
+          "file": "RAR",
+          "button": "Download RAR v0.1.2 16.76 GB RAR",
+          "verified": true,
+          "status": 200,
+          "bytes": 17998416872,
+          "size": "16.76 GB"
+        },
+        {
+          "label": "Download RAR · APKVision Server 2 16.76 GB · RAR",
+          "url": "https://dl2.apkvision.net/batman-arkham-city/Batman-Arkham-City-Game-of-the-Year-Edition-apkvision.rar",
+          "type": "rar",
+          "file": "RAR",
+          "button": "Download RAR v0.1.2 16.76 GB RAR",
+          "verified": true,
+          "status": 200,
+          "bytes": 17998416872,
+          "size": "16.76 GB"
+        }
+      ],
+      "emu_link": "https://dl.apkvision.org/batman-arkham-city/Batman-Arkham-City-v0.1.2-full-apkvision.apk",
+      "direct_apk": "https://dl.apkvision.org/batman-arkham-city/Batman-Arkham-City-v0.1.2-full-apkvision.apk",
+      "obb_link": null,
+      "data_links": [
+        {
+          "type": "RAR",
+          "role": "data",
+          "size": "16.76 GB",
+          "bytes": 17998416872,
+          "url": "https://dl.apkvision.net/batman-arkham-city/Batman-Arkham-City-Game-of-the-Year-Edition-apkvision.rar",
+          "mirror": "https://dl2.apkvision.net/batman-arkham-city/Batman-Arkham-City-Game-of-the-Year-Edition-apkvision.rar",
+          "verified": true,
+          "label": "Download RAR · APKVision Server 1 16.76 GB · RAR"
+        }
+      ],
+      "size_candidates": [
+        {
+          "text": "Download APK v0.1.2 52.9 MB · Full APK",
+          "size": "52.9 MB"
+        },
+        {
+          "text": "Download RAR v0.1.2 16.76 GB RAR",
+          "size": "16.76 GB"
+        }
+      ],
+      "download_size": "52.9 MB",
+      "obb_expected": false,
+      "obb_missing": false,
+      "has_data_files": true
+    },
+    {
+      "thumbnail": "https://apkvision.org/wp-content/uploads/2026/12/apps-1-140x140.jpg",
+      "id": 136190,
+      "title": "Crysis 2 – Maximum Edition",
+      "url": "https://apkvision.org/games/action/crysis-2-maximum-edition-136190/",
+      "genre": "action",
+      "edition": "Full",
+      "version": "v1.0.20",
+      "description": "Crysis 2 – Maximum Edition is a first-person sci-fi shooter set in a devastated New York City, where an alien invasion has brought humanity to the brink",
+      "short_description": "Crysis 2 – Maximum Edition is a first-person sci-fi shooter set in a devastated New York City, where an alien invasion has brought humanity to the brink",
+      "rating": {
+        "value": 4.35,
+        "votes": 89,
+        "scale": 5
+      },
+      "works_percent": {
+        "votes": 56,
+        "percent": 79
+      },
+      "developer": "Crytek Studios",
+      "min_config": {
+        "os_version": "Android 10",
+        "other_requirements": [
+          "arm64-v8a"
+        ]
+      },
+      "images": [
+        "https://apkvision.org/wp-content/uploads/2026/12/apps-1-140x140.jpg"
+      ],
+      "download_links": [
+        {
+          "label": "Download APK · APKVision Server 1 97.84 MB · Full · APK",
+          "url": "https://dl.apkvision.org/crysis-2-maximum-edition/Crysis-2-M-Edition-v1.0.20-full-apkvision.apk",
+          "type": "apk",
+          "file": "APK",
+          "button": "Download APK v1.0.20 97.84 MB · Full APK",
+          "verified": true,
+          "status": 200,
+          "bytes": 102587943,
+          "size": "97.84 MB"
+        },
+        {
+          "label": "Download 7Z · APKVision Server 1 8.1 GB · 7Z",
+          "url": "https://dl.apkvision.net/crysis-2-maximum-edition/Crysis2-apkvision.7z",
+          "type": "7z",
+          "file": "7Z",
+          "button": "Download 7Z v1.0.20 8.1 GB 7Z",
+          "verified": true,
+          "status": 200,
+          "bytes": 8694181090,
+          "size": "8.1 GB"
+        },
+        {
+          "label": "Download 7Z · APKVision Server 2 8.1 GB · 7Z",
+          "url": "https://dl2.apkvision.net/crysis-2-maximum-edition/Crysis2-apkvision.7z",
+          "type": "7z",
+          "file": "7Z",
+          "button": "Download 7Z v1.0.20 8.1 GB 7Z",
+          "verified": true,
+          "status": 200,
+          "bytes": 8694181090,
+          "size": "8.1 GB"
+        }
+      ],
+      "emu_link": "https://dl.apkvision.org/crysis-2-maximum-edition/Crysis-2-M-Edition-v1.0.20-full-apkvision.apk",
+      "direct_apk": "https://dl.apkvision.org/crysis-2-maximum-edition/Crysis-2-M-Edition-v1.0.20-full-apkvision.apk",
+      "obb_link": null,
+      "data_links": [
+        {
+          "type": "7Z",
+          "role": "data",
+          "size": "8.1 GB",
+          "bytes": 8694181090,
+          "url": "https://dl.apkvision.net/crysis-2-maximum-edition/Crysis2-apkvision.7z",
+          "mirror": "https://dl2.apkvision.net/crysis-2-maximum-edition/Crysis2-apkvision.7z",
+          "verified": true,
+          "label": "Download 7Z · APKVision Server 1 8.1 GB · 7Z"
+        }
+      ],
+      "size_candidates": [
+        {
+          "text": "Download APK v1.0.20 97.84 MB · Full APK",
+          "size": "97.84 MB"
+        },
+        {
+          "text": "Download 7Z v1.0.20 8.1 GB 7Z",
+          "size": "8.1 GB"
+        }
+      ],
+      "download_size": "97.84 MB",
+      "obb_expected": false,
+      "obb_missing": false,
+      "has_data_files": true
+    },
+    {
+      "thumbnail": "https://apkvision.org/wp-content/uploads/2026/12/291018fa9418536fc12c4446a905245d2a1492131f1ccafb-140x140.webp",
+      "id": 136188,
+      "title": "Until Then",
+      "url": "https://apkvision.org/games/until-then-136188/",
+      "genre": null,
+      "edition": "Full",
+      "version": "v1.0.0",
+      "description": "Until Then is a narrative adventure game that follows the life of Mark Borja, a high school student living in a world still recovering from a devastating",
+      "short_description": "Until Then is a narrative adventure game that follows the life of Mark Borja, a high school student living in a world still recovering from a devastating",
+      "rating": {
+        "value": 4.33,
+        "votes": 54,
+        "scale": 5
+      },
+      "works_percent": {
+        "votes": 69,
+        "percent": 77
+      },
+      "developer": "Polychroma Games",
+      "min_config": {
+        "os_version": "Android 5",
+        "other_requirements": [
+          "arm64-v8a"
+        ]
+      },
+      "images": [
+        "https://apkvision.org/wp-content/uploads/2026/12/291018fa9418536fc12c4446a905245d2a1492131f1ccafb-140x140.webp"
+      ],
+      "download_links": [
+        {
+          "label": "Download APK · APKVision Server 1 3.28 GB · Full · APK",
+          "url": "https://dl.apkvision.org/until-then/Until-Then-v1.0.0-full-apkvision.apk",
+          "type": "apk",
+          "file": "APK",
+          "button": "Download APK v1.0.0 3.28 GB · Full APK",
+          "verified": true,
+          "status": 200,
+          "bytes": 3523559455,
+          "size": "3.28 GB"
+        }
+      ],
+      "emu_link": "https://dl.apkvision.org/until-then/Until-Then-v1.0.0-full-apkvision.apk",
+      "direct_apk": "https://dl.apkvision.org/until-then/Until-Then-v1.0.0-full-apkvision.apk",
+      "obb_link": null,
+      "data_links": [],
+      "size_candidates": [
+        {
+          "text": "Download APK v1.0.0 3.28 GB · Full APK",
+          "size": "3.28 GB"
+        }
+      ],
+      "download_size": "3.28 GB",
+      "obb_expected": false,
+      "obb_missing": false,
+      "has_data_files": false
+    },
+    {
+      "thumbnail": "https://apkvision.org/wp-content/uploads/2026/12/call_of_duty_black_ops_3-square-140x140.jpg",
+      "id": 136179,
+      "title": "Call of Duty: Black Ops 3",
+      "url": "https://apkvision.org/games/action/call-of-duty-black-ops-3-136179/",
+      "genre": "action",
+      "edition": "Full",
+      "version": "v0.1.3 (96cfee3)",
+      "description": "Call of Duty: Black Ops 3 is a military science fiction first-person shooter set in a dark, technologically advanced future where cybernetics and",
+      "short_description": "Call of Duty: Black Ops 3 is a military science fiction first-person shooter set in a dark, technologically advanced future where cybernetics and",
+      "rating": {
+        "value": 4.26,
+        "votes": 61,
+        "scale": 5
+      },
+      "works_percent": {
+        "votes": 197,
+        "percent": 81
+      },
+      "developer": "Treyarch",
+      "min_config": {
+        "os_version": "Android 8",
+        "other_requirements": [
+          "arm64-v8a"
+        ]
+      },
+      "images": [
+        "https://apkvision.org/wp-content/uploads/2026/12/call_of_duty_black_ops_3-square-140x140.jpg"
+      ],
+      "download_links": [
+        {
+          "label": "Download APK · APKVision Server 1 14.36 MB · Full · APK",
+          "url": "https://dl.apkvision.org/call-of-duty-black-ops-3/BO3-Port-v0.1.3-96cfee3-full-apkvision.apk",
+          "type": "apk",
+          "file": "APK",
+          "button": "Download APK v0.1.3 (96cfee3) 14.36 MB · Full APK",
+          "verified": true,
+          "status": 200,
+          "bytes": 15054149,
+          "size": "14.36 MB"
+        },
+        {
+          "label": "Download 7Z · APKVision Server 1 9.58 GB · 7Z",
+          "url": "https://dl.apkvision.net/call-of-duty-black-ops-3/Call-of-Duty-Black-Ops-3-apkvision.7z",
+          "type": "7z",
+          "file": "7Z",
+          "button": "Download 7Z v0.1.3 (96cfee3) 9.58 GB 7Z",
+          "verified": true,
+          "status": 200,
+          "bytes": 10283631997,
+          "size": "9.58 GB"
+        },
+        {
+          "label": "Download 7Z · APKVision Server 2 9.58 GB · 7Z",
+          "url": "https://dl2.apkvision.net/call-of-duty-black-ops-3/Call-of-Duty-Black-Ops-3-apkvision.7z",
+          "type": "7z",
+          "file": "7Z",
+          "button": "Download 7Z v0.1.3 (96cfee3) 9.58 GB 7Z",
+          "verified": true,
+          "status": 200,
+          "bytes": 10283631997,
+          "size": "9.58 GB"
+        }
+      ],
+      "emu_link": "https://dl.apkvision.org/call-of-duty-black-ops-3/BO3-Port-v0.1.3-96cfee3-full-apkvision.apk",
+      "direct_apk": "https://dl.apkvision.org/call-of-duty-black-ops-3/BO3-Port-v0.1.3-96cfee3-full-apkvision.apk",
+      "obb_link": null,
+      "data_links": [
+        {
+          "type": "7Z",
+          "role": "data",
+          "size": "9.58 GB",
+          "bytes": 10283631997,
+          "url": "https://dl.apkvision.net/call-of-duty-black-ops-3/Call-of-Duty-Black-Ops-3-apkvision.7z",
+          "mirror": "https://dl2.apkvision.net/call-of-duty-black-ops-3/Call-of-Duty-Black-Ops-3-apkvision.7z",
+          "verified": true,
+          "label": "Download 7Z · APKVision Server 1 9.58 GB · 7Z"
+        }
+      ],
+      "size_candidates": [
+        {
+          "text": "Download APK v0.1.3 (96cfee3) 14.36 MB · Full APK",
+          "size": "14.36 MB"
+        },
+        {
+          "text": "Download 7Z v0.1.3 (96cfee3) 9.58 GB 7Z",
+          "size": "9.58 GB"
+        }
+      ],
+      "download_size": "14.36 MB",
+      "obb_expected": false,
+      "obb_missing": false,
+      "has_data_files": true
+    },
+    {
+      "thumbnail": "https://apkvision.org/wp-content/uploads/2026/12/call_of_duty_ghosts-square_1-140x140.jpg",
+      "id": 136183,
+      "title": "Call of Duty: Ghosts",
+      "url": "https://apkvision.org/games/action/call-of-duty-ghosts-136183/",
+      "genre": "action",
+      "edition": "Full",
+      "version": "v0.1.0 (3eb6a81)",
+      "description": "Call of Duty: Ghosts is a first-person military shooter that takes place in a world dramatically reshaped by a devastating global event. Set ten years",
+      "short_description": "Call of Duty: Ghosts is a first-person military shooter that takes place in a world dramatically reshaped by a devastating global event. Set ten years",
+      "rating": {
+        "value": 4.54,
+        "votes": 52,
+        "scale": 5
+      },
+      "works_percent": {
+        "votes": 100,
+        "percent": 88
+      },
+      "developer": "Activision Publishing",
+      "min_config": {
+        "os_version": "Android 8",
+        "other_requirements": [
+          "arm64-v8a"
+        ]
+      },
+      "images": [
+        "https://apkvision.org/wp-content/uploads/2026/12/call_of_duty_ghosts-square_1-140x140.jpg"
+      ],
+      "download_links": [
+        {
+          "label": "Download APK · APKVision Server 1 14.37 MB · Full · APK",
+          "url": "https://dl.apkvision.org/call-of-duty-ghosts/Ghosts-Port-v0.1.0-3eb6a81-full-apkvision.apk",
+          "type": "apk",
+          "file": "APK",
+          "button": "Download APK v0.1.0 (3eb6a81) 14.37 MB · Full APK",
+          "verified": true,
+          "status": 200,
+          "bytes": 15070545,
+          "size": "14.37 MB"
+        },
+        {
+          "label": "Download 7Z · APKVision Server 1 15.7 GB · 7Z",
+          "url": "https://dl.apkvision.net/call-of-duty-ghosts/Call-of-Duty-Ghosts-apkvision.7z",
+          "type": "7z",
+          "file": "7Z",
+          "button": "Download 7Z v0.1.0 (3eb6a81) 15.7 GB 7Z",
+          "verified": true,
+          "status": 200,
+          "bytes": 16853991732,
+          "size": "15.7 GB"
+        },
+        {
+          "label": "Download 7Z · APKVision Server 2 15.7 GB · 7Z",
+          "url": "https://dl2.apkvision.net/call-of-duty-ghosts/Call-of-Duty-Ghosts-apkvision.7z",
+          "type": "7z",
+          "file": "7Z",
+          "button": "Download 7Z v0.1.0 (3eb6a81) 15.7 GB 7Z",
+          "verified": true,
+          "status": 200,
+          "bytes": 16853991732,
+          "size": "15.7 GB"
+        }
+      ],
+      "emu_link": "https://dl.apkvision.org/call-of-duty-ghosts/Ghosts-Port-v0.1.0-3eb6a81-full-apkvision.apk",
+      "direct_apk": "https://dl.apkvision.org/call-of-duty-ghosts/Ghosts-Port-v0.1.0-3eb6a81-full-apkvision.apk",
+      "obb_link": null,
+      "data_links": [
+        {
+          "type": "7Z",
+          "role": "data",
+          "size": "15.7 GB",
+          "bytes": 16853991732,
+          "url": "https://dl.apkvision.net/call-of-duty-ghosts/Call-of-Duty-Ghosts-apkvision.7z",
+          "mirror": "https://dl2.apkvision.net/call-of-duty-ghosts/Call-of-Duty-Ghosts-apkvision.7z",
+          "verified": true,
+          "label": "Download 7Z · APKVision Server 1 15.7 GB · 7Z"
+        }
+      ],
+      "size_candidates": [
+        {
+          "text": "Download APK v0.1.0 (3eb6a81) 14.37 MB · Full APK",
+          "size": "14.37 MB"
+        },
+        {
+          "text": "Download 7Z v0.1.0 (3eb6a81) 15.7 GB 7Z",
+          "size": "15.7 GB"
+        }
+      ],
+      "download_size": "14.37 MB",
+      "obb_expected": false,
+      "obb_missing": false,
+      "has_data_files": true
+    },
+    {
+      "thumbnail": "https://apkvision.org/wp-content/uploads/2026/12/call_of_duty_world_at_war-square-140x140.jpg",
+      "id": 136181,
+      "title": "Call of Duty: World at War",
+      "url": "https://apkvision.org/games/action/call-of-duty-world-at-war-136181/",
+      "genre": "action",
+      "edition": "Full",
+      "version": "v0.1.2 (679ea3d)",
+      "description": "Call of Duty: World at War is a first-person shooter set during the brutal battles of World War II, offering a gritty and uncompromising portrayal of the",
+      "short_description": "Call of Duty: World at War is a first-person shooter set during the brutal battles of World War II, offering a gritty and uncompromising portrayal of the",
+      "rating": {
+        "value": 4.59,
+        "votes": 68,
+        "scale": 5
+      },
+      "works_percent": {
+        "votes": 117,
+        "percent": 78
+      },
+      "developer": "Activision Publishing",
+      "min_config": {
+        "os_version": "Android 8",
+        "other_requirements": [
+          "arm64-v8a"
+        ]
+      },
+      "images": [
+        "https://apkvision.org/wp-content/uploads/2026/12/call_of_duty_world_at_war-square-140x140.jpg"
+      ],
+      "download_links": [
+        {
+          "label": "Download APK · APKVision Server 1 14.31 MB · Full · APK",
+          "url": "https://dl.apkvision.org/call-of-duty-world-at-war/WaW-Port-v0.1.2-679ea3d-full-apkvision.apk",
+          "type": "apk",
+          "file": "APK",
+          "button": "Download APK v0.1.2 (679ea3d) 14.31 MB · Full APK",
+          "verified": true,
+          "status": 200,
+          "bytes": 15008990,
+          "size": "14.31 MB"
+        },
+        {
+          "label": "Download ISO · APKVision Server 1 7.3 GB · ISO",
+          "url": "https://dl.apkvision.net/call-of-duty-world-at-war/Call-of-Duty-World-at-War-apkvision.iso",
+          "type": "other",
+          "file": "OTHER",
+          "button": "Download ISO v0.1.2 (679ea3d) 7.3 GB ISO",
+          "verified": true,
+          "status": 200,
+          "bytes": 7835492352,
+          "size": "7.3 GB"
+        },
+        {
+          "label": "Download ISO · APKVision Server 2 7.3 GB · ISO",
+          "url": "https://dl2.apkvision.net/call-of-duty-world-at-war/Call-of-Duty-World-at-War-apkvision.iso",
+          "type": "other",
+          "file": "OTHER",
+          "button": "Download ISO v0.1.2 (679ea3d) 7.3 GB ISO",
+          "verified": true,
+          "status": 200,
+          "bytes": 7835492352,
+          "size": "7.3 GB"
+        }
+      ],
+      "emu_link": "https://dl.apkvision.org/call-of-duty-world-at-war/WaW-Port-v0.1.2-679ea3d-full-apkvision.apk",
+      "direct_apk": "https://dl.apkvision.org/call-of-duty-world-at-war/WaW-Port-v0.1.2-679ea3d-full-apkvision.apk",
+      "obb_link": null,
+      "data_links": [],
+      "size_candidates": [
+        {
+          "text": "Download APK v0.1.2 (679ea3d) 14.31 MB · Full APK",
+          "size": "14.31 MB"
+        },
+        {
+          "text": "Download ISO v0.1.2 (679ea3d) 7.3 GB ISO",
+          "size": "7.3 GB"
+        }
+      ],
+      "download_size": "14.31 MB",
+      "obb_expected": false,
+      "obb_missing": false,
+      "has_data_files": false
+    },
+    {
+      "thumbnail": "https://apkvision.org/wp-content/uploads/2026/12/the-murder-of-sonic-the-hedgehog-140x140.jpg",
+      "id": 136200,
+      "title": "The Murder of Sonic the Hedgehog",
+      "url": "https://apkvision.org/games/casual/the-murder-of-sonic-the-hedgehog-136200/",
+      "genre": "casual",
+      "edition": "Full",
+      "version": "v1.1",
+      "description": "The Murder of Sonic the Hedgehog is a mystery visual novel featuring Sonic and his friends in an unusual detective adventure. During Amy Rose's birthday",
+      "short_description": "The Murder of Sonic the Hedgehog is a mystery visual novel featuring Sonic and his friends in an unusual detective adventure. During Amy Rose's birthday",
+      "rating": {
+        "value": 3.67,
+        "votes": 12,
+        "scale": 5
+      },
+      "works_percent": {
+        "votes": 7,
+        "percent": 71
+      },
+      "developer": "SEGA",
+      "min_config": {
+        "os_version": "Android 5.0",
+        "other_requirements": [
+          "arm64-v8a",
+          "armeabi-v7a"
+        ]
+      },
+      "images": [
+        "https://apkvision.org/wp-content/uploads/2026/12/the-murder-of-sonic-the-hedgehog-140x140.jpg"
+      ],
+      "download_links": [
+        {
+          "label": "Download APK · APKVision Server 1 337.65 MB · Full · APK",
+          "url": "https://dl.apkvision.org/the-murder-of-sonic-the-hedgehog/The-Murder-of-Sonic-The-Hedgehog-v1.1-APKVISION.apk",
+          "type": "apk",
+          "file": "APK",
+          "button": "Download APK v1.1 337.65 MB · Full APK",
+          "verified": true,
+          "status": 200,
+          "bytes": 354049130,
+          "size": "337.65 MB"
+        }
+      ],
+      "emu_link": "https://dl.apkvision.org/the-murder-of-sonic-the-hedgehog/The-Murder-of-Sonic-The-Hedgehog-v1.1-APKVISION.apk",
+      "direct_apk": "https://dl.apkvision.org/the-murder-of-sonic-the-hedgehog/The-Murder-of-Sonic-The-Hedgehog-v1.1-APKVISION.apk",
+      "obb_link": null,
+      "data_links": [],
+      "size_candidates": [
+        {
+          "text": "Download APK v1.1 337.65 MB · Full APK",
+          "size": "337.65 MB"
+        }
+      ],
+      "download_size": "337.65 MB",
+      "obb_expected": false,
+      "obb_missing": false,
+      "has_data_files": false
+    },
+    {
+      "thumbnail": "https://apkvision.org/wp-content/uploads/2026/12/lul-inc-140x140.png",
+      "id": 136198,
+      "title": "LUL inc.",
+      "url": "https://apkvision.org/games/casual/lul-inc-136198/",
+      "genre": "casual",
+      "edition": "Full",
+      "version": "v1.1",
+      "description": "LUL inc. is a fast-paced arcade game featuring 36 unique microgames that challenge your reflexes, timing, and creativity. Jump between different gameplay",
+      "short_description": "LUL inc. is a fast-paced arcade game featuring 36 unique microgames that challenge your reflexes, timing, and creativity. Jump between different gameplay",
+      "rating": {
+        "value": 3.4,
+        "votes": 5,
+        "scale": 5
+      },
+      "works_percent": {
+        "votes": 8,
+        "percent": 63
+      },
+      "developer": "Alexander Lahti",
+      "min_config": {
+        "os_version": "Android 5.0",
+        "other_requirements": [
+          "arm64-v8a"
+        ]
+      },
+      "images": [
+        "https://apkvision.org/wp-content/uploads/2026/12/lul-inc-140x140.png"
+      ],
+      "download_links": [
+        {
+          "label": "Download APK · APKVision Server 1 145.24 MB · Full · APK",
+          "url": "https://dl.apkvision.org/lul-inc/LUL-Inc-v1.1-APKVISION.apk",
+          "type": "apk",
+          "file": "APK",
+          "button": "Download APK v1.1 145.24 MB · Full APK",
+          "verified": true,
+          "status": 200,
+          "bytes": 152294518,
+          "size": "145.24 MB"
+        }
+      ],
+      "emu_link": "https://dl.apkvision.org/lul-inc/LUL-Inc-v1.1-APKVISION.apk",
+      "direct_apk": "https://dl.apkvision.org/lul-inc/LUL-Inc-v1.1-APKVISION.apk",
+      "obb_link": null,
+      "data_links": [],
+      "size_candidates": [
+        {
+          "text": "Download APK v1.1 145.24 MB · Full APK",
+          "size": "145.24 MB"
+        }
+      ],
+      "download_size": "145.24 MB",
+      "obb_expected": false,
+      "obb_missing": false,
+      "has_data_files": false
+    },
     {
       "thumbnail": "https://apkvision.org/wp-content/uploads/2026/12/prey-140x140.webp",
       "id": 136177,
@@ -158,7 +846,6 @@
       "obb_missing": false,
       "has_data_files": true,
       "new_game_status": true
-
     },
     {
       "thumbnail": "https://apkvision.org/wp-content/uploads/2026/12/far-cry-3-140x140.jpg",
