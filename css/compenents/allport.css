@@ -444,7 +444,7 @@ body{
 
 }
 
-@media screen and (max-width: 575.98px) {
+@media screen and (max-width: 480px) {
     .box-1 .new.active{
     font-size: 8px;
     margin-left: 5px;
@@ -461,7 +461,7 @@ body{
     }
     .burger-menu {
         position: fixed;
-        right: 50px!important;
+        right: 10px!important;
         top: 0!important;
         z-index: 999;
     }
@@ -597,16 +597,16 @@ body{
     }
 
     .grid-box {
-        grid-template-columns: repeat(4, 100px);
+        grid-template-columns: repeat(4, auto);
     }
 
     .grid-box-2 {
-        grid-template-columns: repeat(4, 100px);
+        grid-template-columns: repeat(4, auto);
     }
 
     .grid-box .box-1 {
-        padding: 10px 10px 0px 40px;
-        margin-left: 20px;
+        padding: 10px auto;
+        margin: 30px auto;
     }
 
     .grid-box-2 .box-1 {
