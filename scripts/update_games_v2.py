@@ -2,6 +2,7 @@
 """Mise a jour incrementale du JSON des jeux (apkvision ports).
 - ajoute seulement les NOUVEAUX jeux (catalogue parcouru jusqu'aux jeux deja connus)
 - --recheck : reverifie lentement les liens de telechargement existants
+- liens : TOUS les fichiers (apk, xapk, obb/cache, pkg, dll, zip, 7z, rar, iso, exe, ipa...) ; --links reconstruit ceux des jeux sans links_ok
 - captures d'ecran : 1 a 4 images du carrousel "Screenshots" dans "images" + "shots_ok": true
   (nouveaux jeux : automatique ; anciens jeux sans shots_ok : rattrapes par --full ou --shots)
 Regles de securite : ne jamais reduire le nombre de jeux, ne rien ecrire si trop d'echecs."""
@@ -140,53 +141,120 @@ def parse_fiche(html, base):
             btns.append((u, txt))
     return out, btns
 
+# ------------------------------------------------------------------- LIENS (types: apk, xapk, obb/cache, pkg, dll, zip, 7z, rar, iso, exe, ipa... : tout)
+def ext_of(url):
+    m = re.search(r"\.([A-Za-z0-9]{1,6})$", urlparse(url).path)
+    return m.group(1).upper() if m else None
+
 def ftype(label, url=""):
-    m = re.search(r"[·\s]([A-Za-z0-9]{2,4})\s*$", label.strip())
-    t = m.group(1).upper() if m else ""
-    if t not in {"APK", "XAPK", "OBB", "ZIP", "7Z", "RAR"}:
-        m = re.search(r"\.(apk|xapk|obb|zip|7z|rar)(\?|$)", url, re.I); t = m.group(1).upper() if m else "OTHER"
-    return t
+    """type du fichier : extension de l'URL (fiable) sinon dernier mot du libelle (ex. '... GB · DLL')."""
+    e = ext_of(url)
+    if e: return e
+    m = re.search(r"[·\s]([A-Za-z0-9]{2,5})\s*$", (label or "").strip())
+    return m.group(1).upper() if m else "OTHER"
+
+def file_size(text):
+    m = SIZE.search(text or ""); return m.group(0) if m else None
+
+def fiche_buttons(html, base):
+    """boutons Download de la fiche -> [(url page /download/, texte)]"""
+    btns = []
+    for a in BeautifulSoup(html, "html.parser").find_all("a", href=True):
+        u = urljoin(base, a["href"]); txt = a.get_text(" ", strip=True)
+        if re.search(r"/download/[^/]+/?$", urlparse(u).path) and re.search(r"download", txt, re.I) and u not in [b[0] for b in btns]:
+            btns.append((u, txt))
+    return btns
 
 def download_files(btns):
-    """boutons de la fiche -> pages /download/ -> liens dl.apkvision (serveur 1 en premier)"""
-    links = []
+    """pages /download/ -> TOUS les liens dl.apkvision (serveurs 1 et 2). -> (liens, toutes_les_pages_lues)"""
+    links, seen, ok = [], set(), True
     for u, txt in btns:
         time.sleep(PAUSE); h = get(u)
-        if not h: continue
+        if not h: ok = False; continue
         h = h.replace("\\/", "/").replace("&amp;", "&"); found = {}
         for a in BeautifulSoup(h, "html.parser").find_all("a", href=True):
             hu = urljoin(u, a["href"])
             if DL.match(hu): found[hu] = a.get_text(" ", strip=True)
         for hu in DL.findall(h): found.setdefault(hu.rstrip(".,;"), "")
-        btn_kind = "OBB" if re.search(r"obb|cache", txt, re.I) else None
+        is_obb = bool(re.search(r"obb|cache", txt, re.I))
         for hu, lab in found.items():
-            full = lab or txt
-            t = ftype(full, hu)
-            links.append({"label": full, "url": hu, "type": "obb" if (btn_kind and t in ("OBB", "ZIP", "RAR", "7Z", "OTHER")) else t.lower(),
-                          "file": t, "button": txt, **check(hu)})
-    return links
+            if hu in seen: continue
+            seen.add(hu); full = lab or txt; t = ftype(full, hu)
+            links.append({"label": full, "url": hu, "type": "obb" if is_obb and t not in ("APK", "XAPK") else t.lower(),
+                          "file": t, "button": txt, **check(hu), "size": file_size(full) or file_size(txt)})
+    return links, ok
+
+def size_info(g, btns):
+    sc = []
+    for u, txt in btns:
+        s = file_size(txt)
+        if s: sc.append({"text-obb": txt, "size-obb": s} if re.search(r"obb|cache", txt, re.I) else {"text": txt, "size": s})
+    g["size_candidates"] = sc
+    g["download_size"] = next((s["size"] for s in sc if "size" in s), None)
+    g["obb_expected"] = any("text-obb" in s for s in sc)
+
+def _key(u):
+    p = urlparse(u); return (re.sub(r"^dl2?\.", "", p.netloc.lower()), p.path)
+def _rank(l): return (0 if l.get("verified") else 1, 1 if urlparse(l["url"]).netloc.lower().startswith("dl2.") else 0)
+
+def derive(g):
+    """champs derives des download_links : emu_link, obb_link, data_links (TOUT sauf apk/xapk, serveur 2 en 'mirror'), flags."""
+    links = g.get("download_links") or []
+    for l in links:
+        if not l.get("file") or l["file"] == "OTHER": l["file"] = ftype(l.get("label", ""), l["url"])
+        if l.get("type") in (None, "other"):
+            l["type"] = "obb" if (re.search(r"obb|cache", (l.get("button", "") + " " + l.get("label", "")), re.I) and l["file"] not in ("APK", "XAPK")) else l["file"].lower()
+    apk = next(iter(sorted([l for l in links if l["file"] in ("APK", "XAPK") and l.get("verified")], key=_rank)), None)
+    groups = {}
+    for l in links:
+        if l["file"] not in ("APK", "XAPK"): groups.setdefault(_key(l["url"]), []).append(l)
+    data = []
+    for ms in groups.values():
+        ms = sorted(ms, key=_rank); p = ms[0]
+        data.append({"type": p["file"], "role": "obb" if any(x["type"] == "obb" for x in ms) else "data", "size": p.get("size"),
+                     "bytes": p.get("bytes"), "url": p["url"], "mirror": ms[1]["url"] if len(ms) > 1 else None,
+                     "verified": any(x.get("verified") for x in ms), "label": p.get("label")})
+    obb = next((d for d in data if d["role"] == "obb" and d["verified"]), None)
+    g["emu_link"] = apk["url"] if apk else None; g["direct_apk"] = g["emu_link"]
+    g["obb_link"] = obb["url"] if obb else None
+    g["data_links"] = data; g["has_data_files"] = bool(data)
+    g["obb_missing"] = bool(g.get("obb_expected") and not g["obb_link"])
+
+def tail_fields(g):
+    for k in ("shots_ok", "links_ok", "new_game_status"):       # ces champs restent a la fin, dans cet ordre
+        if k in g: g[k] = g.pop(k)
+
+def refresh_links(g, html=None):
+    """relit la fiche + pages /download/ et reconstruit TOUS les liens. Ne reduit jamais les liens en cas d'echec reseau.
+    -> True si tout est a jour."""
+    html = html or get(g["url"])
+    if not html: return False
+    btns = fiche_buttons(html, g["url"]); time.sleep(PAUSE)
+    links, ok = download_files(btns)
+    if links and (ok or not g.get("download_links")):
+        g["download_links"] = links; size_info(g, btns)
+    g.setdefault("download_links", []); g.setdefault("size_candidates", []); g.setdefault("download_size", None); g.setdefault("obb_expected", False)
+    derive(g); g["links_ok"] = bool(ok and links); tail_fields(g)
+    return g["links_ok"]
 
 def build_game(base_game):
     g = dict(base_game); html = get(g["url"])
     if not html: return None
     det, btns = parse_fiche(html, g["url"]); g.update(det)
     shots, found = extract_shots(html); g["images"] = shots or ([g["thumbnail"]] if g.get("thumbnail") else []); g["shots_ok"] = found
-    time.sleep(PAUSE); links = download_files(btns); g["download_links"] = links
-    apk = next((l for l in links if l["verified"] and l["type"] in ("apk", "xapk")), None)
-    obb = next((l for l in links if l["verified"] and l["type"] == "obb"), None)
-    data = [l for l in links if l["type"] in ("obb", "zip", "7z", "rar")]
-    g["emu_link"] = apk["url"] if apk else None; g["direct_apk"] = g["emu_link"]
-    g["obb_link"] = obb["url"] if obb else None
-    g["data_links"] = [{"type": l["file"], "size": (SIZE.search(l["button"]) or [None])[0], "url": l["url"], "verified": l["verified"]} for l in data]
-    sc = []
-    for u, txt in btns:
-        m = SIZE.search(txt)
-        if m: sc.append({"text-obb": txt, "size-obb": m.group(0)} if re.search(r"obb|cache", txt, re.I) else {"text": txt, "size": m.group(0)})
-    g["size_candidates"] = sc
-    g["download_size"] = next((s["size"] for s in sc if "size" in s), None)
-    g["obb_expected"] = any("text-obb" in s for s in sc); g["obb_missing"] = bool(g["obb_expected"] and not obb)
+    time.sleep(PAUSE); refresh_links(g, html)       # liens apk/obb/dll/zip/7z/rar/pkg... + champs derives + links_ok
     g["new_game_status"] = True                     # ajoute ici : reste le DERNIER champ de l'objet
     return g
+
+def backfill_links(data, limit=0):
+    """jeux sans links_ok -> reconstruit leurs liens. limit>0 : au plus N jeux par passage (le reste aux passages suivants)."""
+    todo = [g for g in data["games"] if g.get("url") and not g.get("links_ok")]
+    if limit: todo = todo[:limit]
+    print(f"{len(todo)} jeu(x) a mettre a jour (liens)", flush=True); ok = 0
+    for g in todo:
+        time.sleep(PAUSE); r = refresh_links(g); ok += r
+        print(f"  {'OK     ' if r else 'partiel'} {g['title']}", flush=True)
+    print(f"liens : {ok}/{len(todo)} complets", flush=True)
 
 # ------------------------------------------------------------------- modes
 def recheck(data):
@@ -196,20 +264,21 @@ def recheck(data):
             time.sleep(0.4); info = check(l["url"]); n += 1
             if info["status"] == 200: l.update(info)
             elif info["status"] in (404, 410): l.update(info)          # 429/erreur : on garde l'ancien etat
-        apk = next((l for l in g.get("download_links", []) if l["verified"] and l["type"] in ("apk", "xapk")), None)
-        obb = next((l for l in g.get("download_links", []) if l["verified"] and l["type"] == "obb"), None)
-        g["emu_link"] = apk["url"] if apk else None; g["direct_apk"] = g["emu_link"]; g["obb_link"] = obb["url"] if obb else None
+        derive(g)
     print(f"{n} liens reverifies", flush=True)
 
 def main():
     ap = argparse.ArgumentParser(); ap.add_argument("--recheck", action="store_true")
     ap.add_argument("--full", action="store_true", help="lire toutes les pages du catalogue")
-    ap.add_argument("--shots", action="store_true", help="seulement rattraper les captures manquantes"); a = ap.parse_args()
+    ap.add_argument("--shots", action="store_true", help="seulement rattraper les captures manquantes")
+    ap.add_argument("--links", action="store_true", help="reconstruire les liens des jeux sans links_ok (tous)"); a = ap.parse_args()
     data = json.loads(JSON_PATH.read_text(encoding="utf-8")); old = len(data["games"])
     if a.recheck:
         recheck(data)
     elif a.shots:
         backfill_shots(data)
+    elif a.links:
+        backfill_links(data)
     else:
         known = {g["url"]: g.get("version") for g in data["games"]}
         fresh, changed = catalogue(known, full=a.full)
@@ -225,6 +294,8 @@ def main():
         for f in changed:
             time.sleep(PAUSE); g = build_game(f)
             if g and g.get("download_links"):
+                old_g = data["games"][index[f["url"]]]
+                if old_g.get("shots_ok") and not g.get("shots_ok"): g["images"] = old_g["images"]; g["shots_ok"] = True; g["new_game_status"] = g.pop("new_game_status")
                 data["games"][index[f["url"]]] = g; mises += 1; print(f"  ~ {g['title']} -> {g['version']}", flush=True)
             else: print(f"  ! mise a jour ignoree (ancienne fiche gardee) : {f['title']}", flush=True)
         if built:
@@ -235,6 +306,7 @@ def main():
         data["games"] = built + data["games"]          # nouveaux jeux en tete
         print(f"{len(built)} ajoute(s), {mises} mis(es) a jour", flush=True)
         backfill_shots(data)                           # rattrape les anciens jeux sans captures
+        backfill_links(data, int(os.environ.get("LINKS_BATCH", "80")))   # rattrape les liens (80 jeux max par passage)
     if len(data["games"]) < old:
         print("Moins de jeux qu'avant : rien n'est ecrit."); sys.exit(1)
     data["total_games"] = len(data["games"])
