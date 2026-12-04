@@ -13,6 +13,45 @@
     transform: translateY(0);
     transition: 1.6s cubic-bezier(0.16, 1, 0.3, 1);
 }
+.indication{
+    color: var(--creme);
+    font-family: gta-reg;
+    position:fixed;
+    top: 50%;
+    right: 0;
+    transform: translate(-58%,-50%);
+    background: var(--bordeaux);
+    width: fit-content;
+    z-index: 888;
+    padding: 25px 25px;
+    border-radius: 17px;
+    line-height: 25px;
+}
+.indication a{
+    color: var(--creme);
+    text-decoration: underline!important;
+}
+.indication button{
+    cursor: pointer;
+    border-radius: 7px;
+    font-family: gta-med;
+    border: 0;
+    background: var(--creme);
+   margin: 15px auto;
+    padding: 10px 15px;
+    display: flex;
+   transition: background .3s ease-in-out , color .3s ease-in-out  ;
+
+}
+.indication button:hover{
+   background: #0F3D3E;
+   color: var(--creme);
+   transition: background .3s ease-in-out , color .3s ease-in-out  ;
+}
+.hidden{
+    transform: translate(0px,-1000px);
+    transition: transform .3s ease-in-out;
+}
 .box-1 .new.active{
     font-size: 0.875rem;
     margin-left: 0px;
@@ -96,7 +135,7 @@
     font-family: gta-med;
     font-size: 40px;
     color: var(--creme);
-    background: var(--vert-olive);
+    background: #0F3D3E;
     width: 100%;
     max-width: 386px;
     padding: 9px 83px 10px 70px;
@@ -153,6 +192,16 @@
     font-family: gta-med;
     font-size: 0.875rem;
 }
+.xmas-title{
+    display: inline-block;
+    margin: 0 auto;
+    margin-left: 500px!important;
+    font-family: gta-med;
+    padding: 15px 25px;
+    background: #0F3D3E;
+    color: var(--creme);
+    border-radius: 999px;
+}
 
 .title-body {
     text-align: center;
@@ -161,10 +210,15 @@
     margin-left: -70px;
 }
 
+.xmasgif{
+    display: flex;
+    flex: 1;
+}
+
 .separator {
-    width: 185px;
+    width: 305px;
     height: 9px;
-    background: var(--bordeaux);
+    background: #0F3D3E;
     transform: rotate(90deg);
 }
 
@@ -456,6 +510,58 @@
 }
 
 @media screen and (max-width: 575.98px) {
+    .indication{
+    color: var(--creme);
+    font-family: gta-reg;
+    position:fixed;
+    top: 0;
+    right: 0;
+    transform: translate(0,30%);
+    margin: 0 30px;
+    background: var(--bordeaux);
+    width: fit-content;
+    z-index: 888;
+    padding: 40px 15px;
+    border-radius: 17px;
+    line-height: 25px;
+    font-size: 14px;
+}
+.indication a{
+    color: var(--creme);
+    text-decoration: underline!important;
+}
+.indication button{
+    cursor: pointer;
+    border-radius: 7px;
+    font-family: gta-med;
+    border: 0;
+    background: var(--creme);
+   margin: 15px auto;
+    padding: 10px 15px;
+    display: flex;
+   transition: background .3s ease-in-out , color .3s ease-in-out  ;
+
+}
+    .big-title {
+    margin-top: 101px;
+    display: flex;
+    align-items: center;
+    flex-direction: column;
+    justify-content: center;
+    gap: 36px;
+}
+.text-apkvision p {
+    margin-left: -50px;
+    width: max-content;
+}
+.separator{
+    display: none;
+}
+    .xmasgif img{
+    margin: 0 auto;
+   width: auto;
+   height: 100px;
+}
      .box-1 .new.active{
     font-size: 8px;
     margin-left: 5px;

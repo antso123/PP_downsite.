@@ -67,7 +67,7 @@
     font-family: gta-med;
     font-size: 40px;
     color: var(--creme);
-    background: var(--vert-olive);
+    background: #0F3D3E!important;
     width: 100%;
     max-width: 386px;
     padding: 9px 83px 10px 70px;
@@ -135,7 +135,7 @@
 .separator {
     width: 185px;
     height: 9px;
-    background: var(--bordeaux);
+    background: #0F3D3E;
     transform: rotate(90deg);
 }
 

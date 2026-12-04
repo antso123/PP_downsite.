@@ -30,12 +30,12 @@ function createName(data) {
       im.style.overflow = "hidden";
     }
     if (newGame[index]) {
-        const span = document.createElement("span");
-        span.setAttribute("class", "new");
-        span.textContent = "New";
-        im.append(span);
-        console.log(span);
-        span.classList.add("active");
+      const span = document.createElement("span");
+      span.setAttribute("class", "new");
+      span.textContent = "New";
+      im.append(span);
+      console.log(span);
+      span.classList.add("active");
       // const newStatut = im.querySelector(".new")
     }
   });
@@ -68,3 +68,39 @@ function burgMen() {
   }
 }
 burgMen();
+
+const admDown = document.querySelector(".adm-down");
+const ext = document.querySelector(".Back");
+const index = document.querySelector(".indication");
+
+if (sessionStorage.getItem("pointVu") === "true") {
+  index.style.display = "none";
+}
+
+admDown.addEventListener(
+  "click",
+  (e) => {
+    e.preventDefault();
+    window.open(
+      "https://play.google.com/store/apps/details?id=com.dv.adm&hl=fr ",
+      "_blank",
+    );
+    setTimeout(() => {
+      index.style.display = "none";
+      sessionStorage.setItem("pointVu", "true");
+    }, 10);
+  },
+  { once: true },
+);
+
+ext.addEventListener(
+  "click",
+  (e) => {
+    e.preventDefault();
+    setTimeout(() => {
+      index.classList.add("hidden");
+      sessionStorage.setItem("pointVu", "true");
+    }, 10);
+  },
+  { once: true },
+);
