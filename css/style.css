@@ -48,7 +48,7 @@
    color: var(--creme);
    transition: background .3s ease-in-out , color .3s ease-in-out  ;
 }
-.hidden{
+.indication.hidden{
     transform: translate(0px,-1000px);
     transition: transform .3s ease-in-out;
 }
@@ -509,7 +509,14 @@
 
 }
 
-@media screen and (max-width: 575.98px) {
+@media screen and (max-width: 767px) {
+    .xmas-title{
+        display: none!important;
+    }
+    .indication.hidden{
+    transform: translate(0px,-1000px);
+    transition: transform .3s ease-in-out;
+}
     .indication{
     color: var(--creme);
     font-family: gta-reg;

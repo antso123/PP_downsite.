@@ -82,8 +82,7 @@ admDown.addEventListener(
   (e) => {
     e.preventDefault();
     window.open(
-      "https://play.google.com/store/apps/details?id=com.dv.adm&hl=fr ",
-      "_blank",
+      "https://play.google.com/store/apps/details?id=com.dv.adm&hl=fr "
     );
     setTimeout(() => {
       index.style.display = "none";
@@ -102,5 +101,5 @@ ext.addEventListener(
       sessionStorage.setItem("pointVu", "true");
     }, 10);
   },
-  { once: true },
+  
 );
