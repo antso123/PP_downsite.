@@ -11,6 +11,33 @@ async function getDetail() {
     document.querySelector(".d-title").textContent = "Introuvable";
     return;
   }
+  // background-repeat: no-repeat;
+  // background-size: contain;
+  // height: 300px;
+
+  const box1 = document.querySelector(".box-img-1");
+  // const img1 = jeu.images[0]
+  box1.style.backgroundImage = `url("${jeu.images[0]}")`;
+  box1.style.backgroundRepeat = "no-repeat";
+  box1.style.backgroundSize = "100%";
+  box1.onclick = () => {
+
+  }
+  const box2 = document.querySelector(".box-img-2");
+  box2.style.backgroundImage = `url("${jeu.images[1]}")`;
+  box2.style.backgroundRepeat = "no-repeat";
+  box2.style.backgroundSize = "100%";
+  const box3 = document.querySelector(".box-img-3");
+  box3.style.backgroundImage = `url("${jeu.images[2]}")`;
+  box3.style.backgroundRepeat = "no-repeat";
+  box3.style.backgroundSize = "100%";
+  const box4 = document.querySelector(".box-img-4");
+  box4.style.backgroundImage = `url("${jeu.images[3]}")`;
+  box4.style.backgroundRepeat = "no-repeat";
+  box4.style.backgroundSize = "100%";
+  console.log(box1);
+  console.log(jeu.images[0]);
+
 
   document.querySelector("#d-img").style.backgroundImage =
     `url("${jeu.thumbnail}")`;
@@ -25,6 +52,10 @@ async function getDetail() {
   const sizeZip = jeu.download_links?.find((s) => s.type === "zip");
   const tailleZip = sizeZip ? sizeZip.size : null;
   console.log(tailleZip);
+
+  const sizedll = jeu.download_links?.find((s) => s.type === "dll");
+  const tailledll = sizedll ? sizedll.size : null;
+  console.log(tailledll);
 
   const sizeRar = jeu.download_links?.find((s) => s.type === "rar");
   const tailleRar = sizeRar ? sizeRar.size : null;
@@ -43,8 +74,16 @@ async function getDetail() {
   console.log(tailleOther);
 
   const afficheObb = document.querySelector(".d-obb");
+  const affichedll = document.querySelector(".d-dll");
+  console.log(affichedll);
   const downObb = document.querySelector(".download-obb button");
   const downEmu = document.querySelector(".download-emu button");
+  const downDll = document.querySelector(".download-dll button");
+  console.log(downDll);
+
+  if (tailledll === null) {
+    downDll.style.display = "none";
+  }
 
   if (tailleObb) {
     afficheObb.textContent = `OBB/CACHE : ${tailleObb}`;
@@ -54,34 +93,53 @@ async function getDetail() {
     tailleZip === null &&
     tailleOther === null &&
     taille7Z &&
-    tailleRar === null
+    tailleRar === null &&
+    tailledll === null
   ) {
     afficheObb.style.display = "";
     afficheObb.textContent = `7Z : ${taille7Z}`;
+    affichedll.style.display = "none";
   } else if (
     tailleObb === null &&
     tailleZip &&
     tailleOther === null &&
     taille7Z === null &&
-    tailleRar === null
+    tailleRar === null &&
+    tailledll === null
   ) {
     afficheObb.textContent = `ZIP : ${tailleZip}`;
+    affichedll.style.display = "none";
   } else if (
     tailleObb === null &&
     tailleZip === null &&
     tailleOther &&
     taille7Z === null &&
-    tailleRar === null
+    tailleRar === null &&
+    tailledll === null
   ) {
     afficheObb.textContent = `ISO : ${tailleOther}`;
+    affichedll.style.display = "none";
   } else if (
     tailleObb === null &&
     tailleZip === null &&
     tailleOther === null &&
     taille7Z === null &&
-    tailleRar
+    tailleRar &&
+    tailledll === null
   ) {
     afficheObb.textContent = `RAR : ${tailleRar}`;
+    affichedll.style.display = "none";
+  } else if (
+    taille7Z === null &&
+    tailleObb === null &&
+    tailledll &&
+    tailleZip &&
+    tailleOther === null &&
+    tailleRar === null
+  ) {
+    afficheObb.textContent = `ZIP : ${tailleZip}`;
+    affichedll.classList.add("active");
+    affichedll.textContent = `Dll : ${tailledll}`;
   } else {
     downEmu.classList.add("active");
     afficheObb.style.display = "none";
@@ -102,15 +160,18 @@ async function getDetail() {
   const links7z = jeu.download_links?.filter((item) => item.type === "7z");
   const linksIso = jeu.download_links?.filter((item) => item.type === "other");
   const linksRar = jeu.download_links?.filter((item) => item.type === "rar");
+  const linksDll = jeu.download_links?.filter((item) => item.type === "dll");
+  console.log(linksDll);
+
   const linksObbNull = jeu.obb_missing;
   const linksZipNull = jeu.has_data_files;
   const linksApks = jeu.download_links?.find((item) => item.type === "apk");
 
-   if (linksZipNull === true) {
-    downObb.style.display = "block"
-   }else{
-    downObb.style.display = "none"
-   }
+  if (linksZipNull === true) {
+    downObb.style.display = "block";
+  } else {
+    downObb.style.display = "none";
+  }
   // console.log(linksObbNull);
   // console.log(afficheObb);
 
@@ -124,8 +185,13 @@ async function getDetail() {
       linksRar[0]?.url;
   });
   downEmu.addEventListener("click", () => {
-    window.location.href = linksApks.url;
+    window.location.href = linksApks?.url;
   });
+  downDll.addEventListener("click", () => {
+    window.location.href = linksDll[0].url;
+  });
+  console.log(linksDll[0].url);
+
   console.log(linksObb[0].final_url);
   console.log(linksApks.final_url);
 }

@@ -761,6 +761,22 @@
     border-radius: 26px;
 }
 
+.d-dll.active {
+    display: block;
+    padding: 10px 25px;
+    color: var(--creme);
+    /* margin: 10px auto 0;
+    width: fit-content; */
+    align-items: center;
+    font-family: gta-med;
+    background: var(--vert-olive);
+    border-radius: 26px;
+}
+.d-dll{
+    display: none;
+}
+
+
 .version {
     margin: 40px 0;
     display: flex;
@@ -896,12 +912,43 @@ p.d-detail:hover::before {
     width: 41px;
     height: 40px;
 }
+.screenshots{
+    margin: 40px auto 200px auto;
+    display: grid;
+    grid-template-columns: repeat(4,auto);
+    background: var(--txt-title);
+    height: 180px!important;
+    /* max-height: auto; */
+}
+.box{
+    border: 1px solid #f2f2f2;
+}
+/* .box-img-1{
+    background-image: url(../../assets/img/cyberpunk-2077-1.webp);
+    background-repeat: no-repeat;
+    background-size: contain;
+    height: 300px;
+
+}
+.box-img-2{
+    background-image: url(https://img.apkvision.org/cyberpunk-2077/cyberpunk-2077-2.webp);
+    background-repeat: no-repeat;
+    background-size: contain;
+    height: 300px; */
+
+/* } */
+
 
 .download-obb button {
     display: inline-block;
 }
 
 .download-obb {
+    display: flex;
+    justify-content: center;
+    margin-bottom: 50px;
+}
+.download-dll {
     display: flex;
     justify-content: center;
     margin-bottom: 50px;
@@ -919,7 +966,8 @@ p.d-detail:hover::before {
 }
 
 .download-obb button,
-.download-emu button {
+.download-emu button,
+.download-dll button {
     display: inline-flex;
     align-items: center;
     justify-content: center;
@@ -1103,6 +1151,23 @@ p.d-detail:hover::before {
 }
 
 @media screen and (max-width: 767px) {
+     .box{
+    height: 180px;
+
+}
+    .screenshots{
+    margin: 40px auto ;
+    display: grid;
+    grid-template-columns: repeat(1,auto);
+    background: var(--txt-title);
+    height: 70px!important;
+    /* max-height: auto; */
+}
+.down-place{
+    margin-top: 700px;
+}
+
+
     .header-present {
         font-size: 0.9375rem;
     margin-top: 50px;
