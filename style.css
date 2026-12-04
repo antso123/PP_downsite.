@@ -1,0 +1,843 @@
+@import url("./reset.css");
+@import url("./compenents/variable.css");
+@import url("./compenents/font-family.css");
+@import url("./compenents/detail.css");
+
+.reveal {
+    opacity: 0;
+    transform: translateY(-70px);
+}
+
+.reveal-visible {
+    opacity: 1;
+    transform: translateY(0);
+    transition: 1.6s cubic-bezier(0.16, 1, 0.3, 1);
+}
+.indication{
+    color: var(--creme);
+    font-family: gta-reg;
+    position:fixed;
+    top: 50%;
+    right: 0;
+    transform: translate(-58%,-50%);
+    background: var(--bordeaux);
+    width: fit-content;
+    z-index: 888;
+    padding: 25px 25px;
+    border-radius: 17px;
+    line-height: 25px;
+}
+.indication a{
+    color: var(--creme);
+    text-decoration: underline!important;
+}
+.indication button{
+    cursor: pointer;
+    border-radius: 7px;
+    font-family: gta-med;
+    border: 0;
+    background: var(--creme);
+   margin: 15px auto;
+    padding: 10px 15px;
+    display: flex;
+   transition: background .3s ease-in-out , color .3s ease-in-out  ;
+
+}
+.indication button:hover{
+   background: #0F3D3E;
+   color: var(--creme);
+   transition: background .3s ease-in-out , color .3s ease-in-out  ;
+}
+.indication.hidden{
+    transform: translate(0px,-1000px);
+    transition: transform .3s ease-in-out;
+}
+.box-1 .new.active{
+    font-size: 0.875rem;
+    margin-left: 0px;
+    border-radius: 50px;
+    padding: 10px 14px;
+    color: var(--creme);
+    background: var(--bordeaux);
+    opacity: 1!important;
+}
+.box-1 .new{
+    opacity: 0;
+}
+.grid-box-2{
+    filter: blur(10px);
+}
+.cs{
+    font-size: 6.5rem;
+    position: absolute;
+    z-index: 20;
+    font-family: gta-med;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: 100%;
+   margin-top: 200px;
+}
+.hidden-box {
+    position: fixed;
+    transform: translateX(1700px);
+    border-radius: 7px;
+    padding: 25px 26px;
+    gap: 25px;
+    display: flex;
+    flex-direction: column;
+    margin: 0 auto;
+    align-items: center;
+    background: var(--vert-olive);
+    width: fit-content;
+    z-index: 999;
+    transition: transform .5s ease-in-out, opacity .4s ease, visibility 0s;
+}
+
+.burger-menu {
+    position: fixed;
+    right: 145px;
+    top: 50px;
+    z-index: 1;
+}
+
+.hidden-box.active {
+    transform: translateX(1300px);
+    visibility: visible;
+    opacity: 1;
+    pointer-events: auto;
+    transition: transform .5s ease-in-out;
+}
+
+.hidden-box a img {
+    width: 51px;
+    height: 41px;
+}
+
+.hidden-box a {
+    font-family: gta-med;
+    color: var(--creme);
+}
+
+.hidden-box .game-portage,
+.hidden-box .game-pc {
+    display: flex;
+    align-items: center;
+    gap: 15px;
+}
+
+.navbar {
+    position: relative;
+}
+
+.navbar .logo {
+    margin: 44px 0px 0px 56px;
+    font-family: gta-med;
+    font-size: 40px;
+    color: var(--creme);
+    background: #0F3D3E;
+    width: 100%;
+    max-width: 386px;
+    padding: 9px 83px 10px 70px;
+    border-radius: 50px;
+    border: 1px solid var(--bordeaux);
+    text-wrap: nowrap !important;
+}
+
+.navbar a {
+    display: inline-block;
+    width: fit-content;
+}
+
+.navbar .menu-burger {
+    position: fixed;
+    right: 156px;
+    top: 61px;
+    width: 40px;
+    height: 38px;
+    z-index: 5;
+
+}
+
+.manette {
+    transform: rotate(20deg);
+    z-index: -1;
+    position: fixed;
+    left: 0;
+    top: 75px;
+    width: 300px;
+    height: 300px;
+}
+
+
+.navbar .oval {
+    position: fixed;
+    right: 145px;
+    top: 50px;
+    z-index: 1;
+    width: 62px;
+    height: 60px;
+}
+
+
+.big-title {
+    position: sticky;
+    margin-top: 101px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.text-apkvision {
+    font-family: gta-med;
+    font-size: 0.875rem;
+}
+.xmas-title{
+    display: inline-block;
+    margin: 0 auto;
+    margin-left: 500px!important;
+    font-family: gta-med;
+    padding: 15px 25px;
+    background: #0F3D3E;
+    color: var(--creme);
+    border-radius: 999px;
+}
+
+.title-body {
+    text-align: center;
+    font-family: gta-med;
+    font-size: 35px;
+    margin-left: -70px;
+}
+
+.xmasgif{
+    display: flex;
+    flex: 1;
+}
+
+.separator {
+    width: 305px;
+    height: 9px;
+    background: #0F3D3E;
+    transform: rotate(90deg);
+}
+
+.box-search {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    margin-top: 75px;
+}
+
+.box-input {
+    position: relative;
+}
+
+
+@property --angle {
+    syntax: "<angle>";
+    initial-value: 0deg;
+    inherits: false;
+}
+
+.box-input {
+    position: relative;
+    display: inline-block;
+    border-radius: 50px;
+    padding: 2px;
+    background: conic-gradient(from var(--angle),
+            #5C1A2B, #6B7A30);
+    animation: spin-border 3s linear infinite;
+}
+
+.box-input input[type="search"] {
+    padding: 21px 60px 21px 86px;
+    outline: 0;
+    border: 0;
+    border-radius: 50px;
+    font-size: 20px;
+    font-family: gta-reg;
+    width: 500px;
+    background: #fff;
+    display: block;
+}
+
+.box-input input[type="search"]::-webkit-search-cancel-button {
+    display: none;
+}
+
+@keyframes spin-border {
+    to {
+        --angle: 360deg;
+    }
+}
+
+
+.box-input input[type="search"]::placeholder {
+    font-family: gta-med;
+    font-size: 1rem;
+}
+
+.img-search {
+    position: absolute;
+    left: 550px;
+}
+
+
+.body-portage {
+    margin-top: 65px;
+}
+
+.box-1 {
+    margin-top: 50px;
+    margin-left: 100px;
+    padding: 0 !important;
+    cursor: pointer;
+}
+
+.box {
+    transition: transform .15s ease-in-out;
+}
+
+.body-portage .box-1:hover .box {
+    transform: scale(1.1);
+}
+
+.body-portage-2 {
+    margin-top: 65px;
+}
+
+.body-portage .title {
+    margin-bottom: 7px;
+    margin-left: 136px;
+    font-family: gta-med;
+    font-size: 30px;
+    position: relative;
+}
+
+.body-portage-2 .title-2 {
+    margin-bottom: 7px;
+    margin-left: 136px;
+    font-family: gta-med;
+    font-size: 30px;
+    position: relative;
+}
+
+.title::before {
+    content: "";
+    width: 200px;
+    height: 5px;
+    background: var(--bordeaux);
+    position: absolute;
+    bottom: -7px;
+    left: 0;
+}
+
+.body-portage .title-2 {
+    margin-bottom: 7px;
+    margin-left: 136px;
+    font-family: gta-med;
+    font-size: 30px;
+    position: relative;
+}
+
+.title-2::before {
+    content: "";
+    width: 150px;
+    height: 5px;
+    background: var(--bordeaux);
+    position: absolute;
+    bottom: -7px;
+    left: 0;
+}
+
+.grid-box {
+    display: grid;
+    /* grid-template-columns: repeat(6, 190px); */
+    grid-template-columns: repeat(6, 260px);
+    /* margin-left: -15px; */
+    margin-top: 20px;
+    padding-bottom: 50px;
+    background-image: linear-gradient(to left, rgba(0, 0, 0, .5)), url("../assets/img/androbg.jpg");
+    background-repeat: no-repeat;
+    background-size: cover;
+    background-position: fixed;
+}
+
+.box-search button {
+    color: var(--creme);
+    margin-left: 35px;
+    padding: 12px 24px;
+    font-family: gta-med, serif;
+    font-size: 1.1875rem;
+    background: var(--bordeaux);
+    border-radius: 50px;
+    outline: 0;
+    border: 0;
+}
+
+.grid-box-2 {
+    display: grid;
+    grid-template-columns: repeat(6, 260px);
+    margin-top: 20px;
+    padding-bottom: 50px;
+    background-image: linear-gradient(to left, rgba(0, 0, 0, .5)), url("/img/pcbg.jpg");
+    background-repeat: no-repeat;
+    background-size: cover;
+}
+
+.grid-box .box-1 {
+    padding: 70px 90px 0px 133px;
+}
+
+.grid-box-2 .box-1 {
+    padding: 70px 90px 0px 133px;
+}
+
+.box-1 p {
+    margin-top: 10px;
+    width: 190px;
+    color: var(--creme);
+    font-family: gta-reg;
+    font-size: 1.25rem;
+}
+
+.box-1 span {
+    font-weight: bold;
+    margin-left: 50px;
+    display: inline-block;
+    font-family: gta-reg;
+    font-size: 16px;
+    color: var(--bordeaux);
+    letter-spacing: 5px;
+}
+
+.grid-box-2 .box-1 span {
+    font-weight: bold;
+    margin-left: 50px;
+    display: inline-block;
+    font-family: gta-reg;
+    font-size: 16px;
+    color: var(--vert-olive);
+    letter-spacing: 5px;
+}
+
+.grid-box .box {
+    width: 161px;
+    height: 160px;
+    background: #D3D3D3;
+    border-radius: 16px;
+}
+
+.grid-box-2 .box {
+    width: 161px;
+    height: 160px;
+    background: #D3D3D3;
+    border-radius: 16px;
+}
+
+.links-allport {
+    padding-bottom: 89px;
+}
+
+.links-allport button {
+    cursor: pointer;
+    border: 3px solid var(--bordeaux);
+    border-radius: 50px;
+    padding: 12px 34px 12px 22px;
+    display: flex;
+    gap: 15px;
+    align-items: center;
+    font-family: gta-med;
+    font-size: 1rem;
+    margin-top: 30px;
+    margin-left: 136px;
+}
+
+.links-allport a {
+    text-decoration: none;
+    color: inherit;
+}
+
+.links-allport button img {
+    width: 35px;
+    height: 35px;
+}
+
+.detail {
+    font-family: gta-med;
+    font-size: 0.9375rem;
+    margin-left: 150px;
+    position: relative;
+    padding-bottom: 50px;
+}
+
+.detail::before {
+    content: "";
+    width: 53px;
+    height: 5px;
+    background: var(--bordeaux);
+    position: absolute;
+    left: -40px;
+    top: 15px;
+    transform: rotate(90deg);
+}
+
+.noresp {
+    display: none;
+    font-family: gta-med;
+    margin: 25px auto;
+    background: rgba(255, 0, 0, 0.473);
+    width: fit-content;
+    border-radius: 999px;
+}
+
+.noresp p {
+    color: var(--txt-title);
+    padding: 14px 25px;
+    margin: 0 auto;
+}
+
+
+.noresp.active {
+    display: block;
+    font-family: gta-med;
+    margin: 25px auto;
+    background: rgba(255, 0, 0, 0.473);
+    width: fit-content;
+    border-radius: 999px;
+
+}
+
+@media screen and (max-width: 767px) {
+    .xmas-title{
+        display: none;
+    }
+    .indication.hidden{
+    transform: translate(0px,-1000px);
+    transition: transform .3s ease-in-out;
+}
+    .indication{
+    color: var(--creme);
+    font-family: gta-reg;
+    position:fixed;
+    top: 0;
+    right: 0;
+    transform: translate(0,30%);
+    margin: 0 30px;
+    background: var(--bordeaux);
+    width: fit-content;
+    z-index: 888;
+    padding: 40px 15px;
+    border-radius: 17px;
+    line-height: 25px;
+    font-size: 14px;
+}
+.indication a{
+    color: var(--creme);
+    text-decoration: underline!important;
+}
+.indication button{
+    cursor: pointer;
+    border-radius: 7px;
+    font-family: gta-med;
+    border: 0;
+    background: var(--creme);
+   margin: 15px auto;
+    padding: 10px 15px;
+    display: flex;
+   transition: background .3s ease-in-out , color .3s ease-in-out  ;
+
+}
+    .big-title {
+    margin-top: 101px;
+    display: flex;
+    align-items: center;
+    flex-direction: column;
+    justify-content: center;
+    gap: 36px;
+}
+.text-apkvision p {
+    margin-left: -50px;
+    width: max-content;
+}
+.separator{
+    display: none;
+}
+    .xmasgif img{
+    margin: 0 auto;
+   width: auto;
+   height: 100px;
+}
+     .box-1 .new.active{
+    font-size: 8px;
+    margin-left: 5px;
+    border-radius: 50px;
+    padding: 5px 6px;
+    color: var(--creme);
+    background: var(--bordeaux);
+    opacity: 1!important;
+    letter-spacing: .7;
+}
+    body{
+        zoom: 0!important;
+    }
+    .cs{
+    font-size: 24px;
+    
+    font-weight: bolder;
+}
+        .burger-menu {
+        position: fixed;
+        right: 0!important;
+        top: 0!important;
+        z-index: 999;
+    }
+
+    .hidden-box a img {
+        width: 21px;
+        height: 21px;
+    }
+
+    .hidden-box a {
+        font-size: 0.75rem;
+        font-family: gta-med;
+        color: var(--creme);
+    }
+    .hidden-box {
+        position: fixed;
+        transform: translate(500px);
+        border-radius: 7px;
+        padding: 25px 26px;
+        gap: 25px;
+        display: flex;
+        flex-direction: column;
+        margin: 20px auto;
+        align-items: center;
+        background: var(--vert-olive);
+        width: fit-content;    
+        z-index: 999;
+        transition: transform .5s ease-in-out, opacity .4s ease, visibility 0s;
+    }
+
+    .hidden-box.active {
+        transform: translateX(200px);
+        transition: transform .5s ease-in-out;
+    }
+
+    .navbar .logo {
+        margin: 44px 0px 0px 36px;
+        font-family: gta-med;
+        font-size: 24px;
+        color: var(--creme);
+        background: var(--vert-olive);
+        width: 100%;
+        max-width: 200px;
+        padding: 9px 10px 10px 20px;
+        border-radius: 50px;
+        border: 1px solid var(--bordeaux);
+        text-wrap: nowrap !important;
+    }
+
+    .navbar .menu-burger {
+        position: absolute;
+        right: 41px;
+        top: 55px;
+        width: 30px;
+        height: 28px;
+        z-index: 5;
+
+    }
+
+    .navbar .oval {
+        position: absolute;
+        right: 30px;
+        top: 45px;
+        z-index: -1;
+        width: 52px;
+        height: 50px;
+    }
+
+    .manette {
+        transform: rotate(20deg);
+        z-index: -1;
+        position: fixed;
+        left: 0;
+        top: 75px;
+        width: 200px;
+        height: 200px;
+    }
+
+    .text-apkvision {
+        font-family: gta-med;
+        font-size: 11px;
+        width: 100px;
+    }
+
+    .big-title {
+        position: sticky;
+        margin-top: 101px;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        padding: 0 45px;
+    }
+
+    .title-body {
+        width: 100vw;
+        text-align: center;
+        font-family: gta-med;
+        font-size: 10px;
+        margin-left: -15px;
+    }
+
+    .separator {
+        width: 185px;
+        height: 4px;
+        background: var(--bordeaux);
+        transform: rotate(90deg);
+    }
+
+    .body-portage .title {
+        margin-bottom: 7px;
+        margin-left: 45px;
+        font-family: gta-med;
+        font-size: 0.9375rem;
+        position: relative;
+    }
+
+    .title::before {
+        content: "";
+        width: 100px;
+        height: 2px;
+        background: var(--bordeaux);
+        position: absolute;
+        bottom: -7px;
+        left: 0;
+    }
+
+      .grid-box {
+        grid-template-columns: repeat(4, auto);
+    }
+
+    .grid-box-2 {
+        grid-template-columns: repeat(4, 100px);
+    }
+
+    .grid-box .box-1 {
+        padding: 10px auto 0px auto;
+        margin: 35px auto;
+    }
+
+    .grid-box-2 .box-1 {
+        padding: 10px 10px 0px 40px;
+        margin-left: 20px;
+    }
+
+    .grid-box .box {
+        width: 71px;
+        height: 70px;
+        background: #D3D3D3;
+        border-radius: 16px;
+    }
+
+    .grid-box-2 .box {
+        width: 71px;
+        height: 70px;
+        background: #D3D3D3;
+        border-radius: 16px;
+    }
+
+    .box-1 p {
+        margin-top: 10px;
+        width: 80px;
+        color: var(--creme);
+        font-family: gta-reg;
+        font-size: 10px;
+    }
+
+    .links-allport button {
+        cursor: pointer;
+        border: 3px solid var(--bordeaux);
+        border-radius: 50px;
+        padding: 5px 10px;
+        display: flex;
+        gap: 15px;
+        align-items: center;
+        font-family: gta-med;
+        font-size: 12px;
+        margin-top: 30px;
+        margin-left: 36px;
+    }
+
+    .links-allport a {
+        text-decoration: none;
+        color: inherit;
+    }
+
+    .links-allport button img {
+        width: 25px;
+        height: 25px;
+    }
+
+    .detail {
+        font-family: gta-med;
+        font-size: 10px;
+        margin-left: 40px;
+        position: relative;
+        padding-bottom: 50px;
+    }
+
+    .detail::before {
+        content: "";
+        width: 53px;
+        height: 5px;
+        background: var(--bordeaux);
+        position: absolute;
+        left: -40px;
+        top: 20px;
+        transform: rotate(90deg);
+    }
+
+    .body-portage-2 .title-2 {
+        margin-bottom: 7px;
+        margin-left: 45px;
+        font-family: gta-med;
+        font-size: 0.9375rem;
+        position: relative;
+    }
+
+    .box-input input[type="search"] {
+        padding: 14px 15px;
+        outline: 0;
+        border: 0;
+        border-radius: 50px;
+        font-size: 15px;
+        font-family: gta-reg;
+        width: 220px;
+        background: #fff;
+        display: block;
+    }
+
+    .box-input input[type="search"]::placeholder {
+        font-family: gta-med;
+        font-size: 11px;
+    }
+
+    .box-search button {
+        color: var(--creme);
+        margin-left: 35px;
+        padding: 14px 14px;
+        font-family: gta-med, serif;
+        font-size: 12px;
+        background: var(--bordeaux);
+        border-radius: 50px;
+        outline: 0;
+        border: 0;
+    }
+
+    .box-search button:active {
+        transform: scale(.9);
+    }
+
+}
