@@ -1,7 +1,328 @@
 {
   "source": "https://apkvision.org/ports/",
-  "total_games": 336,
+  "total_games": 340,
   "games": [
+    {
+      "thumbnail": "https://apkvision.org/wp-content/uploads/2026/12/mortal_kombat_11-square-140x140.png",
+      "id": 136226,
+      "title": "Mortal Kombat 11",
+      "url": "https://apkvision.org/games/action/mortal-kombat-11-136226/",
+      "genre": "action",
+      "edition": "Full",
+      "version": "v1.0.26",
+      "description": "Mortal Kombat 11 is a brutal fighting game developed by NetherRealm Studios and the eleventh main installment in the legendary Mortal Kombat franchise.",
+      "short_description": "Mortal Kombat 11 is a brutal fighting game developed by NetherRealm Studios and the eleventh main installment in the legendary Mortal Kombat franchise.",
+      "rating": {
+        "value": 4.5,
+        "votes": 42,
+        "scale": 5
+      },
+      "works_percent": {
+        "votes": 104,
+        "percent": 75
+      },
+      "developer": "NetherRealm Studios",
+      "min_config": {
+        "os_version": "Android 10",
+        "other_requirements": [
+          "arm64-v8a"
+        ]
+      },
+      "images": [
+        "https://apkvision.org/wp-content/uploads/2026/12/mortal_kombat_11-square-140x140.png"
+      ],
+      "download_links": [
+        {
+          "label": "Download APK · APKVision Server 1 1.18 GB · Full · APK",
+          "url": "https://dl.apkvision.org/mortal-kombat-11/Mortal-Kombat-11-v1.0.26-full-apkvision.apk",
+          "type": "apk",
+          "file": "APK",
+          "button": "Download APK v1.0.26 1.18 GB · Full APK",
+          "verified": true,
+          "status": 200,
+          "bytes": 1265904446,
+          "size": "1.18 GB"
+        },
+        {
+          "label": "Download ZIP · APKVision Server 1 25.92 GB · ZIP",
+          "url": "https://dl.apkvision.net/mortal-kombat-11/MortalKombat11-apkvision.zip",
+          "type": "zip",
+          "file": "ZIP",
+          "button": "Download ZIP v1.0.26 25.92 GB ZIP",
+          "verified": true,
+          "status": 200,
+          "bytes": 27835707790,
+          "size": "25.92 GB"
+        },
+        {
+          "label": "Download ZIP · APKVision Server 2 25.92 GB · ZIP",
+          "url": "https://dl2.apkvision.net/mortal-kombat-11/MortalKombat11-apkvision.zip",
+          "type": "zip",
+          "file": "ZIP",
+          "button": "Download ZIP v1.0.26 25.92 GB ZIP",
+          "verified": true,
+          "status": 200,
+          "bytes": 27835707790,
+          "size": "25.92 GB"
+        }
+      ],
+      "emu_link": "https://dl.apkvision.org/mortal-kombat-11/Mortal-Kombat-11-v1.0.26-full-apkvision.apk",
+      "direct_apk": "https://dl.apkvision.org/mortal-kombat-11/Mortal-Kombat-11-v1.0.26-full-apkvision.apk",
+      "obb_link": null,
+      "data_links": [
+        {
+          "type": "ZIP",
+          "role": "data",
+          "size": "25.92 GB",
+          "bytes": 27835707790,
+          "url": "https://dl.apkvision.net/mortal-kombat-11/MortalKombat11-apkvision.zip",
+          "mirror": "https://dl2.apkvision.net/mortal-kombat-11/MortalKombat11-apkvision.zip",
+          "verified": true,
+          "label": "Download ZIP · APKVision Server 1 25.92 GB · ZIP"
+        }
+      ],
+      "size_candidates": [
+        {
+          "text": "Download APK v1.0.26 1.18 GB · Full APK",
+          "size": "1.18 GB"
+        },
+        {
+          "text": "Download ZIP v1.0.26 25.92 GB ZIP",
+          "size": "25.92 GB"
+        }
+      ],
+      "download_size": "1.18 GB",
+      "obb_expected": false,
+      "obb_missing": false,
+      "has_data_files": true
+    },
+    {
+      "thumbnail": "https://apkvision.org/wp-content/uploads/2026/12/serious-sam-2-140x140.png",
+      "id": 136224,
+      "title": "Serious Sam 2",
+      "url": "https://apkvision.org/games/action/serious-sam-2-136224/",
+      "genre": "action",
+      "edition": "Full",
+      "version": "v1.0",
+      "description": "Serious Sam 2 is a fast-paced first-person shooter that takes players on a wild adventure across colorful alien worlds. Play as Sam \"Serious\" Stone as he",
+      "short_description": "Serious Sam 2 is a fast-paced first-person shooter that takes players on a wild adventure across colorful alien worlds. Play as Sam \"Serious\" Stone as he",
+      "rating": {
+        "value": 4.24,
+        "votes": 25,
+        "scale": 5
+      },
+      "works_percent": {
+        "votes": 48,
+        "percent": 85
+      },
+      "developer": "Croteam",
+      "min_config": {
+        "os_version": "Android 5.0",
+        "other_requirements": [
+          "arm64-v8a"
+        ]
+      },
+      "images": [
+        "https://apkvision.org/wp-content/uploads/2026/12/serious-sam-2-140x140.png"
+      ],
+      "download_links": [
+        {
+          "label": "Download APK · APKVision Server 1 177.53 MB · Full · APK",
+          "url": "https://dl.apkvision.org/serious-sam-2/Serious-Sam-2-v1.0-APKVISION.apk",
+          "type": "apk",
+          "file": "APK",
+          "button": "Download APK v1.0 177.53 MB · Full APK",
+          "verified": true,
+          "status": 200,
+          "bytes": 186149327,
+          "size": "177.53 MB"
+        }
+      ],
+      "emu_link": "https://dl.apkvision.org/serious-sam-2/Serious-Sam-2-v1.0-APKVISION.apk",
+      "direct_apk": "https://dl.apkvision.org/serious-sam-2/Serious-Sam-2-v1.0-APKVISION.apk",
+      "obb_link": null,
+      "data_links": [],
+      "size_candidates": [
+        {
+          "text": "Download APK v1.0 177.53 MB · Full APK",
+          "size": "177.53 MB"
+        }
+      ],
+      "download_size": "177.53 MB",
+      "obb_expected": false,
+      "obb_missing": false,
+      "has_data_files": false
+    },
+    {
+      "thumbnail": "https://apkvision.org/wp-content/uploads/2021/03/cyberpunk_2077-square_1-140x140.jpg",
+      "id": 77629,
+      "title": "Cyberpunk 2077",
+      "url": "https://apkvision.org/games/action/cyberpunk-2077-77629/",
+      "genre": "action",
+      "edition": "Full",
+      "version": "v0.1.256-bringup",
+      "description": "Unfortunately, the developers of CD Projekt Red did not release and did not plan to release Cyberpunk 2077 for smartphones.",
+      "short_description": "Unfortunately, the developers of CD Projekt Red did not release and did not plan to release Cyberpunk 2077 for smartphones.",
+      "rating": {
+        "value": 4.19,
+        "votes": 156,
+        "scale": 5
+      },
+      "works_percent": {
+        "votes": 96,
+        "percent": 69
+      },
+      "developer": "CD Projekt Red",
+      "min_config": {
+        "os_version": "Android 12",
+        "other_requirements": [
+          "arm64-v8a"
+        ]
+      },
+      "images": [
+        "https://apkvision.org/wp-content/uploads/2021/03/cyberpunk_2077-square_1-140x140.jpg"
+      ],
+      "download_links": [
+        {
+          "label": "Download APK · APKVision Server 1 4.42 MB · Full · APK",
+          "url": "https://dl.apkvision.org/cyberpunk-2077/CyPort-Android-v0.1.256-bringup-full-apkvision.apk",
+          "type": "apk",
+          "file": "APK",
+          "button": "Download APK v0.1.256-bringup 4.42 MB · Full APK",
+          "verified": true,
+          "status": 200,
+          "bytes": 4632890,
+          "size": "4.42 MB"
+        },
+        {
+          "label": "Download APK · APKVision Server 1 7.17 MB · DLL",
+          "url": "https://dl.apkvision.org/cyberpunk-2077/Lossless.dll",
+          "type": "other",
+          "file": "OTHER",
+          "button": "Download DLL v0.1.256-bringup 7.17 MB · DLL DLL",
+          "verified": true,
+          "status": 200,
+          "bytes": 7521280,
+          "size": "7.17 MB"
+        }
+      ],
+      "emu_link": "https://dl.apkvision.org/cyberpunk-2077/CyPort-Android-v0.1.256-bringup-full-apkvision.apk",
+      "direct_apk": "https://dl.apkvision.org/cyberpunk-2077/CyPort-Android-v0.1.256-bringup-full-apkvision.apk",
+      "obb_link": null,
+      "data_links": [],
+      "size_candidates": [
+        {
+          "text": "Download APK v0.1.256-bringup 4.42 MB · Full APK",
+          "size": "4.42 MB"
+        },
+        {
+          "text": "Download DLL v0.1.256-bringup 7.17 MB · DLL DLL",
+          "size": "7.17 MB"
+        },
+        {
+          "text": "Download 7Z v0.1.256-bringup 79.9 GB 7Z",
+          "size": "79.9 GB"
+        }
+      ],
+      "download_size": "4.42 MB",
+      "obb_expected": false,
+      "obb_missing": false,
+      "has_data_files": false
+    },
+    {
+      "thumbnail": "https://apkvision.org/wp-content/uploads/2026/12/trackmania_united_forever-square-140x140.jpg",
+      "id": 136213,
+      "title": "Trackmania United Forever",
+      "url": "https://apkvision.org/games/racing/trackmania-united-forever-136213/",
+      "genre": "racing",
+      "edition": "Full",
+      "version": "v0.1.0",
+      "description": "TrackMania United Forever is an arcade-style racing game that combines high-speed driving, spectacular tracks, and creative freedom into one extensive",
+      "short_description": "TrackMania United Forever is an arcade-style racing game that combines high-speed driving, spectacular tracks, and creative freedom into one extensive",
+      "rating": {
+        "value": 3.64,
+        "votes": 36,
+        "scale": 5
+      },
+      "works_percent": {
+        "votes": 32,
+        "percent": 72
+      },
+      "developer": "Nadeo",
+      "min_config": {
+        "os_version": "Android 10",
+        "other_requirements": [
+          "arm64-v8a"
+        ]
+      },
+      "images": [
+        "https://apkvision.org/wp-content/uploads/2026/12/trackmania_united_forever-square-140x140.jpg"
+      ],
+      "download_links": [
+        {
+          "label": "Download APK · APKVision Server 1 83.77 MB · Full · APK",
+          "url": "https://dl.apkvision.org/trackmania-united-forever/TrackMania-United-Forever-v0.1.0-full-apkvision.apk",
+          "type": "apk",
+          "file": "APK",
+          "button": "Download APK v0.1.0 83.77 MB · Full APK",
+          "verified": true,
+          "status": 200,
+          "bytes": 87839653,
+          "size": "83.77 MB"
+        },
+        {
+          "label": "Download 7Z · APKVision Server 1 1.09 GB · 7Z",
+          "url": "https://dl.apkvision.net/trackmania-united-forever/TMUF-apkvision.7z",
+          "type": "7z",
+          "file": "7Z",
+          "button": "Download 7Z v0.1.0 1.09 GB 7Z",
+          "verified": true,
+          "status": 200,
+          "bytes": 1167056085,
+          "size": "1.09 GB"
+        },
+        {
+          "label": "Download 7Z · APKVision Server 2 1.09 GB · 7Z",
+          "url": "https://dl2.apkvision.net/trackmania-united-forever/TMUF-apkvision.7z",
+          "type": "7z",
+          "file": "7Z",
+          "button": "Download 7Z v0.1.0 1.09 GB 7Z",
+          "verified": true,
+          "status": 200,
+          "bytes": 1167056085,
+          "size": "1.09 GB"
+        }
+      ],
+      "emu_link": "https://dl.apkvision.org/trackmania-united-forever/TrackMania-United-Forever-v0.1.0-full-apkvision.apk",
+      "direct_apk": "https://dl.apkvision.org/trackmania-united-forever/TrackMania-United-Forever-v0.1.0-full-apkvision.apk",
+      "obb_link": null,
+      "data_links": [
+        {
+          "type": "7Z",
+          "role": "data",
+          "size": "1.09 GB",
+          "bytes": 1167056085,
+          "url": "https://dl.apkvision.net/trackmania-united-forever/TMUF-apkvision.7z",
+          "mirror": "https://dl2.apkvision.net/trackmania-united-forever/TMUF-apkvision.7z",
+          "verified": true,
+          "label": "Download 7Z · APKVision Server 1 1.09 GB · 7Z"
+        }
+      ],
+      "size_candidates": [
+        {
+          "text": "Download APK v0.1.0 83.77 MB · Full APK",
+          "size": "83.77 MB"
+        },
+        {
+          "text": "Download 7Z v0.1.0 1.09 GB 7Z",
+          "size": "1.09 GB"
+        }
+      ],
+      "download_size": "83.77 MB",
+      "obb_expected": false,
+      "obb_missing": false,
+      "has_data_files": true
+    },
     {
       "thumbnail": "https://apkvision.org/wp-content/uploads/2026/12/have-a-nice-death-140x140.jpg",
       "id": 136205,
@@ -757,7 +1078,8 @@
       ],
       "download_size": "151.37 MB",
       "obb_expected": true,
-      "obb_missing": true
+      "obb_missing": true,
+      "has_data_files": false
     },
     {
       "thumbnail": "https://apkvision.org/wp-content/uploads/2026/12/resident_evil_6-square.jpg-140x140.png",
