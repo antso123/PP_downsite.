@@ -2,11 +2,14 @@
 """Mise a jour incrementale du JSON des jeux (apkvision ports).
 - ajoute seulement les NOUVEAUX jeux (catalogue parcouru jusqu'aux jeux deja connus)
 - --recheck : reverifie lentement les liens de telechargement existants
+- --steam : complete les captures manquantes avec Steam (aussi utilise en secours par --repair ; STEAM=0 pour couper)
+- --repair : retrouve les liens ET captures manquants ; --repair --reverify retest aussi tous les liens (Colab : sans limite)
 - liens : TOUS les fichiers (apk, xapk, obb/cache, pkg, dll, zip, 7z, rar, iso, exe, ipa...) ; --links reconstruit ceux des jeux sans links_ok
 - captures d'ecran : 1 a 4 images du carrousel "Screenshots" dans "images" + "shots_ok": true
   (nouveaux jeux : automatique ; anciens jeux sans shots_ok : rattrapes par --full ou --shots)
 Regles de securite : ne jamais reduire le nombre de jeux, ne rien ecrire si trop d'echecs."""
 import argparse, json, os, re, sys, time
+from difflib import SequenceMatcher
 from collections import Counter
 from pathlib import Path
 from urllib.parse import urljoin, urlparse
@@ -221,7 +224,7 @@ def derive(g):
     g["obb_missing"] = bool(g.get("obb_expected") and not g["obb_link"])
 
 def tail_fields(g):
-    for k in ("shots_ok", "links_ok", "new_game_status"):       # ces champs restent a la fin, dans cet ordre
+    for k in ("steam_appid", "shots_ok", "links_ok", "new_game_status"):   # ces champs restent a la fin, dans cet ordre
         if k in g: g[k] = g.pop(k)
 
 def refresh_links(g, html=None):
@@ -267,14 +270,133 @@ def recheck(data):
         derive(g)
     print(f"{n} liens reverifies", flush=True)
 
+# ------------------------------------------------------------------- captures Steam (secours quand apkvision n'a pas de carrousel)
+STEAM_ON = os.environ.get("STEAM", "1") != "0"
+def _norm(s): return re.sub(r"\s+", " ", re.sub(r"[^a-z0-9 ]", " ", re.sub(r"[™®©]", "", s or "").lower())).strip()
+
+EDITION_WORDS = set("classic remastered remaster definitive edition enhanced complete collection gold goty game of the year hd anniversary deluxe ultimate special directors cut".split())
+
+def _nums(s): return {t for t in s.split() if t.isdigit() or re.fullmatch(r"[ivx]{1,4}", t)}
+
+def steam_json(url, params, tries=5):
+    for i in range(tries):
+        try:
+            r = session.get(url, params=params, timeout=25)
+            if r.status_code == 200: return r.json()
+            if r.status_code in (429, 403): time.sleep(15 * (i + 1)); continue
+            return None
+        except (requests.RequestException, ValueError):
+            time.sleep(3 * (i + 1))
+    return None
+
+def steam_find(title):
+    """-> (appid ou None, recherche_reussie). Correspondance stricte du nom pour eviter les mauvais jeux."""
+    want = _norm(title); bases = [want]
+    short = _norm(re.split(r"\s[:\u2013\u2014-]\s|:", title)[0])
+    if short and short != want: bases.append(short)
+    reached = False
+    for q in dict.fromkeys([title, short]):
+        if not q: continue
+        time.sleep(PAUSE); js = steam_json("https://store.steampowered.com/api/storesearch/", {"term": q, "cc": "us", "l": "en"})
+        if js is None: continue
+        reached = True; best, score = None, 0
+        for it in js.get("items", []):
+            if it.get("type") not in (None, "app"): continue
+            nm = _norm(it.get("name"))
+            if re.search(r"soundtrack|dlc|demo|artbook|season pass|bundle|expansion", nm): continue
+            s = max((SequenceMatcher(None, b, nm).ratio() for b in bases if _nums(b) == _nums(nm)), default=0)   # chiffres/romains identiques ('fifa 07' != 'fifa 17')
+            for b in bases:                                         # 'mafia ii' ~ 'mafia ii classic' (mots d'edition seulement)
+                for x, y in ((nm, b), (b, nm)):
+                    if x.startswith(y + " ") and set(x[len(y):].split()) <= EDITION_WORDS: s = max(s, 0.9)
+            if nm == short and short != want: s = max(s, 0.85)      # nom court exact (ex. 'Deus Ex' pour 'Deus Ex: GOTY')
+            if s > score: best, score = it, s
+        if best and score >= 0.85: return best["id"], True
+    return None, reached
+
+def steam_shots(appid):
+    time.sleep(PAUSE); js = steam_json("https://store.steampowered.com/api/appdetails", {"appids": appid, "cc": "us", "l": "en"})
+    d = (js or {}).get(str(appid), {}); d = d.get("data") if d.get("success") else None
+    return [s["path_full"] for s in (d or {}).get("screenshots", []) if s.get("path_full")][:MAX_SHOTS]
+
+def steam_fill(g):
+    """essaie Steam pour un jeu sans carrousel apkvision. -> True si 1 a 4 captures Steam ajoutees (shots_ok=true)."""
+    if "steam_appid" in g and g["steam_appid"] is None: return False        # deja cherche : pas sur Steam
+    appid = g.get("steam_appid")
+    if appid is None:
+        appid, reached = steam_find(g["title"])
+        if appid is None:
+            if reached: g["steam_appid"] = None
+            return False
+    shots = steam_shots(appid)
+    if not shots: return False
+    g["steam_appid"] = appid; put_shots(g, shots, True); return True
+
+def steam_backfill(data, save=None):
+    todo = [g for g in data["games"] if not g.get("shots_ok")]; ok = 0
+    print(f"Steam : {len(todo)} jeu(x) sans captures verifiees", flush=True)
+    for n, g in enumerate(todo, 1):
+        r = steam_fill(g); ok += r; tail_fields(g)
+        print(f"  {'OK    ' if r else 'absent'} {g['title']}" + (f" (appid {g['steam_appid']})" if r else ""), flush=True)
+        if save and n % 20 == 0: save()
+    print(f"Steam : {ok}/{len(todo)} jeux completes", flush=True)
+
+# ------------------------------------------------------------------- reparation
+def needs_links(g):
+    L = g.get("download_links") or []
+    return (not g.get("links_ok")) or not L or not g.get("emu_link") or bool(g.get("obb_missing")) or any(not l.get("verified") for l in L)
+
+def repair(data, limit=0, save=None):
+    """retrouve les liens manquants/casses ET les captures manquantes (une seule lecture de fiche par jeu).
+    limit>0 : au plus N jeux par passage (les plus incomplets d'abord). Un echec reseau ne retire jamais rien."""
+    todo = [g for g in data["games"] if g.get("url") and (needs_links(g) or not g.get("shots_ok"))]
+    todo.sort(key=lambda g: (bool(g.get("links_ok") and g.get("download_links") and g.get("emu_link")), bool(g.get("shots_ok"))))
+    total = len(todo)
+    if limit: todo = todo[:limit]
+    print(f"Reparation : {len(todo)} jeu(x) a traiter (sur {total} incomplets)", flush=True)
+    fl = fs = 0
+    for n, g in enumerate(todo, 1):
+        try:
+            time.sleep(PAUSE); html = get(g["url"])
+            if not html: print(f"  ! fiche illisible : {g['title']}", flush=True); continue
+            tag = []
+            if needs_links(g):
+                had = bool(g.get("emu_link")); ok = refresh_links(g, html); fl += ok
+                tag.append("liens " + ("OK" if ok else "incomplets"))
+            if not g.get("shots_ok"):
+                shots, found = extract_shots(html)
+                if found: put_shots(g, shots, True); fs += 1; tag.append(f"captures OK ({len(shots)})")
+                elif STEAM_ON and steam_fill(g): fs += 1; tag.append(f"captures Steam ({len(g['images'])})")
+                elif shots and g.get("images") != shots: put_shots(g, shots, False); tag.append("captures : image de secours")
+                else: tag.append("captures : pas de carrousel")
+            tail_fields(g); print(f"  {g['title']} : " + ", ".join(tag), flush=True)
+        except Exception as e:
+            print(f"  ! erreur sur {g.get('title')} : {e}", flush=True)
+        if save and n % 20 == 0: save()
+    left_l = [g["title"] for g in data["games"] if needs_links(g)]
+    left_s = [g["title"] for g in data["games"] if not g.get("shots_ok")]
+    print(f"Reparation terminee : {fl} liens complets, {fs} jeux avec carrousel", flush=True)
+    print(f"Restent incomplets : {len(left_l)} jeu(x) (liens), {len(left_s)} jeu(x) (captures)", flush=True)
+    if left_l: print("  liens :", "; ".join(left_l[:25]), flush=True)
+
 def main():
     ap = argparse.ArgumentParser(); ap.add_argument("--recheck", action="store_true")
     ap.add_argument("--full", action="store_true", help="lire toutes les pages du catalogue")
     ap.add_argument("--shots", action="store_true", help="seulement rattraper les captures manquantes")
-    ap.add_argument("--links", action="store_true", help="reconstruire les liens des jeux sans links_ok (tous)"); a = ap.parse_args()
+    ap.add_argument("--links", action="store_true", help="reconstruire les liens des jeux sans links_ok (tous)")
+    ap.add_argument("--repair", action="store_true", help="retrouver liens ET captures manquants (tous les jeux incomplets)")
+    ap.add_argument("--reverify", action="store_true", help="avec --repair : retester aussi tous les liens existants")
+    ap.add_argument("--steam", action="store_true", help="completer les captures manquantes avec Steam (sans lire apkvision)"); a = ap.parse_args()
     data = json.loads(JSON_PATH.read_text(encoding="utf-8")); old = len(data["games"])
+    def save():
+        data["total_games"] = len(data["games"])
+        JSON_PATH.write_text(json.dumps(data, ensure_ascii=False, indent=2), encoding="utf-8")
     if a.recheck:
-        recheck(data)
+        recheck(data); repair(data, 0, save)           # hebdo : retest de tous les liens + reparation complete
+    elif a.repair:
+        if a.reverify: recheck(data); save()
+        repair(data, 0, save)
+    elif a.steam:
+        steam_backfill(data, save)
     elif a.shots:
         backfill_shots(data)
     elif a.links:
@@ -305,8 +427,7 @@ def main():
                     g["new_game_status"] = False
         data["games"] = built + data["games"]          # nouveaux jeux en tete
         print(f"{len(built)} ajoute(s), {mises} mis(es) a jour", flush=True)
-        backfill_shots(data)                           # rattrape les anciens jeux sans captures
-        backfill_links(data, int(os.environ.get("LINKS_BATCH", "80")))   # rattrape les liens (80 jeux max par passage)
+        repair(data, int(os.environ.get("REPAIR_BATCH", "60")), save)   # quotidien : liens + captures manquants (60 jeux max par passage)
     if len(data["games"]) < old:
         print("Moins de jeux qu'avant : rien n'est ecrit."); sys.exit(1)
     data["total_games"] = len(data["games"])
