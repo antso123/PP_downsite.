@@ -10,6 +10,7 @@
 Regles de securite : ne jamais reduire le nombre de jeux, ne rien ecrire si trop d'echecs."""
 import argparse, json, os, re, sys, time
 from difflib import SequenceMatcher
+from concurrent.futures import ThreadPoolExecutor
 from collections import Counter
 from pathlib import Path
 from urllib.parse import urljoin, urlparse
@@ -149,12 +150,25 @@ def ext_of(url):
     m = re.search(r"\.([A-Za-z0-9]{1,6})$", urlparse(url).path)
     return m.group(1).upper() if m else None
 
+KNOWN = {"APK", "XAPK", "OBB", "PKG", "ZIP", "7Z", "RAR", "ISO", "DLL", "EXE", "IPA", "XZ", "ROMFS", "BIN", "TAR", "GZ", "NSP", "XCI"}
+
+def is_site_file(url):
+    """fichier heberge par apkvision (dl.apkvision.org/net, dl2...) ; sinon hebergeur externe (pixeldrain, gofile, drive...)."""
+    return bool(re.match(r"dl2?\.apkvision\.(org|net)$", urlparse(url).netloc.lower()))
+
 def ftype(label, url=""):
-    """type du fichier : extension de l'URL (fiable) sinon dernier mot du libelle (ex. '... GB · DLL')."""
+    """type du fichier : extension de l'URL (fichiers apkvision) ; hebergeurs externes : dernier mot du libelle ('... GB · ZIP')."""
+    m = re.search(r"[·\s]([A-Za-z0-9]{2,5})\s*$", (label or "").strip()); tok = m.group(1).upper() if m else None
+    if url and not is_site_file(url) and tok in KNOWN: return tok
     e = ext_of(url)
-    if e: return e
-    m = re.search(r"[·\s]([A-Za-z0-9]{2,5})\s*$", (label or "").strip())
-    return m.group(1).upper() if m else "OTHER"
+    return e or tok or "OTHER"
+
+def check_any(url, tries=6):
+    """fichiers apkvision : verification complete. Hebergeurs externes (page web, pas fichier) : on ne declare mort que sur 404/410."""
+    if is_site_file(url): return check(url, tries)
+    info = check(url, 2); info["bytes"] = None
+    info["verified"] = info["status"] not in (404, 410)
+    return info
 
 def file_size(text):
     m = SIZE.search(text or ""); return m.group(0) if m else None
@@ -179,12 +193,16 @@ def download_files(btns):
             hu = urljoin(u, a["href"])
             if DL.match(hu): found[hu] = a.get_text(" ", strip=True)
         for hu in DL.findall(h): found.setdefault(hu.rstrip(".,;"), "")
+        for a in BeautifulSoup(h, "html.parser").select("a.fdl-btn[href]"):      # boutons vers hebergeurs externes (pixeldrain, gofile, drive, mega...)
+            hu = a["href"].strip()
+            if hu.startswith("http") and not urlparse(hu).netloc.lower().endswith("apkvision.org"):
+                found.setdefault(hu, a.get_text(" ", strip=True))
         is_obb = bool(re.search(r"obb|cache", txt, re.I))
         for hu, lab in found.items():
             if hu in seen: continue
             seen.add(hu); full = lab or txt; t = ftype(full, hu)
             links.append({"label": full, "url": hu, "type": "obb" if is_obb and t not in ("APK", "XAPK") else t.lower(),
-                          "file": t, "button": txt, **check(hu), "size": file_size(full) or file_size(txt)})
+                          "file": t, "button": txt, **check_any(hu), "size": file_size(full) or file_size(txt)})
     return links, ok
 
 def size_info(g, btns):
@@ -196,9 +214,16 @@ def size_info(g, btns):
     g["download_size"] = next((s["size"] for s in sc if "size" in s), None)
     g["obb_expected"] = any("text-obb" in s for s in sc)
 
-def _key(u):
-    p = urlparse(u); return (re.sub(r"^dl2?\.", "", p.netloc.lower()), p.path)
-def _rank(l): return (0 if l.get("verified") else 1, 1 if urlparse(l["url"]).netloc.lower().startswith("dl2.") else 0)
+HOST_PREF = ("pixeldrain", "mega", "mediafire", "drive.google", "gofile")
+def _host_rank(u):
+    if is_site_file(u): return 0 if urlparse(u).netloc.lower().startswith("dl.") else 1
+    h = urlparse(u).netloc.lower()
+    return 2 + next((i for i, k in enumerate(HOST_PREF) if k in h), len(HOST_PREF))
+def _key(l):
+    if is_site_file(l["url"]):
+        p = urlparse(l["url"]); return (re.sub(r"^dl2?\.", "", p.netloc.lower()), p.path)
+    return ("ext", l.get("button") or re.sub(r"\s*·\s*[^·]*?(?=\s\d)", "", l.get("label", "")), l["file"])   # miroirs d'un meme bouton
+def _rank(l): return (0 if l.get("verified") else 1, _host_rank(l["url"]))
 
 def derive(g):
     """champs derives des download_links : emu_link, obb_link, data_links (TOUT sauf apk/xapk, serveur 2 en 'mirror'), flags."""
@@ -210,13 +235,15 @@ def derive(g):
     apk = next(iter(sorted([l for l in links if l["file"] in ("APK", "XAPK") and l.get("verified")], key=_rank)), None)
     groups = {}
     for l in links:
-        if l["file"] not in ("APK", "XAPK"): groups.setdefault(_key(l["url"]), []).append(l)
+        if l["file"] not in ("APK", "XAPK"): groups.setdefault(_key(l), []).append(l)
     data = []
     for ms in groups.values():
         ms = sorted(ms, key=_rank); p = ms[0]
-        data.append({"type": p["file"], "role": "obb" if any(x["type"] == "obb" for x in ms) else "data", "size": p.get("size"),
-                     "bytes": p.get("bytes"), "url": p["url"], "mirror": ms[1]["url"] if len(ms) > 1 else None,
-                     "verified": any(x.get("verified") for x in ms), "label": p.get("label")})
+        d = {"type": p["file"], "role": "obb" if any(x["type"] == "obb" for x in ms) else "data", "size": p.get("size"),
+             "bytes": p.get("bytes"), "url": p["url"], "mirror": ms[1]["url"] if len(ms) > 1 else None,
+             "verified": any(x.get("verified") for x in ms), "label": p.get("label")}
+        if len(ms) > 2: d["mirrors"] = [x["url"] for x in ms[2:]]          # autres miroirs (ex. Google Drive, Gofile)
+        data.append(d)
     obb = next((d for d in data if d["role"] == "obb" and d["verified"]), None)
     g["emu_link"] = apk["url"] if apk else None; g["direct_apk"] = g["emu_link"]
     g["obb_link"] = obb["url"] if obb else None
@@ -224,7 +251,7 @@ def derive(g):
     g["obb_missing"] = bool(g.get("obb_expected") and not g["obb_link"])
 
 def tail_fields(g):
-    for k in ("steam_appid", "shots_ok", "links_ok", "new_game_status"):   # ces champs restent a la fin, dans cet ordre
+    for k in ("shots_ok", "links_ok", "new_game_status"):       # ces champs restent a la fin, dans cet ordre
         if k in g: g[k] = g.pop(k)
 
 def refresh_links(g, html=None):
@@ -261,13 +288,16 @@ def backfill_links(data, limit=0):
 
 # ------------------------------------------------------------------- modes
 def recheck(data):
+    """retest de tous les liens (4 en parallele, progression affichee). 429/erreur : on garde l'ancien etat."""
+    links = [l for g in data["games"] for l in g.get("download_links", [])]
+    def one(l): time.sleep(0.2); return l, check_any(l["url"], tries=3)
     n = 0
-    for g in data["games"]:
-        for l in g.get("download_links", []):
-            time.sleep(0.4); info = check(l["url"]); n += 1
-            if info["status"] == 200: l.update(info)
-            elif info["status"] in (404, 410): l.update(info)          # 429/erreur : on garde l'ancien etat
-        derive(g)
+    with ThreadPoolExecutor(max_workers=4) as ex:
+        for l, info in ex.map(one, links):
+            n += 1
+            if info["status"] in (200, 404, 410): l.update(info)
+            if n % 50 == 0: print(f"  {n}/{len(links)} liens testes", flush=True)
+    for g in data["games"]: derive(g)
     print(f"{n} liens reverifies", flush=True)
 
 # ------------------------------------------------------------------- captures Steam (secours quand apkvision n'a pas de carrousel)
@@ -343,7 +373,9 @@ def steam_backfill(data, save=None):
 # ------------------------------------------------------------------- reparation
 def needs_links(g):
     L = g.get("download_links") or []
-    return (not g.get("links_ok")) or not L or not g.get("emu_link") or bool(g.get("obb_missing")) or any(not l.get("verified") for l in L)
+    return ((not g.get("links_ok")) or not L or not g.get("emu_link") or bool(g.get("obb_missing"))
+            or any(not l.get("verified") for l in L)
+            or (len(g.get("size_candidates") or []) > 1 and not g.get("data_links")))   # bouton OBB/ZIP present mais aucun fichier retrouve
 
 def repair(data, limit=0, save=None):
     """retrouve les liens manquants/casses ET les captures manquantes (une seule lecture de fiche par jeu).
