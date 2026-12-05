@@ -73,6 +73,7 @@ const admDown = document.querySelector(".adm-down");
 const ext = document.querySelector(".Back");
 const index = document.querySelector(".indication");
 
+
 if (sessionStorage.getItem("pointVu") === "true") {
   index.style.display = "none";
 }
@@ -92,14 +93,11 @@ admDown.addEventListener(
   { once: true },
 );
 
-ext.addEventListener(
-  "click",
-  (e) => {
-    e.preventDefault();
-    setTimeout(() => {
-      index.classList.add("hidden");
-      sessionStorage.setItem("pointVu", "true");
-    }, 10);
-  },
-  
-);
+ext.addEventListener("click", (e) => {
+  e.preventDefault();
+  setTimeout(() => {
+    index.classList.add("hidden");
+    sessionStorage.setItem("pointVu", "true");
+  }, 10);
+});
+

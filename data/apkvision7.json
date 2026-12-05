@@ -30,7 +30,10 @@
         ]
       },
       "images": [
-        "https://apkvision.org/wp-content/uploads/2026/12/no_im_not_a_human-square.jpg"
+        "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3180070/9c147177c6a51ec3e354e9e8964c95c86dc9a238/ss_9c147177c6a51ec3e354e9e8964c95c86dc9a238.1920x1080.jpg?t=1796127036",
+        "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3180070/3e6ae30c9be167959e94b3bfdf69e271c350b423/ss_3e6ae30c9be167959e94b3bfdf69e271c350b423.1920x1080.jpg?t=1796127036",
+        "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3180070/20a1516849b25cb3e1de4609642510f8d8375122/ss_20a1516849b25cb3e1de4609642510f8d8375122.1920x1080.jpg?t=1796127036",
+        "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3180070/ee2666c2237c459fa0f521fa0e25dae3daf6313a/ss_ee2666c2237c459fa0f521fa0e25dae3daf6313a.1920x1080.jpg?t=1796127036"
       ],
       "download_links": [
         {
@@ -59,7 +62,8 @@
       "data_links": [],
       "has_data_files": false,
       "obb_missing": false,
-      "shots_ok": false,
+      "steam_appid": 3180070,
+      "shots_ok": true,
       "links_ok": true,
       "new_game_status": true
     },
@@ -190,7 +194,10 @@
         ]
       },
       "images": [
-        "https://apkvision.org/wp-content/uploads/2026/12/dusk-square.png"
+        "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/519860/ss_1ed571301ad0b5f952fc4e793d7357084405c467.1920x1080.jpg?t=1767216306",
+        "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/519860/ss_e2f865387e9e82dbb80be51a58ab7473d825be6f.1920x1080.jpg?t=1767216306",
+        "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/519860/ss_b2668c79d271be9b62a988682e30683ac8e5f410.1920x1080.jpg?t=1767216306",
+        "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/519860/ss_c06144635326bc14ee7ee3ab07c2f5b00248d499.1920x1080.jpg?t=1767216306"
       ],
       "download_links": [
         {
@@ -219,7 +226,8 @@
       "data_links": [],
       "has_data_files": false,
       "obb_missing": false,
-      "shots_ok": false,
+      "steam_appid": 519860,
+      "shots_ok": true,
       "links_ok": true,
       "new_game_status": true
     },
@@ -250,7 +258,10 @@
         ]
       },
       "images": [
-        "https://apkvision.org/wp-content/uploads/2026/12/portal-companion-collection.png"
+        "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/400/0000002582.1920x1080.jpg?t=1745368554",
+        "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/400/0000002583.1920x1080.jpg?t=1745368554",
+        "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/400/0000002584.1920x1080.jpg?t=1745368554",
+        "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/400/0000002585.1920x1080.jpg?t=1745368554"
       ],
       "download_links": [
         {
@@ -279,7 +290,8 @@
       "data_links": [],
       "has_data_files": false,
       "obb_missing": false,
-      "shots_ok": false,
+      "steam_appid": 400,
+      "shots_ok": true,
       "links_ok": true,
       "new_game_status": true
     },
@@ -373,7 +385,10 @@
         ]
       },
       "images": [
-        "https://apkvision.org/wp-content/uploads/2026/12/fallout-new-vegas.jpg"
+        "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/22380/ss_62f8d0b006935ff6de7fe276f713e7d15e579bc9.1920x1080.jpg?t=1765992876",
+        "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/22380/ss_ec8a28942fcb5cb15718f949ab81124932a5084d.1920x1080.jpg?t=1765992876",
+        "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/22380/ss_f703adcb9aa1d718a39288adf7d2e1b4dc0e568a.1920x1080.jpg?t=1765992876",
+        "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/22380/ss_e05e3697347c076d3382188bcf883339cf6144d5.1920x1080.jpg?t=1765992876"
       ],
       "download_links": [
         {
@@ -439,7 +454,8 @@
       ],
       "has_data_files": true,
       "obb_missing": false,
-      "shots_ok": false,
+      "steam_appid": 22380,
+      "shots_ok": true,
       "links_ok": true,
       "new_game_status": true
     },
@@ -470,7 +486,10 @@
         ]
       },
       "images": [
-        "https://apkvision.org/wp-content/uploads/2026/12/fallout-3-game-of-the-year-edition-140x140.avif"
+        "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/22370/ss_87fb57e11912a692f29614f88411d0db2cba405a.1920x1080.jpg?t=1732208097",
+        "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/22370/ss_d770133d0a0c1b9b73fa31f20f29fe6617b73cfb.1920x1080.jpg?t=1732208097",
+        "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/22370/ss_2405f21839a5cec01918a5f6fe7cae0b80422107.1920x1080.jpg?t=1732208097",
+        "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/22370/ss_37398576af0f80af58744b56a24b8526833f2efb.1920x1080.jpg?t=1732208097"
       ],
       "download_links": [
         {
@@ -536,7 +555,8 @@
       ],
       "has_data_files": true,
       "obb_missing": false,
-      "shots_ok": false,
+      "steam_appid": 22370,
+      "shots_ok": true,
       "links_ok": true,
       "new_game_status": true
     },
@@ -567,7 +587,10 @@
         ]
       },
       "images": [
-        "https://apkvision.org/wp-content/uploads/2026/12/artworks-i3tZRFz5mIUOeo9q-JtXYMg-t1080x1080.jpg"
+        "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2498890/477d5be37caebd6a17af6af32f0aec8cb9493cbd/ss_477d5be37caebd6a17af6af32f0aec8cb9493cbd.1920x1080.jpg?t=1794710380",
+        "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2498890/0a1078646ad9a021f53931d12f7c33ba433e553f/ss_0a1078646ad9a021f53931d12f7c33ba433e553f.1920x1080.jpg?t=1794710380",
+        "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2498890/01510a33b2883e229b18c5b502c30a1e27f57af6/ss_01510a33b2883e229b18c5b502c30a1e27f57af6.1920x1080.jpg?t=1794710380",
+        "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2498890/e766d671cc934c85ae6bb97eeb56e4543cef6505/ss_e766d671cc934c85ae6bb97eeb56e4543cef6505.1920x1080.jpg?t=1794710380"
       ],
       "download_links": [
         {
@@ -596,7 +619,8 @@
       "data_links": [],
       "has_data_files": false,
       "obb_missing": false,
-      "shots_ok": false,
+      "steam_appid": 2498890,
+      "shots_ok": true,
       "links_ok": true,
       "new_game_status": true
     },
@@ -756,6 +780,7 @@
       "obb_expected": false,
       "obb_missing": false,
       "has_data_files": false,
+      "steam_appid": null,
       "shots_ok": false,
       "links_ok": true,
       "new_game_status": false
@@ -891,7 +916,10 @@
         ]
       },
       "images": [
-        "https://apkvision.org/wp-content/uploads/2026/12/trackmania_united_forever-square.jpg"
+        "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/7200/0000001517.1920x1080.jpg?t=1680016410",
+        "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/7200/0000001518.1920x1080.jpg?t=1680016410",
+        "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/7200/0000001519.1920x1080.jpg?t=1680016410",
+        "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/7200/0000001520.1920x1080.jpg?t=1680016410"
       ],
       "download_links": [
         {
@@ -957,7 +985,8 @@
       "obb_expected": false,
       "obb_missing": false,
       "has_data_files": true,
-      "shots_ok": false,
+      "steam_appid": 7200,
+      "shots_ok": true,
       "links_ok": true,
       "new_game_status": false
     },
@@ -1084,9 +1113,9 @@
           "type": "obb",
           "file": "RAR",
           "button": "Download OBB/Cache v0.1.5 16.76 GB OBB",
-          "verified": false,
-          "status": 429,
-          "bytes": 124,
+          "verified": true,
+          "status": 200,
+          "bytes": 17998416872,
           "size": "16.76 GB"
         }
       ],
@@ -1747,12 +1776,59 @@
           "status": 200,
           "bytes": 158723696,
           "size": "151.37 MB"
+        },
+        {
+          "label": "Download OBB / Cache · Pixeldrain 20.9 GB · ZIP",
+          "url": "https://pixeldrain.com/d/KPQSDUyf/prey_2017/Prey_base_game_md5_1a61d5f3f4a9020de6106be906a38af3.zip",
+          "type": "obb",
+          "file": "ZIP",
+          "button": "Download OBB/Cache v0.1-dev 20.9 GB OBB",
+          "verified": true,
+          "status": 200,
+          "bytes": null,
+          "size": "20.9 GB"
+        },
+        {
+          "label": "Download OBB / Cache · Mirror 2 20.9 GB · ZIP",
+          "url": "https://gofile.io/d/MEauVKEV",
+          "type": "obb",
+          "file": "ZIP",
+          "button": "Download OBB/Cache v0.1-dev 20.9 GB OBB",
+          "verified": true,
+          "status": 200,
+          "bytes": null,
+          "size": "20.9 GB"
+        },
+        {
+          "label": "Download OBB / Cache · Google Drive 20.9 GB · ZIP",
+          "url": "https://drive.google.com/file/d/1NGfu3n-Q1UJb3YE1Vo0MO1LWyX_QXYjb/view",
+          "type": "obb",
+          "file": "ZIP",
+          "button": "Download OBB/Cache v0.1-dev 20.9 GB OBB",
+          "verified": true,
+          "status": 200,
+          "bytes": null,
+          "size": "20.9 GB"
         }
       ],
       "emu_link": "https://dl.apkvision.org/prey/Prey-v0.1-dev-APKVISION.apk",
       "direct_apk": "https://dl.apkvision.org/prey/Prey-v0.1-dev-APKVISION.apk",
-      "obb_link": null,
-      "data_links": [],
+      "obb_link": "https://pixeldrain.com/d/KPQSDUyf/prey_2017/Prey_base_game_md5_1a61d5f3f4a9020de6106be906a38af3.zip",
+      "data_links": [
+        {
+          "type": "ZIP",
+          "role": "obb",
+          "size": "20.9 GB",
+          "bytes": null,
+          "url": "https://pixeldrain.com/d/KPQSDUyf/prey_2017/Prey_base_game_md5_1a61d5f3f4a9020de6106be906a38af3.zip",
+          "mirror": "https://drive.google.com/file/d/1NGfu3n-Q1UJb3YE1Vo0MO1LWyX_QXYjb/view",
+          "verified": true,
+          "label": "Download OBB / Cache · Pixeldrain 20.9 GB · ZIP",
+          "mirrors": [
+            "https://gofile.io/d/MEauVKEV"
+          ]
+        }
+      ],
       "size_candidates": [
         {
           "text": "Download APK v0.1-dev 151.37 MB · Full APK",
@@ -1765,8 +1841,8 @@
       ],
       "download_size": "151.37 MB",
       "obb_expected": true,
-      "obb_missing": true,
-      "has_data_files": false,
+      "obb_missing": false,
+      "has_data_files": true,
       "shots_ok": true,
       "links_ok": true
     },
@@ -3202,7 +3278,10 @@
         ]
       },
       "images": [
-        "https://apkvision.org/wp-content/uploads/2026/11/mafia-2.png"
+        "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1030830/ss_d29c8180a12271dd692e5601af95a82c0e016b98.1920x1080.jpg?t=1795032851",
+        "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1030830/ss_f6d60fcb54fce33e1365861d472508a7f6350d2a.1920x1080.jpg?t=1795032851",
+        "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1030830/ss_dc2a279273bd3f92401bda589e3220f119c40dcb.1920x1080.jpg?t=1795032851",
+        "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1030830/ss_d95de409e6b7e123348e1c9fc42277232901e613.1920x1080.jpg?t=1795032851"
       ],
       "download_links": [
         {
@@ -3215,12 +3294,34 @@
           "status": 200,
           "bytes": 120302562,
           "size": "114.73 MB"
+        },
+        {
+          "label": "Download OBB / Cache · Mirror 1 8.7 GB · OBB",
+          "url": "https://gofile.io/d/t0LWs53k",
+          "type": "obb",
+          "file": "OBB",
+          "button": "Download OBB/Cache v0.1.7 8.7 GB OBB",
+          "verified": true,
+          "status": 200,
+          "bytes": null,
+          "size": "8.7 GB"
         }
       ],
       "emu_link": "https://dl.apkvision.org/mafia-2/Mafia-II-v0.1.7-APKVISION.apk?v=2210c5576ca6033c",
       "direct_apk": "https://dl.apkvision.org/mafia-2/Mafia-II-v0.1.7-APKVISION.apk?v=2210c5576ca6033c",
-      "obb_link": null,
-      "data_links": [],
+      "obb_link": "https://gofile.io/d/t0LWs53k",
+      "data_links": [
+        {
+          "type": "OBB",
+          "role": "obb",
+          "size": "8.7 GB",
+          "bytes": null,
+          "url": "https://gofile.io/d/t0LWs53k",
+          "mirror": null,
+          "verified": true,
+          "label": "Download OBB / Cache · Mirror 1 8.7 GB · OBB"
+        }
+      ],
       "size_candidates": [
         {
           "text": "Download APK v0.1.7 114.73 MB · Full APK",
@@ -3233,9 +3334,10 @@
       ],
       "download_size": "114.73 MB",
       "obb_expected": true,
-      "obb_missing": true,
-      "has_data_files": false,
-      "shots_ok": false,
+      "obb_missing": false,
+      "has_data_files": true,
+      "steam_appid": 1030830,
+      "shots_ok": true,
       "links_ok": true
     },
     {
@@ -3346,21 +3448,10 @@
       "edition": "Full",
       "version": "v1.0",
       "images": [
-        "https://apkvision.org/wp-content/uploads/2026/11/the-coma-3-bloodlines-131x140.avif",
-        "https://apkvision.org/wp-content/uploads/2019/06/human-fall-flat-1-apk-icon-150x150.png",
-        "https://apkvision.org/wp-content/uploads/2025/11/red-dead-redemption-netflix-apk-icon-150x150.png",
-        "https://apkvision.org/wp-content/uploads/2024/11/poppy-playtime-chapter-3-apk-icon-150x150.png",
-        "https://apkvision.org/wp-content/uploads/2026/03/easy-delivery-co-apk-icon-150x150.png",
-        "https://apkvision.org/wp-content/uploads/2020/01/very-little-nightmares-3-apk-icon-150x150.png",
-        "https://apkvision.org/wp-content/uploads/2025/10/planet-of-lana-1-apk-icon-150x150.jpg",
-        "https://apkvision.org/wp-content/uploads/2026/08/sally-face-apk-icon-150x150.png",
-        "https://apkvision.org/wp-content/uploads/2021/05/60-seconds-reatomized-apk-icon-150x150.png",
-        "https://apkvision.org/wp-content/uploads/2021/12/alien-isolation-apk-icon-150x150.png",
-        "https://apkvision.org/wp-content/uploads/2025/07/subnautica-apk-icon-150x150.png",
-        "https://apkvision.org/wp-content/uploads/2020/10/grand-theft-auto-san-andreas-apk-icon-150x150.png",
-        "https://apkvision.org/wp-content/uploads/2020/01/minecraft-play-with-friends-apk-icon-150x150.png",
-        "https://apkvision.org/wp-content/uploads/2019/09/NBA-2K20-apk-icon-150x150.jpg",
-        "https://apkvision.org/wp-content/uploads/2017/09/2820-apk-icon-150x150.jpg"
+        "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3885590/23b83b09d6d0ce853285c9a1906d2c38d894019f/ss_23b83b09d6d0ce853285c9a1906d2c38d894019f.1920x1080.jpg?t=1783990147",
+        "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3885590/38c0a35f4b389693d2ac287a5ec751cb64f72dbf/ss_38c0a35f4b389693d2ac287a5ec751cb64f72dbf.1920x1080.jpg?t=1783990147",
+        "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3885590/5b264bafab3e44d15539c19c07dabde658b5c3ba/ss_5b264bafab3e44d15539c19c07dabde658b5c3ba.1920x1080.jpg?t=1783990147",
+        "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3885590/22cb079d73f27fba276dad17dfa867d0c49ad50a/ss_22cb079d73f27fba276dad17dfa867d0c49ad50a.1920x1080.jpg?t=1783990147"
       ],
       "description": "The Coma 3: Bloodlines is a 2D survival horror adventure set in a terrifying alternate reality inspired by Korean urban legends. Explore the dark secrets",
       "short_description": "The Coma 3: Bloodlines is a 2D survival horror adventure set in a terrifying alternate reality inspired by Korean urban legends. Explore the dark secrets",
@@ -3407,6 +3498,8 @@
       "obb_missing": false,
       "data_links": [],
       "has_data_files": false,
+      "steam_appid": 3885590,
+      "shots_ok": true,
       "links_ok": true
     },
     {
@@ -3628,6 +3721,7 @@
       "obb_missing": false,
       "data_links": [],
       "has_data_files": false,
+      "steam_appid": null,
       "shots_ok": false,
       "links_ok": true
     },
@@ -4618,12 +4712,34 @@
           "status": 200,
           "bytes": 63474429,
           "size": "60.53 MB"
+        },
+        {
+          "label": "Download OBB / Cache · Pixeldrain 2.62 GB · OBB",
+          "url": "https://pixeldrain.com/u/rYjttWok",
+          "type": "obb",
+          "file": "OBB",
+          "button": "Download OBB/Cache v0.1.0-alpha.7 2.62 GB OBB",
+          "verified": true,
+          "status": 200,
+          "bytes": null,
+          "size": "2.62 GB"
         }
       ],
       "emu_link": "https://dl.apkvision.org/sonic-adventure-2/Sonic-Adventure-2-v0.1.0-alpha.7-apkvision.apk",
       "direct_apk": "https://dl.apkvision.org/sonic-adventure-2/Sonic-Adventure-2-v0.1.0-alpha.7-apkvision.apk",
-      "obb_link": null,
-      "data_links": [],
+      "obb_link": "https://pixeldrain.com/u/rYjttWok",
+      "data_links": [
+        {
+          "type": "OBB",
+          "role": "obb",
+          "size": "2.62 GB",
+          "bytes": null,
+          "url": "https://pixeldrain.com/u/rYjttWok",
+          "mirror": null,
+          "verified": true,
+          "label": "Download OBB / Cache · Pixeldrain 2.62 GB · OBB"
+        }
+      ],
       "size_candidates": [
         {
           "text": "Download APK v0.1.0-alpha.7 60.53 MB · Full APK",
@@ -4636,8 +4752,8 @@
       ],
       "download_size": "60.53 MB",
       "obb_expected": true,
-      "obb_missing": true,
-      "has_data_files": false,
+      "obb_missing": false,
+      "has_data_files": true,
       "shots_ok": true,
       "links_ok": true
     },
@@ -5435,12 +5551,34 @@
           "status": 200,
           "bytes": 47861134,
           "size": "45.64 MB"
+        },
+        {
+          "label": "Download OBB / Cache · Google Drive 17 Gb · OBB",
+          "url": "https://drive.google.com/file/d/1CyrGQ9epsPNGzn1OkqIQS3y8NUg9BBBm/view",
+          "type": "obb",
+          "file": "OBB",
+          "button": "Download OBB/Cache v1.2.0 17 Gb OBB",
+          "verified": false,
+          "status": 404,
+          "bytes": null,
+          "size": "17 Gb"
         }
       ],
       "emu_link": "https://dl.apkvision.org/lost-odyssey/Lost-Odyssey-Recomp-v1.2.0-apkvision.apk",
       "direct_apk": "https://dl.apkvision.org/lost-odyssey/Lost-Odyssey-Recomp-v1.2.0-apkvision.apk",
       "obb_link": null,
-      "data_links": [],
+      "data_links": [
+        {
+          "type": "OBB",
+          "role": "obb",
+          "size": "17 Gb",
+          "bytes": null,
+          "url": "https://drive.google.com/file/d/1CyrGQ9epsPNGzn1OkqIQS3y8NUg9BBBm/view",
+          "mirror": null,
+          "verified": false,
+          "label": "Download OBB / Cache · Google Drive 17 Gb · OBB"
+        }
+      ],
       "size_candidates": [
         {
           "text": "Download APK v1.2.0 45.64 MB · Full APK",
@@ -5454,7 +5592,7 @@
       "download_size": "45.64 MB",
       "obb_expected": true,
       "obb_missing": true,
-      "has_data_files": false,
+      "has_data_files": true,
       "shots_ok": true,
       "links_ok": true
     },
@@ -5597,12 +5735,45 @@
           "status": 200,
           "bytes": 181321550,
           "size": "172.92 MB"
+        },
+        {
+          "label": "Download OBB / Cache · Pixeldrain 4.36 GB · OBB",
+          "url": "https://pixeldrain.com/u/b33cbNoq",
+          "type": "obb",
+          "file": "OBB",
+          "button": "Download OBB/Cache v0.4-dev 4.36 GB OBB",
+          "verified": true,
+          "status": 200,
+          "bytes": null,
+          "size": "4.36 GB"
+        },
+        {
+          "label": "Download OBB / Cache · Google Drive 4.36 GB · OBB",
+          "url": "https://drive.google.com/file/d/1Pbap21fkoErmQtlTIXzM1H1TIB3LhLa_/view",
+          "type": "obb",
+          "file": "OBB",
+          "button": "Download OBB/Cache v0.4-dev 4.36 GB OBB",
+          "verified": true,
+          "status": 200,
+          "bytes": null,
+          "size": "4.36 GB"
         }
       ],
       "emu_link": "https://dl.apkvision.org/the-void/The-Void-v0.4-dev-full-apkvision.apk",
       "direct_apk": "https://dl.apkvision.org/the-void/The-Void-v0.4-dev-full-apkvision.apk",
-      "obb_link": null,
-      "data_links": [],
+      "obb_link": "https://pixeldrain.com/u/b33cbNoq",
+      "data_links": [
+        {
+          "type": "OBB",
+          "role": "obb",
+          "size": "4.36 GB",
+          "bytes": null,
+          "url": "https://pixeldrain.com/u/b33cbNoq",
+          "mirror": "https://drive.google.com/file/d/1Pbap21fkoErmQtlTIXzM1H1TIB3LhLa_/view",
+          "verified": true,
+          "label": "Download OBB / Cache · Pixeldrain 4.36 GB · OBB"
+        }
+      ],
       "size_candidates": [
         {
           "text": "Download APK v0.4-dev 172.92 MB · Full APK",
@@ -5615,8 +5786,8 @@
       ],
       "download_size": "172.92 MB",
       "obb_expected": true,
-      "obb_missing": true,
-      "has_data_files": false,
+      "obb_missing": false,
+      "has_data_files": true,
       "shots_ok": true,
       "links_ok": true
     },
@@ -5702,6 +5873,7 @@
         }
       ],
       "has_data_files": true,
+      "steam_appid": null,
       "shots_ok": false,
       "links_ok": true
     },
@@ -6084,6 +6256,7 @@
       "obb_missing": false,
       "data_links": [],
       "has_data_files": false,
+      "steam_appid": null,
       "shots_ok": false,
       "links_ok": true
     },
@@ -7882,7 +8055,10 @@
       "edition": "Full",
       "version": "v1.1.11",
       "images": [
-        "https://apkvision.org/wp-content/uploads/2026/10/halo-spartan-assault.webp"
+        "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/277430/ss_3bf0f47b66448c768f5c3edd05b2290898a5c732.1920x1080.jpg?t=1786379281",
+        "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/277430/ss_8a1fbef841c6513f8086e8ea8034135bd81385b8.1920x1080.jpg?t=1786379281",
+        "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/277430/ss_7199e31aca3ca2ff2e9d27945eed4786d155a1de.1920x1080.jpg?t=1786379281",
+        "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/277430/ss_683ea0ae83e53d3c882c84e44f6532f52d7997a1.1920x1080.jpg?t=1786379281"
       ],
       "description": "Halo: Spartan Assault brings the legendary Halo universe to mobile devices in an action-packed top-down shooter. Take control of a Spartan supersoldier,",
       "short_description": "Halo: Spartan Assault brings the legendary Halo universe to mobile devices in an action-packed top-down shooter. Take control of a Spartan supersoldier,",
@@ -7931,7 +8107,8 @@
       "obb_missing": false,
       "data_links": [],
       "has_data_files": false,
-      "shots_ok": false,
+      "steam_appid": 277430,
+      "shots_ok": true,
       "links_ok": true
     },
     {
@@ -7943,7 +8120,10 @@
       "edition": "Full",
       "version": "v0.1.1",
       "images": [
-        "https://apkvision.org/wp-content/uploads/2026/10/need-for-speed-underground.jpg"
+        "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1262540/ss_76eb69e48a6a0cc256603c2aa0844e5e6d5c8168.1920x1080.jpg?t=1777394657",
+        "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1262540/ss_ad382cfc061e95973844fccaf96e1c37813827a3.1920x1080.jpg?t=1777394657",
+        "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1262540/ss_875f91e73aa07254c7d30467f3c86ead6c6e19a7.1920x1080.jpg?t=1777394657",
+        "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1262540/ss_cea4c1efa87963e26afb2f5d70a982685980432f.1920x1080.jpg?t=1777394657"
       ],
       "description": "Need for Speed: Underground brings the legendary street racing experience to Android. Race through neon-lit city streets, customize your cars, compete",
       "short_description": "Need for Speed: Underground brings the legendary street racing experience to Android. Race through neon-lit city streets, customize your cars, compete",
@@ -8027,7 +8207,8 @@
         }
       ],
       "has_data_files": true,
-      "shots_ok": false,
+      "steam_appid": 1262540,
+      "shots_ok": true,
       "links_ok": true
     },
     {
@@ -13272,6 +13453,7 @@
       "obb_expected": false,
       "obb_missing": false,
       "has_data_files": false,
+      "steam_appid": null,
       "shots_ok": false,
       "links_ok": true
     },
@@ -13712,12 +13894,34 @@
           "status": 200,
           "bytes": 50215138,
           "size": "47.89 MB"
+        },
+        {
+          "label": "Download OBB / Cache · Mirror 1 22.5 GB · OBB",
+          "url": "https://gofile.io/d/Opa8lNZh",
+          "type": "obb",
+          "file": "OBB",
+          "button": "Download OBB/Cache v0.2.27 22.5 GB OBB",
+          "verified": true,
+          "status": 200,
+          "bytes": null,
+          "size": "22.5 GB"
         }
       ],
       "emu_link": "https://dl.apkvision.org/diablo-3/Diablo-III-v0.2.27-apkvision.apk",
       "direct_apk": "https://dl.apkvision.org/diablo-3/Diablo-III-v0.2.27-apkvision.apk",
-      "obb_link": null,
-      "data_links": [],
+      "obb_link": "https://gofile.io/d/Opa8lNZh",
+      "data_links": [
+        {
+          "type": "OBB",
+          "role": "obb",
+          "size": "22.5 GB",
+          "bytes": null,
+          "url": "https://gofile.io/d/Opa8lNZh",
+          "mirror": null,
+          "verified": true,
+          "label": "Download OBB / Cache · Mirror 1 22.5 GB · OBB"
+        }
+      ],
       "size_candidates": [
         {
           "text": "Download APK v0.2.27 47.89 MB · Full APK",
@@ -13730,8 +13934,8 @@
       ],
       "download_size": "47.89 MB",
       "obb_expected": true,
-      "obb_missing": true,
-      "has_data_files": false,
+      "obb_missing": false,
+      "has_data_files": true,
       "shots_ok": true,
       "links_ok": true
     },
@@ -14047,15 +14251,37 @@
           "status": 200,
           "bytes": 52669082,
           "size": "50.23 MB"
+        },
+        {
+          "label": "Download OBB / Cache · Mirror 1 40 GB · OBB",
+          "url": "https://mocha.my/share/F-hWTLmTRra2YKP9477QAgojW758-VIi",
+          "type": "obb",
+          "file": "OBB",
+          "button": "Download OBB/Cache v0.3.8 40 GB OBB",
+          "verified": true,
+          "status": 200,
+          "bytes": null,
+          "size": "40 GB"
         }
       ],
       "emu_link": "https://dl.apkvision.org/uncharted-the-nathan-drake-collection/Uncharted-The-Nathan-Drake-Collection-v0.3.8-apkvision.apk",
       "direct_apk": "https://dl.apkvision.org/uncharted-the-nathan-drake-collection/Uncharted-The-Nathan-Drake-Collection-v0.3.8-apkvision.apk",
-      "obb_link": null,
+      "obb_link": "https://mocha.my/share/F-hWTLmTRra2YKP9477QAgojW758-VIi",
       "obb_expected": true,
-      "obb_missing": true,
-      "data_links": [],
-      "has_data_files": false,
+      "obb_missing": false,
+      "data_links": [
+        {
+          "type": "OBB",
+          "role": "obb",
+          "size": "40 GB",
+          "bytes": null,
+          "url": "https://mocha.my/share/F-hWTLmTRra2YKP9477QAgojW758-VIi",
+          "mirror": null,
+          "verified": true,
+          "label": "Download OBB / Cache · Mirror 1 40 GB · OBB"
+        }
+      ],
+      "has_data_files": true,
       "shots_ok": true,
       "links_ok": true
     },
@@ -14115,6 +14341,7 @@
       "obb_expected": false,
       "obb_missing": false,
       "has_data_files": false,
+      "steam_appid": null,
       "shots_ok": false,
       "links_ok": true
     },
@@ -14420,15 +14647,37 @@
           "status": 200,
           "bytes": 50164338,
           "size": "47.84 MB"
+        },
+        {
+          "label": "Download ISO · Pixeldrain 1.5 GB · ISO · OBB",
+          "url": "https://pixeldrain.com/u/ivPQgdqx",
+          "type": "obb",
+          "file": "OBB",
+          "button": "Download ISO v2.3 1.5 GB ISO",
+          "verified": true,
+          "status": 200,
+          "bytes": null,
+          "size": "1.5 GB"
         }
       ],
       "emu_link": "https://dl.apkvision.org/god-hand/God-Hand-v2.3-apkvision.apk",
       "direct_apk": "https://dl.apkvision.org/god-hand/God-Hand-v2.3-apkvision.apk",
-      "obb_link": null,
+      "obb_link": "https://pixeldrain.com/u/ivPQgdqx",
       "obb_expected": false,
       "obb_missing": false,
-      "data_links": [],
-      "has_data_files": false,
+      "data_links": [
+        {
+          "type": "OBB",
+          "role": "obb",
+          "size": "1.5 GB",
+          "bytes": null,
+          "url": "https://pixeldrain.com/u/ivPQgdqx",
+          "mirror": null,
+          "verified": true,
+          "label": "Download ISO · Pixeldrain 1.5 GB · ISO · OBB"
+        }
+      ],
+      "has_data_files": true,
       "shots_ok": true,
       "links_ok": true
     },
@@ -14706,7 +14955,10 @@
         ]
       },
       "images": [
-        "https://apkvision.org/wp-content/uploads/2026/11/red-alert-3.png"
+        "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/17480/0000006501.1920x1080.jpg?t=1779987212",
+        "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/17480/0000006502.1920x1080.jpg?t=1779987212",
+        "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/17480/0000006503.1920x1080.jpg?t=1779987212",
+        "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/17480/0000006504.1920x1080.jpg?t=1779987212"
       ],
       "download_links": [
         {
@@ -14735,7 +14987,8 @@
       "obb_expected": false,
       "obb_missing": false,
       "has_data_files": false,
-      "shots_ok": false,
+      "steam_appid": 17480,
+      "shots_ok": true,
       "links_ok": true
     },
     {
@@ -15462,7 +15715,10 @@
         ]
       },
       "images": [
-        "https://apkvision.org/wp-content/uploads/2026/11/hitman-2-silent-assassin.jpg"
+        "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/6850/0000001526.1920x1080.jpg?t=1732293077",
+        "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/6850/0000001527.1920x1080.jpg?t=1732293077",
+        "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/6850/0000001528.1920x1080.jpg?t=1732293077",
+        "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/6850/0000001529.1920x1080.jpg?t=1732293077"
       ],
       "download_links": [
         {
@@ -15491,7 +15747,8 @@
       "obb_expected": false,
       "obb_missing": false,
       "has_data_files": false,
-      "shots_ok": false,
+      "steam_appid": 6850,
+      "shots_ok": true,
       "links_ok": true
     },
     {
@@ -16367,7 +16624,10 @@
       "edition": "Full",
       "version": "16 Nov 2026",
       "images": [
-        "https://apkvision.org/wp-content/uploads/2026/10/prince-of-persia-the-two-thrones.png"
+        "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/13530/0000003735.1920x1080.jpg?t=1720535330",
+        "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/13530/0000003736.1920x1080.jpg?t=1720535330",
+        "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/13530/0000003737.1920x1080.jpg?t=1720535330",
+        "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/13530/0000003738.1920x1080.jpg?t=1720535330"
       ],
       "description": "Prince of Persia: The Two Thrones is an action-adventure game that follows the Prince as he returns to Babylon, only to find his kingdom under attack.",
       "short_description": "Prince of Persia: The Two Thrones is an action-adventure game that follows the Prince as he returns to Babylon, only to find his kingdom under attack.",
@@ -16414,7 +16674,8 @@
       "obb_missing": false,
       "data_links": [],
       "has_data_files": false,
-      "shots_ok": false,
+      "steam_appid": 13530,
+      "shots_ok": true,
       "links_ok": true
     },
     {
@@ -16426,7 +16687,10 @@
       "edition": "Full",
       "version": "16 Nov 2026",
       "images": [
-        "https://apkvision.org/wp-content/uploads/2026/10/prince-of-persia-warrior-within.jpg"
+        "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/13500/0000003812.1920x1080.jpg?t=1720535324",
+        "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/13500/0000003813.1920x1080.jpg?t=1720535324",
+        "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/13500/0000003814.1920x1080.jpg?t=1720535324",
+        "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/13500/0000003944.1920x1080.jpg?t=1720535324"
       ],
       "description": "Prince of Persia: Warrior Within is a dark action-adventure game that follows the Prince as he struggles to escape his fate. Hunted by the terrifying",
       "short_description": "Prince of Persia: Warrior Within is a dark action-adventure game that follows the Prince as he struggles to escape his fate. Hunted by the terrifying",
@@ -16473,7 +16737,8 @@
       "obb_missing": false,
       "data_links": [],
       "has_data_files": false,
-      "shots_ok": false,
+      "steam_appid": 13500,
+      "shots_ok": true,
       "links_ok": true
     },
     {
@@ -16503,7 +16768,10 @@
         ]
       },
       "images": [
-        "https://apkvision.org/wp-content/uploads/2026/11/jojos-bizarre-adventure-all-star-battle-r.jpg"
+        "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1372110/ss_f465973fdd196f2d7b3725e0bc3f485c21f65849.1920x1080.jpg?t=1720409046",
+        "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1372110/ss_64e3e379d761dcf7061d6ac996868d0df9294901.1920x1080.jpg?t=1720409046",
+        "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1372110/ss_ed05ffcea4f41632e7ecbc05a2a6013ed7e66df7.1920x1080.jpg?t=1720409046",
+        "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1372110/ss_efcec6f942fe7670fdda3d6c6eb5ecba445d88aa.1920x1080.jpg?t=1720409046"
       ],
       "download_links": [
         {
@@ -16532,7 +16800,8 @@
       "data_links": [],
       "has_data_files": false,
       "obb_missing": false,
-      "shots_ok": false,
+      "steam_appid": 1372110,
+      "shots_ok": true,
       "links_ok": true,
       "new_game_status": false
     },
@@ -16640,12 +16909,81 @@
           "status": 200,
           "bytes": 65335844,
           "size": "62.31 MB"
+        },
+        {
+          "label": "Download APK · Google Drive 6.4 GB · LITE · APK",
+          "url": "https://drive.google.com/file/d/1G7Gduu9bM1NPfljW-EV8VH6JPa5tT9e4/view",
+          "type": "apk",
+          "file": "APK",
+          "button": "Download LITE v0.5-dev 6.4 GB · LITE LITE",
+          "verified": true,
+          "status": 200,
+          "bytes": null,
+          "size": "6.4 GB"
+        },
+        {
+          "label": "Download APK · Pixeldrain 6.4 GB · LITE · APK",
+          "url": "https://pixeldrain.com/u/PB4YXez9",
+          "type": "apk",
+          "file": "APK",
+          "button": "Download LITE v0.5-dev 6.4 GB · LITE LITE",
+          "verified": true,
+          "status": 200,
+          "bytes": null,
+          "size": "6.4 GB"
+        },
+        {
+          "label": "Download FULL · Google Drive 9.4 GB · FULL · OBB",
+          "url": "https://drive.google.com/file/d/1DVmG9BvWoOBvg3Dj8Xvbs9RkGkIbM0MP/view",
+          "type": "obb",
+          "file": "OBB",
+          "button": "Download FULL v0.5-dev 9.4 GB FULL",
+          "verified": true,
+          "status": 200,
+          "bytes": null,
+          "size": "9.4 GB"
+        },
+        {
+          "label": "Download FULL · Mirror 2 9.4 GB · FULL · OBB",
+          "url": "https://gofile.io/d/xnPD5cdy",
+          "type": "obb",
+          "file": "OBB",
+          "button": "Download FULL v0.5-dev 9.4 GB FULL",
+          "verified": true,
+          "status": 200,
+          "bytes": null,
+          "size": "9.4 GB"
+        },
+        {
+          "label": "Download FULL · Pixeldrain 9.4 GB · FULL · OBB",
+          "url": "https://pixeldrain.com/u/rv11epb1",
+          "type": "obb",
+          "file": "OBB",
+          "button": "Download FULL v0.5-dev 9.4 GB FULL",
+          "verified": true,
+          "status": 200,
+          "bytes": null,
+          "size": "9.4 GB"
         }
       ],
       "emu_link": "https://dl.apkvision.org/unreal-tournament-3/Unreal-Tournament-3-v0.5-dev-full-apkvision.apk",
       "direct_apk": "https://dl.apkvision.org/unreal-tournament-3/Unreal-Tournament-3-v0.5-dev-full-apkvision.apk",
-      "obb_link": null,
-      "data_links": [],
+      "obb_link": "https://pixeldrain.com/u/rv11epb1",
+      "data_links": [
+        {
+          "type": "OBB",
+          "role": "obb",
+          "size": "9.4 GB",
+          "bytes": null,
+          "url": "https://pixeldrain.com/u/rv11epb1",
+          "mirror": "https://drive.google.com/file/d/1DVmG9BvWoOBvg3Dj8Xvbs9RkGkIbM0MP/view",
+          "verified": true,
+          "label": "Download FULL · Pixeldrain 9.4 GB · FULL · OBB",
+          "mirrors": [
+            "https://gofile.io/d/xnPD5cdy"
+          ]
+        }
+      ],
       "size_candidates": [
         {
           "text": "Download APK v0.5-dev 62.31 MB · Full APK",
@@ -16663,7 +17001,7 @@
       "download_size": "62.31 MB",
       "obb_expected": false,
       "obb_missing": false,
-      "has_data_files": false,
+      "has_data_files": true,
       "shots_ok": true,
       "links_ok": true
     },
@@ -17577,7 +17915,10 @@
         ]
       },
       "images": [
-        "https://apkvision.org/wp-content/uploads/2026/11/touhou-koumakyou-new-classic.jpg"
+        "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4659620/b8bb6dc1814cab38c230d03ae4f29b3af71c7765/ss_b8bb6dc1814cab38c230d03ae4f29b3af71c7765.1920x1080.jpg?t=1790661667",
+        "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4659620/d49125afee59296049544bd891227b0997436d28/ss_d49125afee59296049544bd891227b0997436d28.1920x1080.jpg?t=1790661667",
+        "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4659620/7f29ee00ecacf99116e5cf8799faad500e7433b5/ss_7f29ee00ecacf99116e5cf8799faad500e7433b5.1920x1080.jpg?t=1790661667",
+        "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4659620/93dd4cf3bd92db2168f8f66c8ac144ad9a65f91f/ss_93dd4cf3bd92db2168f8f66c8ac144ad9a65f91f.1920x1080.jpg?t=1790661667"
       ],
       "download_links": [
         {
@@ -17606,7 +17947,8 @@
       "obb_expected": false,
       "obb_missing": false,
       "has_data_files": false,
-      "shots_ok": false,
+      "steam_appid": 4659620,
+      "shots_ok": true,
       "links_ok": true
     },
     {
@@ -18083,6 +18425,7 @@
       "obb_missing": false,
       "data_links": [],
       "has_data_files": false,
+      "steam_appid": null,
       "shots_ok": false,
       "links_ok": true
     },
@@ -18626,6 +18969,7 @@
       "obb_expected": false,
       "obb_missing": false,
       "has_data_files": false,
+      "steam_appid": null,
       "shots_ok": false,
       "links_ok": true
     },
@@ -18843,6 +19187,7 @@
       "obb_missing": false,
       "data_links": [],
       "has_data_files": false,
+      "steam_appid": null,
       "shots_ok": false,
       "links_ok": true
     },
@@ -19142,7 +19487,10 @@
         ]
       },
       "images": [
-        "https://apkvision.org/wp-content/uploads/2026/11/call-of-duty-2.jpg"
+        "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2630/0000000696.1920x1080.jpg?t=1780962161",
+        "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2630/0000000692.1920x1080.jpg?t=1780962161",
+        "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2630/0000000693.1920x1080.jpg?t=1780962161",
+        "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2630/0000000694.1920x1080.jpg?t=1780962161"
       ],
       "download_links": [
         {
@@ -19155,6 +19503,17 @@
           "status": 200,
           "bytes": 42389541,
           "size": "40.43 MB"
+        },
+        {
+          "label": "Download OBB / Cache · Mirror 1 5.5 GB · OBB",
+          "url": "https://gofile.io/d/belyHlND",
+          "type": "obb",
+          "file": "OBB",
+          "button": "Download OBB/Cache v0.1.0 5.5 GB OBB",
+          "verified": true,
+          "status": 200,
+          "bytes": null,
+          "size": "5.5 GB"
         }
       ],
       "size_candidates": [
@@ -19171,11 +19530,23 @@
       "obb_expected": true,
       "emu_link": "https://dl.apkvision.org/call-of-duty-2/Call-of-Duty-2-v0.1.0-APKVISION.apk",
       "direct_apk": "https://dl.apkvision.org/call-of-duty-2/Call-of-Duty-2-v0.1.0-APKVISION.apk",
-      "obb_link": null,
-      "data_links": [],
-      "has_data_files": false,
-      "obb_missing": true,
-      "shots_ok": false,
+      "obb_link": "https://gofile.io/d/belyHlND",
+      "data_links": [
+        {
+          "type": "OBB",
+          "role": "obb",
+          "size": "5.5 GB",
+          "bytes": null,
+          "url": "https://gofile.io/d/belyHlND",
+          "mirror": null,
+          "verified": true,
+          "label": "Download OBB / Cache · Mirror 1 5.5 GB · OBB"
+        }
+      ],
+      "has_data_files": true,
+      "obb_missing": false,
+      "steam_appid": 2630,
+      "shots_ok": true,
       "links_ok": true,
       "new_game_status": false
     },
@@ -19222,12 +19593,34 @@
           "status": 200,
           "bytes": 88684124,
           "size": "84.58 MB"
+        },
+        {
+          "label": "Download PKG · Mirror 1 40.53 GB · PKG · OBB",
+          "url": "https://mocha.my/share/p1KUQq9Fy2_VhX7wKyr7U7T5PENLXbp2",
+          "type": "obb",
+          "file": "OBB",
+          "button": "Download PKG v0.1.1 40.53 GB PKG",
+          "verified": true,
+          "status": 200,
+          "bytes": null,
+          "size": "40.53 GB"
         }
       ],
       "emu_link": "https://dl.apkvision.org/the-last-of-us-remastered/The-Last-of-Us-Remastered-Android-v0.1.1-full-apkvision.apk",
       "direct_apk": "https://dl.apkvision.org/the-last-of-us-remastered/The-Last-of-Us-Remastered-Android-v0.1.1-full-apkvision.apk",
-      "obb_link": null,
-      "data_links": [],
+      "obb_link": "https://mocha.my/share/p1KUQq9Fy2_VhX7wKyr7U7T5PENLXbp2",
+      "data_links": [
+        {
+          "type": "OBB",
+          "role": "obb",
+          "size": "40.53 GB",
+          "bytes": null,
+          "url": "https://mocha.my/share/p1KUQq9Fy2_VhX7wKyr7U7T5PENLXbp2",
+          "mirror": null,
+          "verified": true,
+          "label": "Download PKG · Mirror 1 40.53 GB · PKG · OBB"
+        }
+      ],
       "size_candidates": [
         {
           "text": "Download APK v0.1.1 84.58 MB · Full APK",
@@ -19241,7 +19634,7 @@
       "download_size": "84.58 MB",
       "obb_expected": false,
       "obb_missing": false,
-      "has_data_files": false,
+      "has_data_files": true,
       "shots_ok": true,
       "links_ok": true
     },
@@ -19506,6 +19899,7 @@
       "obb_expected": false,
       "obb_missing": false,
       "has_data_files": false,
+      "steam_appid": null,
       "shots_ok": false,
       "links_ok": true
     },
@@ -20157,6 +20551,17 @@
           "status": 200,
           "bytes": 109835607,
           "size": "104.75 MB"
+        },
+        {
+          "label": "Download OBB / Cache · Pixeldrain 8.74 GB · OBB",
+          "url": "https://pixeldrain.com/u/g5Vo2e9k",
+          "type": "obb",
+          "file": "OBB",
+          "button": "Download OBB/Cache v0.4.5 8.74 GB OBB",
+          "verified": false,
+          "status": 404,
+          "bytes": null,
+          "size": "8.74 GB"
         }
       ],
       "emu_link": "https://dl.apkvision.org/forza-horizon-2/Forza-Horizon-2-v0.4.5-full-apkvision.apk",
@@ -20164,8 +20569,20 @@
       "obb_link": null,
       "obb_expected": true,
       "obb_missing": true,
-      "data_links": [],
-      "has_data_files": false,
+      "data_links": [
+        {
+          "type": "OBB",
+          "role": "obb",
+          "size": "8.74 GB",
+          "bytes": null,
+          "url": "https://pixeldrain.com/u/g5Vo2e9k",
+          "mirror": null,
+          "verified": false,
+          "label": "Download OBB / Cache · Pixeldrain 8.74 GB · OBB"
+        }
+      ],
+      "has_data_files": true,
+      "steam_appid": null,
       "shots_ok": false,
       "links_ok": true
     },
@@ -20408,12 +20825,34 @@
           "status": 200,
           "bytes": 82770019,
           "size": "78.94 MB"
+        },
+        {
+          "label": "Download OBB / Cache · Mirror 1 7.3 GB · ISO",
+          "url": "https://archive.org/download/fable2/Fable%202%20PLT.iso",
+          "type": "obb",
+          "file": "ISO",
+          "button": "Download OBB/Cache v0.9.0 7.3 GB OBB",
+          "verified": true,
+          "status": 200,
+          "bytes": null,
+          "size": "7.3 GB"
         }
       ],
       "emu_link": "https://dl.apkvision.org/fable-2/Fable-2-v0.9.0-apkvision.apk",
       "direct_apk": "https://dl.apkvision.org/fable-2/Fable-2-v0.9.0-apkvision.apk",
-      "obb_link": null,
-      "data_links": [],
+      "obb_link": "https://archive.org/download/fable2/Fable%202%20PLT.iso",
+      "data_links": [
+        {
+          "type": "ISO",
+          "role": "obb",
+          "size": "7.3 GB",
+          "bytes": null,
+          "url": "https://archive.org/download/fable2/Fable%202%20PLT.iso",
+          "mirror": null,
+          "verified": true,
+          "label": "Download OBB / Cache · Mirror 1 7.3 GB · ISO"
+        }
+      ],
       "size_candidates": [
         {
           "text": "Download APK v0.9.0 78.94 MB · Full APK",
@@ -20426,8 +20865,8 @@
       ],
       "download_size": "78.94 MB",
       "obb_expected": true,
-      "obb_missing": true,
-      "has_data_files": false,
+      "obb_missing": false,
+      "has_data_files": true,
       "shots_ok": true,
       "links_ok": true
     },
@@ -20634,12 +21073,59 @@
           "status": 200,
           "bytes": 57739365,
           "size": "55.06 MB"
+        },
+        {
+          "label": "Download OBB / Cache · Google Drive 8 GB · OBB",
+          "url": "https://drive.usercontent.google.com/download?id=1TX4gMQRCfDUSzJY1XlWpO2tKeH65wXOZ&export=download&authuser=0",
+          "type": "obb",
+          "file": "OBB",
+          "button": "Download OBB/Cache v2.2 8 GB OBB",
+          "verified": true,
+          "status": 200,
+          "bytes": null,
+          "size": "8 GB"
+        },
+        {
+          "label": "Download OBB / Cache · Mirror 2 8 GB · OBB",
+          "url": "https://gofile.io/d/c6PbFfuv",
+          "type": "obb",
+          "file": "OBB",
+          "button": "Download OBB/Cache v2.2 8 GB OBB",
+          "verified": true,
+          "status": 200,
+          "bytes": null,
+          "size": "8 GB"
+        },
+        {
+          "label": "Download OBB / Cache · Pixeldrain 8 GB · OBB",
+          "url": "https://pixeldrain.com/u/sZ7mFxXH",
+          "type": "obb",
+          "file": "OBB",
+          "button": "Download OBB/Cache v2.2 8 GB OBB",
+          "verified": true,
+          "status": 200,
+          "bytes": null,
+          "size": "8 GB"
         }
       ],
       "emu_link": "https://dl.apkvision.org/resident-evil-4-vr/Resident-Evil-4-VR-v2.2-flat-APKVISION.apk",
       "direct_apk": "https://dl.apkvision.org/resident-evil-4-vr/Resident-Evil-4-VR-v2.2-flat-APKVISION.apk",
-      "obb_link": null,
-      "data_links": [],
+      "obb_link": "https://pixeldrain.com/u/sZ7mFxXH",
+      "data_links": [
+        {
+          "type": "OBB",
+          "role": "obb",
+          "size": "8 GB",
+          "bytes": null,
+          "url": "https://pixeldrain.com/u/sZ7mFxXH",
+          "mirror": "https://gofile.io/d/c6PbFfuv",
+          "verified": true,
+          "label": "Download OBB / Cache · Pixeldrain 8 GB · OBB",
+          "mirrors": [
+            "https://drive.usercontent.google.com/download?id=1TX4gMQRCfDUSzJY1XlWpO2tKeH65wXOZ&export=download&authuser=0"
+          ]
+        }
+      ],
       "size_candidates": [
         {
           "text": "Download APK v2.2 55.06 MB · Full APK",
@@ -20652,8 +21138,8 @@
       ],
       "download_size": "55.06 MB",
       "obb_expected": true,
-      "obb_missing": true,
-      "has_data_files": false,
+      "obb_missing": false,
+      "has_data_files": true,
       "shots_ok": true,
       "links_ok": true
     },
@@ -20710,15 +21196,37 @@
           "status": 200,
           "bytes": 32794880,
           "size": "31.28 MB"
+        },
+        {
+          "label": "Download OBB / Cache · Google Drive 1.8 GB · OBB",
+          "url": "https://drive.google.com/file/d/1iblFCMgraUIML4DqbssOzt9Rkee6JAlB/view",
+          "type": "obb",
+          "file": "OBB",
+          "button": "Download OBB/Cache v0.4.2 1.8 GB OBB",
+          "verified": true,
+          "status": 200,
+          "bytes": null,
+          "size": "1.8 GB"
         }
       ],
       "emu_link": "https://dl.apkvision.org/no-one-lives-forever-2/no-one-lives-forever-2-v0.4.2-APKVISION.apk",
       "direct_apk": "https://dl.apkvision.org/no-one-lives-forever-2/no-one-lives-forever-2-v0.4.2-APKVISION.apk",
-      "obb_link": null,
+      "obb_link": "https://drive.google.com/file/d/1iblFCMgraUIML4DqbssOzt9Rkee6JAlB/view",
       "obb_expected": true,
-      "obb_missing": true,
-      "data_links": [],
-      "has_data_files": false,
+      "obb_missing": false,
+      "data_links": [
+        {
+          "type": "OBB",
+          "role": "obb",
+          "size": "1.8 GB",
+          "bytes": null,
+          "url": "https://drive.google.com/file/d/1iblFCMgraUIML4DqbssOzt9Rkee6JAlB/view",
+          "mirror": null,
+          "verified": true,
+          "label": "Download OBB / Cache · Google Drive 1.8 GB · OBB"
+        }
+      ],
+      "has_data_files": true,
       "shots_ok": true,
       "links_ok": true
     },
@@ -20823,12 +21331,34 @@
           "status": 200,
           "bytes": 11883617,
           "size": "11.33 MB"
+        },
+        {
+          "label": "Download OBB / Cache · Google Drive 293 MB · OBB",
+          "url": "https://drive.google.com/file/d/1bHN8YQeM9w_u258ADeUAIB9r_Bz_v4Gr/view",
+          "type": "obb",
+          "file": "OBB",
+          "button": "Download OBB/Cache v1.1 293 MB OBB",
+          "verified": true,
+          "status": 200,
+          "bytes": null,
+          "size": "293 MB"
         }
       ],
       "emu_link": "https://dl.apkvision.org/freedom-planet/Freedom-Planet-v1.1-APKVISION.apk",
       "direct_apk": "https://dl.apkvision.org/freedom-planet/Freedom-Planet-v1.1-APKVISION.apk",
-      "obb_link": null,
-      "data_links": [],
+      "obb_link": "https://drive.google.com/file/d/1bHN8YQeM9w_u258ADeUAIB9r_Bz_v4Gr/view",
+      "data_links": [
+        {
+          "type": "OBB",
+          "role": "obb",
+          "size": "293 MB",
+          "bytes": null,
+          "url": "https://drive.google.com/file/d/1bHN8YQeM9w_u258ADeUAIB9r_Bz_v4Gr/view",
+          "mirror": null,
+          "verified": true,
+          "label": "Download OBB / Cache · Google Drive 293 MB · OBB"
+        }
+      ],
       "size_candidates": [
         {
           "text": "Download APK v1.1 11.33 MB · Full APK",
@@ -20841,8 +21371,8 @@
       ],
       "download_size": "11.33 MB",
       "obb_expected": true,
-      "obb_missing": true,
-      "has_data_files": false,
+      "obb_missing": false,
+      "has_data_files": true,
       "shots_ok": true,
       "links_ok": true
     },
@@ -21320,15 +21850,38 @@
           "status": 200,
           "bytes": 31787107,
           "size": "30.31 MB"
+        },
+        {
+          "label": "Download OBB / Cache · Mirror 1 5.2 GB · ISO",
+          "url": "https://ia800401.us.archive.org/23/items/the-warriors-xbox/Warriors%2C%20The%20%28USA%29.xiso.iso",
+          "type": "obb",
+          "file": "ISO",
+          "button": "Download OBB/Cache v1.3 5.2 GB OBB",
+          "verified": true,
+          "status": 200,
+          "bytes": null,
+          "size": "5.2 GB"
         }
       ],
       "emu_link": "https://dl.apkvision.org/the-warriors/The-Warriors-v1.3-APKVISION.apk",
       "direct_apk": "https://dl.apkvision.org/the-warriors/The-Warriors-v1.3-APKVISION.apk",
-      "obb_link": null,
+      "obb_link": "https://ia800401.us.archive.org/23/items/the-warriors-xbox/Warriors%2C%20The%20%28USA%29.xiso.iso",
       "obb_expected": true,
-      "obb_missing": true,
-      "data_links": [],
-      "has_data_files": false,
+      "obb_missing": false,
+      "data_links": [
+        {
+          "type": "ISO",
+          "role": "obb",
+          "size": "5.2 GB",
+          "bytes": null,
+          "url": "https://ia800401.us.archive.org/23/items/the-warriors-xbox/Warriors%2C%20The%20%28USA%29.xiso.iso",
+          "mirror": null,
+          "verified": true,
+          "label": "Download OBB / Cache · Mirror 1 5.2 GB · ISO"
+        }
+      ],
+      "has_data_files": true,
+      "steam_appid": null,
       "shots_ok": false,
       "links_ok": true
     },
@@ -21563,6 +22116,7 @@
       "obb_expected": false,
       "obb_missing": false,
       "has_data_files": false,
+      "steam_appid": null,
       "shots_ok": false,
       "links_ok": true
     },
@@ -21736,7 +22290,10 @@
       "edition": "Full",
       "version": "27 Oct 2026",
       "images": [
-        "https://apkvision.org/wp-content/uploads/2026/10/call-of-duty-modern-warfare-2.jpg"
+        "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1938090/ee5f6b6aebe4dc9e86b49c4e309d361b132df308/ss_ee5f6b6aebe4dc9e86b49c4e309d361b132df308.1920x1080.jpg?t=1794591176",
+        "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1938090/6b8f4040a1e923f036e04d9eb21ecb0f866be57e/ss_6b8f4040a1e923f036e04d9eb21ecb0f866be57e.1920x1080.jpg?t=1794591176",
+        "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1938090/10d6a60711209aa8019cedab4667532af49f5d2a/ss_10d6a60711209aa8019cedab4667532af49f5d2a.1920x1080.jpg?t=1794591176",
+        "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1938090/c487faffcf6ee3dab12f7973265fc0608c621275/ss_c487faffcf6ee3dab12f7973265fc0608c621275.1920x1080.jpg?t=1794591176"
       ],
       "description": "Call of Duty: Modern Warfare 2 is an action-packed first-person shooter that puts players in the middle of an intense global military conflict. Experience",
       "short_description": "Call of Duty: Modern Warfare 2 is an action-packed first-person shooter that puts players in the middle of an intense global military conflict. Experience",
@@ -21856,7 +22413,8 @@
         }
       ],
       "has_data_files": true,
-      "shots_ok": false,
+      "steam_appid": 1938090,
+      "shots_ok": true,
       "links_ok": true
     },
     {
@@ -22091,6 +22649,7 @@
       "obb_missing": false,
       "data_links": [],
       "has_data_files": false,
+      "steam_appid": null,
       "links_ok": true
     },
     {
@@ -22309,6 +22868,7 @@
       "obb_missing": false,
       "data_links": [],
       "has_data_files": false,
+      "steam_appid": null,
       "shots_ok": false,
       "links_ok": true
     },
@@ -22365,15 +22925,37 @@
           "status": 200,
           "bytes": 51933168,
           "size": "49.53 MB"
+        },
+        {
+          "label": "Download OBB / Cache · MediaFire 8.24 GB · ZIP",
+          "url": "https://www.mediafire.com/file/vxb077skpgnda3y/game.zip/file?action=check",
+          "type": "obb",
+          "file": "ZIP",
+          "button": "Download OBB/Cache v1.0.0 8.24 GB OBB",
+          "verified": true,
+          "status": 403,
+          "bytes": null,
+          "size": "8.24 GB"
         }
       ],
       "emu_link": "https://dl.apkvision.org/resident-evil-5/Resident-Evil-5-v1.0.0-APKVISION.apk",
       "direct_apk": "https://dl.apkvision.org/resident-evil-5/Resident-Evil-5-v1.0.0-APKVISION.apk",
-      "obb_link": null,
+      "obb_link": "https://www.mediafire.com/file/vxb077skpgnda3y/game.zip/file?action=check",
       "obb_expected": true,
-      "obb_missing": true,
-      "data_links": [],
-      "has_data_files": false,
+      "obb_missing": false,
+      "data_links": [
+        {
+          "type": "ZIP",
+          "role": "obb",
+          "size": "8.24 GB",
+          "bytes": null,
+          "url": "https://www.mediafire.com/file/vxb077skpgnda3y/game.zip/file?action=check",
+          "mirror": null,
+          "verified": true,
+          "label": "Download OBB / Cache · MediaFire 8.24 GB · ZIP"
+        }
+      ],
+      "has_data_files": true,
       "shots_ok": true,
       "links_ok": true
     },
@@ -24254,6 +24836,7 @@
       "obb_missing": false,
       "data_links": [],
       "has_data_files": false,
+      "steam_appid": null,
       "shots_ok": false,
       "links_ok": true
     },
@@ -24894,15 +25477,37 @@
           "status": 200,
           "bytes": 21537667,
           "size": "20.54 MB"
+        },
+        {
+          "label": "Download OBB / Cache · Pixeldrain 1.79 GB · OBB",
+          "url": "https://pixeldrain.com/u/xk5ueawF",
+          "type": "obb",
+          "file": "OBB",
+          "button": "Download OBB/Cache v0.1.17 1.79 GB OBB",
+          "verified": true,
+          "status": 200,
+          "bytes": null,
+          "size": "1.79 GB"
         }
       ],
       "emu_link": "https://dl.apkvision.org/torchlight-2/Torchlight-II-v0.1.17-apkvision.apk",
       "direct_apk": "https://dl.apkvision.org/torchlight-2/Torchlight-II-v0.1.17-apkvision.apk",
-      "obb_link": null,
+      "obb_link": "https://pixeldrain.com/u/xk5ueawF",
       "obb_expected": true,
-      "obb_missing": true,
-      "data_links": [],
-      "has_data_files": false,
+      "obb_missing": false,
+      "data_links": [
+        {
+          "type": "OBB",
+          "role": "obb",
+          "size": "1.79 GB",
+          "bytes": null,
+          "url": "https://pixeldrain.com/u/xk5ueawF",
+          "mirror": null,
+          "verified": true,
+          "label": "Download OBB / Cache · Pixeldrain 1.79 GB · OBB"
+        }
+      ],
+      "has_data_files": true,
       "shots_ok": true,
       "links_ok": true
     },

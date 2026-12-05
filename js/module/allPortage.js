@@ -33,7 +33,8 @@ async function getName() {
       console.log(cart);
       cart.querySelector("p").textContent = jeu.title;
       cart.dataset.id = jeu.id;
-      cart.onclick = () => {
+      cart.onclick = (e) => {
+        e.preventDefault()
         input.value = "";
         window.location.href = `../page/detail.html?id=${jeu.id}`;
       };
