@@ -2,19 +2,19 @@ name: Mise a jour des jeux
 
 on:
   schedule:
-    - cron: "37 1 * * *"        # chaque jour a 01:37 UTC (04:37 chez toi)
-    - cron: "43 2 * * 0"        # chaque dimanche a 02:43 UTC : reverification des liens
+    - cron: "7 3 * * *"         # chaque jour 03:07 UTC : nouveaux jeux + nouvelles versions + reparation (60 jeux max)
+    - cron: "13 4 * * 0"        # chaque dimanche 04:13 UTC : retest de TOUS les liens + reparation complete
   workflow_dispatch:
     inputs:
-      recheck:
-        description: "Reverifier les liens (true) ou chercher les nouveaux jeux (false)"
-        default: "false"
-      shots:
-        description: "Rattraper seulement les captures d'ecran manquantes (true)"
-        default: "false"
-      links:
-        description: "Reconstruire les liens (apk, obb, dll, zip, 7z, rar, pkg...) des jeux sans links_ok (true)"
-        default: "false"
+      mode:
+        description: "full = nouveaux jeux + reparation | recheck = retest des liens + reparation | repair = reparation complete (liens et captures manquants)"
+        type: choice
+        default: full
+        options: [full, recheck, repair]
+
+concurrency:
+  group: maj-jeux
+  cancel-in-progress: false
 
 permissions:
   contents: write
@@ -22,7 +22,7 @@ permissions:
 jobs:
   update:
     runs-on: ubuntu-latest
-    timeout-minutes: 120
+    timeout-minutes: 150
     steps:
       - uses: actions/checkout@v4
       - uses: actions/setup-python@v5
@@ -32,15 +32,15 @@ jobs:
       - name: Lancer le script
         env:
           JSON_PATH: data/apkvision7.json
+          MODE: ${{ github.event.inputs.mode }}
+          SCHEDULE: ${{ github.event.schedule }}
         run: |
-          if [ "${{ github.event.schedule }}" = "43 2 * * 0" ] || [ "${{ github.event.inputs.recheck }}" = "true" ]; then
-            python scripts/update_games_v2.py --recheck
-          elif [ "${{ github.event.inputs.links }}" = "true" ]; then
-            python scripts/update_games_v2.py --links
-          elif [ "${{ github.event.inputs.shots }}" = "true" ]; then
-            python scripts/update_games_v2.py --shots
+          if [ "$SCHEDULE" = "13 4 * * 0" ] || [ "$MODE" = "recheck" ]; then
+            python scripts/update_games_v3.py --recheck
+          elif [ "$MODE" = "repair" ]; then
+            python scripts/update_games_v3.py --repair
           else
-            python scripts/update_games_v2.py --full
+            python scripts/update_games_v3.py --full
           fi
       - name: Enregistrer les changements
         run: |
