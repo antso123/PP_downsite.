@@ -2,8 +2,8 @@ name: Mise a jour des jeux
 
 on:
   schedule:
-    - cron: "7 3 * * *"         # chaque jour 03:07 UTC : nouveaux jeux + nouvelles versions + reparation (60 jeux max)
-    - cron: "13 4 * * 0"        # chaque dimanche 04:13 UTC : retest de TOUS les liens + reparation complete
+       - cron: "7 3 * * 1-6"       # lundi-samedi 03:07 UTC : nouveaux jeux + nouvelles versions + reparation (60 jeux max)
+       - cron: "37 3 * * 0"        # dimanche 03:37 UTC : retest de TOUS les liens + reparation complete
   workflow_dispatch:
     inputs:
       mode:
