@@ -2,8 +2,8 @@ name: Mise a jour des jeux
 
 on:
   schedule:
-    - cron: "7 3 * * *"         # chaque jour a 03:07 UTC (decale pour eviter l'heure de pointe GitHub)
-    - cron: "13 4 * * 0"        # chaque dimanche a 04:13 UTC : reverification des liens
+    - cron: "37 1 * * *"        # chaque jour a 01:37 UTC (04:37 chez toi)
+    - cron: "43 2 * * 0"        # chaque dimanche a 02:43 UTC : reverification des liens
   workflow_dispatch:
     inputs:
       recheck:
@@ -33,7 +33,7 @@ jobs:
         env:
           JSON_PATH: data/apkvision7.json
         run: |
-          if [ "${{ github.event.schedule }}" = "13 4 * * 0" ] || [ "${{ github.event.inputs.recheck }}" = "true" ]; then
+          if [ "${{ github.event.schedule }}" = "43 2 * * 0" ] || [ "${{ github.event.inputs.recheck }}" = "true" ]; then
             python scripts/update_games_v2.py --recheck
           elif [ "${{ github.event.inputs.links }}" = "true" ]; then
             python scripts/update_games_v2.py --links
