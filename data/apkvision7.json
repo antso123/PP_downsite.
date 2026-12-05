@@ -1,7 +1,605 @@
 {
   "source": "https://apkvision.org/ports/",
-  "total_games": 340,
+  "total_games": 348,
   "games": [
+    {
+      "thumbnail": "https://apkvision.org/wp-content/uploads/2026/12/no_im_not_a_human-square-140x140.jpg",
+      "id": 136259,
+      "title": "No, I’m not a Human",
+      "url": "https://apkvision.org/games/adventure/no-im-not-a-human-136259/",
+      "genre": "adventure",
+      "edition": "Full",
+      "version": "v1.6-gles",
+      "description": "No, I'm not a Human is a psychological horror and simulation game set during the final days of a dying world, where humanity is threatened by mysterious",
+      "short_description": "No, I'm not a Human is a psychological horror and simulation game set during the final days of a dying world, where humanity is threatened by mysterious",
+      "rating": {
+        "value": 4.28,
+        "votes": 47,
+        "scale": 5
+      },
+      "works_percent": {
+        "votes": 73,
+        "percent": 68
+      },
+      "developer": "Trioskaz",
+      "min_config": {
+        "os_version": "Android 8",
+        "other_requirements": [
+          "arm64-v8a",
+          "armeabi-v7a"
+        ]
+      },
+      "images": [
+        "https://apkvision.org/wp-content/uploads/2026/12/no_im_not_a_human-square.jpg"
+      ],
+      "download_links": [
+        {
+          "label": "Download APK · APKVision Server 1 798.69 MB · Full · APK",
+          "url": "https://dl.apkvision.org/no-im-not-a-human/No-I-m-not-a-Human-v1.6-gles-full-apkvision.apk",
+          "type": "apk",
+          "file": "APK",
+          "button": "Download APK v1.6-gles 798.69 MB · Full APK",
+          "verified": true,
+          "status": 200,
+          "bytes": 837492234,
+          "size": "798.69 MB"
+        }
+      ],
+      "size_candidates": [
+        {
+          "text": "Download APK v1.6-gles 798.69 MB · Full APK",
+          "size": "798.69 MB"
+        }
+      ],
+      "download_size": "798.69 MB",
+      "obb_expected": false,
+      "emu_link": "https://dl.apkvision.org/no-im-not-a-human/No-I-m-not-a-Human-v1.6-gles-full-apkvision.apk",
+      "direct_apk": "https://dl.apkvision.org/no-im-not-a-human/No-I-m-not-a-Human-v1.6-gles-full-apkvision.apk",
+      "obb_link": null,
+      "data_links": [],
+      "has_data_files": false,
+      "obb_missing": false,
+      "shots_ok": false,
+      "links_ok": true,
+      "new_game_status": true
+    },
+    {
+      "thumbnail": "https://apkvision.org/wp-content/uploads/2026/12/x-men_origins_wolverine-square_2-140x140.jpg",
+      "id": 136256,
+      "title": "X-Men Origins: Wolverine",
+      "url": "https://apkvision.org/games/action/x-men-origins-wolverine-136256/",
+      "genre": "action",
+      "edition": "Full",
+      "version": "v1.0.0",
+      "description": "X-Men Origins: Wolverine is a third-person action game based on the Marvel character Wolverine and the film of the same name, exploring the origins of",
+      "short_description": "X-Men Origins: Wolverine is a third-person action game based on the Marvel character Wolverine and the film of the same name, exploring the origins of",
+      "rating": {
+        "value": 4.3,
+        "votes": 50,
+        "scale": 5
+      },
+      "works_percent": {
+        "votes": 96,
+        "percent": 60
+      },
+      "developer": "Raven Software",
+      "min_config": {
+        "os_version": "Android 10",
+        "other_requirements": [
+          "arm64-v8a"
+        ]
+      },
+      "images": [
+        "https://img.apkvision.org/x-men-origins-wolverine/x-men-origins-wolverine-1.webp",
+        "https://img.apkvision.org/x-men-origins-wolverine/x-men-origins-wolverine-2.webp",
+        "https://img.apkvision.org/x-men-origins-wolverine/x-men-origins-wolverine-3.webp",
+        "https://img.apkvision.org/x-men-origins-wolverine/x-men-origins-wolverine-4.webp"
+      ],
+      "download_links": [
+        {
+          "label": "Download APK · APKVision Server 1 37.86 MB · Full · APK",
+          "url": "https://dl.apkvision.org/x-men-origins-wolverine/X-Men-Origins-Wolverine-v1.0.0-full-apkvision.apk",
+          "type": "apk",
+          "file": "APK",
+          "button": "Download APK v1.0.0 37.86 MB · Full APK",
+          "verified": true,
+          "status": 200,
+          "bytes": 39701324,
+          "size": "37.86 MB"
+        },
+        {
+          "label": "Download ZIP · APKVision Server 1 6.04 GB · ZIP",
+          "url": "https://dl.apkvision.net/x-men-origins-wolverine/Xmen-Origins-Wolverine-apkvision.zip",
+          "type": "zip",
+          "file": "ZIP",
+          "button": "Download ZIP v1.0.0 6.04 GB ZIP",
+          "verified": true,
+          "status": 200,
+          "bytes": 6490043737,
+          "size": "6.04 GB"
+        },
+        {
+          "label": "Download ZIP · APKVision Server 2 6.04 GB · ZIP",
+          "url": "https://dl2.apkvision.net/x-men-origins-wolverine/Xmen-Origins-Wolverine-apkvision.zip",
+          "type": "zip",
+          "file": "ZIP",
+          "button": "Download ZIP v1.0.0 6.04 GB ZIP",
+          "verified": true,
+          "status": 200,
+          "bytes": 6490043737,
+          "size": "6.04 GB"
+        }
+      ],
+      "size_candidates": [
+        {
+          "text": "Download APK v1.0.0 37.86 MB · Full APK",
+          "size": "37.86 MB"
+        },
+        {
+          "text": "Download ZIP v1.0.0 6.04 GB ZIP",
+          "size": "6.04 GB"
+        }
+      ],
+      "download_size": "37.86 MB",
+      "obb_expected": false,
+      "emu_link": "https://dl.apkvision.org/x-men-origins-wolverine/X-Men-Origins-Wolverine-v1.0.0-full-apkvision.apk",
+      "direct_apk": "https://dl.apkvision.org/x-men-origins-wolverine/X-Men-Origins-Wolverine-v1.0.0-full-apkvision.apk",
+      "obb_link": null,
+      "data_links": [
+        {
+          "type": "ZIP",
+          "role": "data",
+          "size": "6.04 GB",
+          "bytes": 6490043737,
+          "url": "https://dl.apkvision.net/x-men-origins-wolverine/Xmen-Origins-Wolverine-apkvision.zip",
+          "mirror": "https://dl2.apkvision.net/x-men-origins-wolverine/Xmen-Origins-Wolverine-apkvision.zip",
+          "verified": true,
+          "label": "Download ZIP · APKVision Server 1 6.04 GB · ZIP"
+        }
+      ],
+      "has_data_files": true,
+      "obb_missing": false,
+      "shots_ok": true,
+      "links_ok": true,
+      "new_game_status": true
+    },
+    {
+      "thumbnail": "https://apkvision.org/wp-content/uploads/2026/12/dusk-square-140x140.png",
+      "id": 136248,
+      "title": "DUSK",
+      "url": "https://apkvision.org/games/action/dusk-136248/",
+      "genre": "action",
+      "edition": "Full",
+      "version": "v1.1",
+      "description": "DUSK is a fast-paced first-person shooter inspired by classic 1990s titles such as DOOM, Quake, and Blood, bringing back the brutal combat, atmospheric",
+      "short_description": "DUSK is a fast-paced first-person shooter inspired by classic 1990s titles such as DOOM, Quake, and Blood, bringing back the brutal combat, atmospheric",
+      "rating": {
+        "value": 4.32,
+        "votes": 22,
+        "scale": 5
+      },
+      "works_percent": {
+        "votes": 30,
+        "percent": 83
+      },
+      "developer": "David Szymanski",
+      "min_config": {
+        "os_version": "Android 5.0",
+        "other_requirements": [
+          "arm64-v8a"
+        ]
+      },
+      "images": [
+        "https://apkvision.org/wp-content/uploads/2026/12/dusk-square.png"
+      ],
+      "download_links": [
+        {
+          "label": "Download APK · APKVision Server 1 569.59 MB · Full · APK",
+          "url": "https://dl.apkvision.org/dusk/DUSK-v1.1-APKVISION.apk",
+          "type": "apk",
+          "file": "APK",
+          "button": "Download APK v1.1 569.59 MB · Full APK",
+          "verified": true,
+          "status": 200,
+          "bytes": 597253315,
+          "size": "569.59 MB"
+        }
+      ],
+      "size_candidates": [
+        {
+          "text": "Download APK v1.1 569.59 MB · Full APK",
+          "size": "569.59 MB"
+        }
+      ],
+      "download_size": "569.59 MB",
+      "obb_expected": false,
+      "emu_link": "https://dl.apkvision.org/dusk/DUSK-v1.1-APKVISION.apk",
+      "direct_apk": "https://dl.apkvision.org/dusk/DUSK-v1.1-APKVISION.apk",
+      "obb_link": null,
+      "data_links": [],
+      "has_data_files": false,
+      "obb_missing": false,
+      "shots_ok": false,
+      "links_ok": true,
+      "new_game_status": true
+    },
+    {
+      "thumbnail": "https://apkvision.org/wp-content/uploads/2026/12/portal-companion-collection-140x140.png",
+      "id": 136258,
+      "title": "Portal: Companion Collection",
+      "url": "https://apkvision.org/games/action/portal-companion-collection-136258/",
+      "genre": "action",
+      "edition": "Full",
+      "version": "v1.0",
+      "description": "Portal: Companion Collection brings together two legendary puzzle games, Portal and Portal 2, in one complete package. Explore the mysterious Aperture",
+      "short_description": "Portal: Companion Collection brings together two legendary puzzle games, Portal and Portal 2, in one complete package. Explore the mysterious Aperture",
+      "rating": {
+        "value": 3.83,
+        "votes": 23,
+        "scale": 5
+      },
+      "works_percent": {
+        "votes": 44,
+        "percent": 55
+      },
+      "developer": "Valve",
+      "min_config": {
+        "os_version": "Android 5.0",
+        "other_requirements": [
+          "arm64-v8a"
+        ]
+      },
+      "images": [
+        "https://apkvision.org/wp-content/uploads/2026/12/portal-companion-collection.png"
+      ],
+      "download_links": [
+        {
+          "label": "Download APK · APKVision Server 1 125.55 MB · Full · APK",
+          "url": "https://dl.apkvision.org/portal-companion-collection/Portal-v1.0-APKVISION.apk",
+          "type": "apk",
+          "file": "APK",
+          "button": "Download APK v1.0 125.55 MB · Full APK",
+          "verified": true,
+          "status": 200,
+          "bytes": 131652506,
+          "size": "125.55 MB"
+        }
+      ],
+      "size_candidates": [
+        {
+          "text": "Download APK v1.0 125.55 MB · Full APK",
+          "size": "125.55 MB"
+        }
+      ],
+      "download_size": "125.55 MB",
+      "obb_expected": false,
+      "emu_link": "https://dl.apkvision.org/portal-companion-collection/Portal-v1.0-APKVISION.apk",
+      "direct_apk": "https://dl.apkvision.org/portal-companion-collection/Portal-v1.0-APKVISION.apk",
+      "obb_link": null,
+      "data_links": [],
+      "has_data_files": false,
+      "obb_missing": false,
+      "shots_ok": false,
+      "links_ok": true,
+      "new_game_status": true
+    },
+    {
+      "thumbnail": "https://apkvision.org/wp-content/uploads/2026/12/93cf71f4d4c04a44ba28158c1fc28487-140x140.jpg",
+      "id": 136254,
+      "title": "Gothic II Complete Classic",
+      "url": "https://apkvision.org/games/role-playing/gothic-ii-complete-classic-136254/",
+      "genre": "role-playing",
+      "edition": "Full",
+      "version": "v1.0.0",
+      "description": "Gothic II: Complete Classic is an open-world action RPG that continues the story of the Nameless Hero following the destruction of the magical barrier in",
+      "short_description": "Gothic II: Complete Classic is an open-world action RPG that continues the story of the Nameless Hero following the destruction of the magical barrier in",
+      "rating": {
+        "value": 4.1,
+        "votes": 30,
+        "scale": 5
+      },
+      "works_percent": {
+        "votes": 25,
+        "percent": 84
+      },
+      "developer": "Piranha Bytes",
+      "min_config": {
+        "os_version": "Android 9",
+        "other_requirements": [
+          "arm64-v8a"
+        ]
+      },
+      "images": [
+        "https://img.apkvision.org/gothic-ii-complete-classic/gothic-ii-complete-classic-1.webp",
+        "https://img.apkvision.org/gothic-ii-complete-classic/gothic-ii-complete-classic-2.webp",
+        "https://img.apkvision.org/gothic-ii-complete-classic/gothic-ii-complete-classic-3.webp",
+        "https://img.apkvision.org/gothic-ii-complete-classic/gothic-ii-complete-classic-4.webp"
+      ],
+      "download_links": [
+        {
+          "label": "Download APK · APKVision Server 1 3.26 GB · Full · APK",
+          "url": "https://dl.apkvision.org/gothic-ii-complete-classic/Gothic-II-v1.0.0-full-apkvision.apk",
+          "type": "apk",
+          "file": "APK",
+          "button": "Download APK v1.0.0 3.26 GB · Full APK",
+          "verified": true,
+          "status": 200,
+          "bytes": 3495980508,
+          "size": "3.26 GB"
+        }
+      ],
+      "size_candidates": [
+        {
+          "text": "Download APK v1.0.0 3.26 GB · Full APK",
+          "size": "3.26 GB"
+        }
+      ],
+      "download_size": "3.26 GB",
+      "obb_expected": false,
+      "emu_link": "https://dl.apkvision.org/gothic-ii-complete-classic/Gothic-II-v1.0.0-full-apkvision.apk",
+      "direct_apk": "https://dl.apkvision.org/gothic-ii-complete-classic/Gothic-II-v1.0.0-full-apkvision.apk",
+      "obb_link": null,
+      "data_links": [],
+      "has_data_files": false,
+      "obb_missing": false,
+      "shots_ok": true,
+      "links_ok": true,
+      "new_game_status": true
+    },
+    {
+      "thumbnail": "https://apkvision.org/wp-content/uploads/2026/12/fallout-new-vegas-140x140.jpg",
+      "id": 136238,
+      "title": "Fallout: New Vegas",
+      "url": "https://apkvision.org/games/action/fallout-new-vegas-136238/",
+      "genre": "action",
+      "edition": "Full",
+      "version": "v2.0.0-alpha56",
+      "description": "Fallout: New Vegas is an open-world action RPG set in the post-apocalyptic Mojave Wasteland. Play as a courier who survives a deadly ambush and sets out",
+      "short_description": "Fallout: New Vegas is an open-world action RPG set in the post-apocalyptic Mojave Wasteland. Play as a courier who survives a deadly ambush and sets out",
+      "rating": {
+        "value": 3.85,
+        "votes": 68,
+        "scale": 5
+      },
+      "works_percent": {
+        "votes": 75,
+        "percent": 77
+      },
+      "developer": "Bethesda",
+      "min_config": {
+        "os_version": "Android 5.0",
+        "other_requirements": [
+          "arm64-v8a"
+        ]
+      },
+      "images": [
+        "https://apkvision.org/wp-content/uploads/2026/12/fallout-new-vegas.jpg"
+      ],
+      "download_links": [
+        {
+          "label": "Download APK · APKVision Server 1 130.81 MB · Full · APK",
+          "url": "https://dl.apkvision.org/fallout/Fallout-Droid-v2.0.0-alpha56-APKVISION.apk",
+          "type": "apk",
+          "file": "APK",
+          "button": "Download APK v2.0.0-alpha56 130.81 MB · Full APK",
+          "verified": true,
+          "status": 200,
+          "bytes": 137162677,
+          "size": "130.81 MB"
+        },
+        {
+          "label": "Download OBB / Cache · APKVision Server 1 6.9 GB · 7Z",
+          "url": "https://dl.apkvision.net/fallout-new-vegas/Fallout-New-Vegas-apkvision.7z",
+          "type": "obb",
+          "file": "7Z",
+          "button": "Download OBB/Cache v2.0.0-alpha56 6.9 GB OBB",
+          "verified": true,
+          "status": 200,
+          "bytes": 7408441777,
+          "size": "6.9 GB"
+        },
+        {
+          "label": "Download OBB / Cache · APKVision Server 2 6.9 GB · 7Z",
+          "url": "https://dl2.apkvision.net/fallout-new-vegas/Fallout-New-Vegas-apkvision.7z",
+          "type": "obb",
+          "file": "7Z",
+          "button": "Download OBB/Cache v2.0.0-alpha56 6.9 GB OBB",
+          "verified": true,
+          "status": 200,
+          "bytes": 7408441777,
+          "size": "6.9 GB"
+        }
+      ],
+      "size_candidates": [
+        {
+          "text": "Download APK v2.0.0-alpha56 130.81 MB · Full APK",
+          "size": "130.81 MB"
+        },
+        {
+          "text-obb": "Download OBB/Cache v2.0.0-alpha56 6.9 GB OBB",
+          "size-obb": "6.9 GB"
+        }
+      ],
+      "download_size": "130.81 MB",
+      "obb_expected": true,
+      "emu_link": "https://dl.apkvision.org/fallout/Fallout-Droid-v2.0.0-alpha56-APKVISION.apk",
+      "direct_apk": "https://dl.apkvision.org/fallout/Fallout-Droid-v2.0.0-alpha56-APKVISION.apk",
+      "obb_link": "https://dl.apkvision.net/fallout-new-vegas/Fallout-New-Vegas-apkvision.7z",
+      "data_links": [
+        {
+          "type": "7Z",
+          "role": "obb",
+          "size": "6.9 GB",
+          "bytes": 7408441777,
+          "url": "https://dl.apkvision.net/fallout-new-vegas/Fallout-New-Vegas-apkvision.7z",
+          "mirror": "https://dl2.apkvision.net/fallout-new-vegas/Fallout-New-Vegas-apkvision.7z",
+          "verified": true,
+          "label": "Download OBB / Cache · APKVision Server 1 6.9 GB · 7Z"
+        }
+      ],
+      "has_data_files": true,
+      "obb_missing": false,
+      "shots_ok": false,
+      "links_ok": true,
+      "new_game_status": true
+    },
+    {
+      "thumbnail": "https://apkvision.org/wp-content/uploads/2026/12/fallout-3-game-of-the-year-edition-140x140.avif",
+      "id": 136243,
+      "title": "Fallout 3: Game of the Year Edition",
+      "url": "https://apkvision.org/games/action/fallout-3-game-of-the-year-edition-136243/",
+      "genre": "action",
+      "edition": "Full",
+      "version": "v2.0.0-alpha56",
+      "description": "Fallout 3: Game of the Year Edition is an open-world action RPG set in a post-apocalyptic Washington, D.C., devastated by nuclear war. Play as a Vault 101",
+      "short_description": "Fallout 3: Game of the Year Edition is an open-world action RPG set in a post-apocalyptic Washington, D.C., devastated by nuclear war. Play as a Vault 101",
+      "rating": {
+        "value": 4.09,
+        "votes": 53,
+        "scale": 5
+      },
+      "works_percent": {
+        "votes": 53,
+        "percent": 83
+      },
+      "developer": "Bethesda",
+      "min_config": {
+        "os_version": "Android 5.0",
+        "other_requirements": [
+          "arm64-v8a"
+        ]
+      },
+      "images": [
+        "https://apkvision.org/wp-content/uploads/2026/12/fallout-3-game-of-the-year-edition-140x140.avif"
+      ],
+      "download_links": [
+        {
+          "label": "Download APK · APKVision Server 1 130.81 MB · Full · APK",
+          "url": "https://dl.apkvision.org/fallout/Fallout-Droid-v2.0.0-alpha56-APKVISION.apk",
+          "type": "apk",
+          "file": "APK",
+          "button": "Download APK v2.0.0-alpha56 130.81 MB · Full APK",
+          "verified": true,
+          "status": 200,
+          "bytes": 137162677,
+          "size": "130.81 MB"
+        },
+        {
+          "label": "Download OBB / Cache · APKVision Server 1 6.52 GB · 7Z",
+          "url": "https://dl.apkvision.net/fallout-3-game-of-the-year-edition/Fallout-3-apkvision.7z",
+          "type": "obb",
+          "file": "7Z",
+          "button": "Download OBB/Cache v2.0.0-alpha56 6.52 GB OBB",
+          "verified": true,
+          "status": 200,
+          "bytes": 7002134132,
+          "size": "6.52 GB"
+        },
+        {
+          "label": "Download OBB / Cache · APKVision Server 2 6.52 GB · 7Z",
+          "url": "https://dl2.apkvision.net/fallout-3-game-of-the-year-edition/Fallout-3-apkvision.7z",
+          "type": "obb",
+          "file": "7Z",
+          "button": "Download OBB/Cache v2.0.0-alpha56 6.52 GB OBB",
+          "verified": true,
+          "status": 200,
+          "bytes": 7002134132,
+          "size": "6.52 GB"
+        }
+      ],
+      "size_candidates": [
+        {
+          "text": "Download APK v2.0.0-alpha56 130.81 MB · Full APK",
+          "size": "130.81 MB"
+        },
+        {
+          "text-obb": "Download OBB/Cache v2.0.0-alpha56 6.52 GB OBB",
+          "size-obb": "6.52 GB"
+        }
+      ],
+      "download_size": "130.81 MB",
+      "obb_expected": true,
+      "emu_link": "https://dl.apkvision.org/fallout/Fallout-Droid-v2.0.0-alpha56-APKVISION.apk",
+      "direct_apk": "https://dl.apkvision.org/fallout/Fallout-Droid-v2.0.0-alpha56-APKVISION.apk",
+      "obb_link": "https://dl.apkvision.net/fallout-3-game-of-the-year-edition/Fallout-3-apkvision.7z",
+      "data_links": [
+        {
+          "type": "7Z",
+          "role": "obb",
+          "size": "6.52 GB",
+          "bytes": 7002134132,
+          "url": "https://dl.apkvision.net/fallout-3-game-of-the-year-edition/Fallout-3-apkvision.7z",
+          "mirror": "https://dl2.apkvision.net/fallout-3-game-of-the-year-edition/Fallout-3-apkvision.7z",
+          "verified": true,
+          "label": "Download OBB / Cache · APKVision Server 1 6.52 GB · 7Z"
+        }
+      ],
+      "has_data_files": true,
+      "obb_missing": false,
+      "shots_ok": false,
+      "links_ok": true,
+      "new_game_status": true
+    },
+    {
+      "thumbnail": "https://apkvision.org/wp-content/uploads/2026/12/artworks-i3tZRFz5mIUOeo9q-JtXYMg-t1080x1080-140x140.jpg",
+      "id": 136236,
+      "title": "BOOM! Buster",
+      "url": "https://apkvision.org/games/action/boom-buster-136236/",
+      "genre": "action",
+      "edition": "Full",
+      "version": "v1.0.0",
+      "description": "BOOM! Buster is a challenging arcade platformer inspired by classic rage games of the early 2010s, combining fast-paced action, precise platforming, and",
+      "short_description": "BOOM! Buster is a challenging arcade platformer inspired by classic rage games of the early 2010s, combining fast-paced action, precise platforming, and",
+      "rating": {
+        "value": 4.15,
+        "votes": 20,
+        "scale": 5
+      },
+      "works_percent": {
+        "votes": 33,
+        "percent": 91
+      },
+      "developer": "TALLGLASS",
+      "min_config": {
+        "os_version": "Android 5",
+        "other_requirements": [
+          "arm64-v8a"
+        ]
+      },
+      "images": [
+        "https://apkvision.org/wp-content/uploads/2026/12/artworks-i3tZRFz5mIUOeo9q-JtXYMg-t1080x1080.jpg"
+      ],
+      "download_links": [
+        {
+          "label": "Download APK · APKVision Server 1 156.72 MB · Full · APK",
+          "url": "https://dl.apkvision.org/boom-buster/Boom-Buster-v1.0.0-full-apkvision.apk",
+          "type": "apk",
+          "file": "APK",
+          "button": "Download APK v1.0.0 156.72 MB · Full APK",
+          "verified": true,
+          "status": 200,
+          "bytes": 164337959,
+          "size": "156.72 MB"
+        }
+      ],
+      "size_candidates": [
+        {
+          "text": "Download APK v1.0.0 156.72 MB · Full APK",
+          "size": "156.72 MB"
+        }
+      ],
+      "download_size": "156.72 MB",
+      "obb_expected": false,
+      "emu_link": "https://dl.apkvision.org/boom-buster/Boom-Buster-v1.0.0-full-apkvision.apk",
+      "direct_apk": "https://dl.apkvision.org/boom-buster/Boom-Buster-v1.0.0-full-apkvision.apk",
+      "obb_link": null,
+      "data_links": [],
+      "has_data_files": false,
+      "obb_missing": false,
+      "shots_ok": false,
+      "links_ok": true,
+      "new_game_status": true
+    },
     {
       "thumbnail": "https://apkvision.org/wp-content/uploads/2026/12/mortal_kombat_11-square-140x140.png",
       "id": 136226,
@@ -100,7 +698,7 @@
       "has_data_files": true,
       "shots_ok": true,
       "links_ok": true,
-      "new_game_status": true
+      "new_game_status": false
     },
     {
       "thumbnail": "https://apkvision.org/wp-content/uploads/2026/12/serious-sam-2-140x140.png",
@@ -160,7 +758,7 @@
       "has_data_files": false,
       "shots_ok": false,
       "links_ok": true,
-      "new_game_status": true
+      "new_game_status": false
     },
     {
       "thumbnail": "https://apkvision.org/wp-content/uploads/2021/03/cyberpunk_2077-square_1-140x140.jpg",
@@ -264,7 +862,7 @@
       "has_data_files": true,
       "shots_ok": true,
       "links_ok": true,
-      "new_game_status": true
+      "new_game_status": false
     },
     {
       "thumbnail": "https://apkvision.org/wp-content/uploads/2026/12/trackmania_united_forever-square-140x140.jpg",
@@ -361,7 +959,7 @@
       "has_data_files": true,
       "shots_ok": false,
       "links_ok": true,
-      "new_game_status": true
+      "new_game_status": false
     },
     {
       "thumbnail": "https://apkvision.org/wp-content/uploads/2026/12/have-a-nice-death-140x140.jpg",
@@ -424,7 +1022,6 @@
       "has_data_files": false,
       "shots_ok": true,
       "links_ok": true
-      
     },
     {
       "thumbnail": "https://apkvision.org/wp-content/uploads/2026/12/batman_arkham_asylum_2-square-140x140.png",
@@ -433,17 +1030,17 @@
       "url": "https://apkvision.org/games/action/batman-arkham-city-136193/",
       "genre": "action",
       "edition": "Full",
-      "version": "v0.1.2",
+      "version": "v0.1.5",
       "description": "Batman: Arkham City – Game of the Year Edition is an open-world action-adventure game that puts players in the role of Batman as he explores Arkham City,",
       "short_description": "Batman: Arkham City – Game of the Year Edition is an open-world action-adventure game that puts players in the role of Batman as he explores Arkham City,",
       "rating": {
-        "value": 4.34,
-        "votes": 50,
+        "value": 4.48,
+        "votes": 90,
         "scale": 5
       },
       "works_percent": {
-        "votes": 78,
-        "percent": 85
+        "votes": 80,
+        "percent": 84
       },
       "developer": "Rocksteady Studios",
       "min_config": {
@@ -453,10 +1050,10 @@
         ]
       },
       "images": [
-        "https://img.apkvision.org/batman-arkham-city/batman-arkham-city-10.webp",
         "https://img.apkvision.org/batman-arkham-city/batman-arkham-city-1.webp",
         "https://img.apkvision.org/batman-arkham-city/batman-arkham-city-2.webp",
-        "https://img.apkvision.org/batman-arkham-city/batman-arkham-city-3.webp"
+        "https://img.apkvision.org/batman-arkham-city/batman-arkham-city-3.webp",
+        "https://img.apkvision.org/batman-arkham-city/batman-arkham-city-4.webp"
       ],
       "download_links": [
         {
@@ -487,12 +1084,24 @@
           "type": "obb",
           "file": "RAR",
           "button": "Download OBB/Cache v0.1.5 16.76 GB OBB",
-          "verified": true,
-          "status": 200,
-          "bytes": 17998416872,
+          "verified": false,
+          "status": 429,
+          "bytes": 124,
           "size": "16.76 GB"
         }
       ],
+      "size_candidates": [
+        {
+          "text": "Download APK v0.1.5 52.90 MB · Full APK",
+          "size": "52.90 MB"
+        },
+        {
+          "text-obb": "Download OBB/Cache v0.1.5 16.76 GB OBB",
+          "size-obb": "16.76 GB"
+        }
+      ],
+      "download_size": "52.90 MB",
+      "obb_expected": true,
       "emu_link": "https://dl.apkvision.org/batman-arkham-city/Batman-Arkham-City-v0.1.5-full-apkvision.apk?v=d5e6eea040aacaa7",
       "direct_apk": "https://dl.apkvision.org/batman-arkham-city/Batman-Arkham-City-v0.1.5-full-apkvision.apk?v=d5e6eea040aacaa7",
       "obb_link": "https://dl.apkvision.net/batman-arkham-city/Batman-Arkham-City-Game-of-the-Year-Edition-apkvision.rar",
@@ -508,23 +1117,11 @@
           "label": "Download OBB / Cache · APKVision Server 1 16.76 GB · RAR"
         }
       ],
-      "size_candidates": [
-        {
-          "text": "Download APK v0.1.5 52.90 MB · Full APK",
-          "size": "52.90 MB"
-        },
-        {
-          "text-obb": "Download OBB/Cache v0.1.5 16.76 GB OBB",
-          "size-obb": "16.76 GB"
-        }
-      ],
-      "download_size": "52.90 MB",
-      "obb_expected": true,
-      "obb_missing": false,
       "has_data_files": true,
+      "obb_missing": false,
       "shots_ok": true,
-      "links_ok": true
-      
+      "links_ok": true,
+      "new_game_status": false
     },
     {
       "thumbnail": "https://apkvision.org/wp-content/uploads/2026/12/apps-1-140x140.jpg",
@@ -533,17 +1130,17 @@
       "url": "https://apkvision.org/games/action/crysis-2-maximum-edition-136190/",
       "genre": "action",
       "edition": "Full",
-      "version": "v1.0.20",
+      "version": "v1.0.21",
       "description": "Crysis 2 – Maximum Edition is a first-person sci-fi shooter set in a devastated New York City, where an alien invasion has brought humanity to the brink",
       "short_description": "Crysis 2 – Maximum Edition is a first-person sci-fi shooter set in a devastated New York City, where an alien invasion has brought humanity to the brink",
       "rating": {
-        "value": 4.35,
-        "votes": 89,
+        "value": 4.21,
+        "votes": 132,
         "scale": 5
       },
       "works_percent": {
-        "votes": 56,
-        "percent": 79
+        "votes": 105,
+        "percent": 70
       },
       "developer": "Crytek Studios",
       "min_config": {
@@ -593,6 +1190,18 @@
           "size": "8.1 GB"
         }
       ],
+      "size_candidates": [
+        {
+          "text": "Download APK v1.0.21 98.12 MB · Full APK",
+          "size": "98.12 MB"
+        },
+        {
+          "text": "Download 7Z v1.0.21 8.1 GB 7Z",
+          "size": "8.1 GB"
+        }
+      ],
+      "download_size": "98.12 MB",
+      "obb_expected": false,
       "emu_link": "https://dl.apkvision.org/crysis-2-maximum-edition/Crysis-2-M-Edition-v1.0.21-full-apkvision.apk",
       "direct_apk": "https://dl.apkvision.org/crysis-2-maximum-edition/Crysis-2-M-Edition-v1.0.21-full-apkvision.apk",
       "obb_link": null,
@@ -608,23 +1217,11 @@
           "label": "Download 7Z · APKVision Server 1 8.1 GB · 7Z"
         }
       ],
-      "size_candidates": [
-        {
-          "text": "Download APK v1.0.21 98.12 MB · Full APK",
-          "size": "98.12 MB"
-        },
-        {
-          "text": "Download 7Z v1.0.21 8.1 GB 7Z",
-          "size": "8.1 GB"
-        }
-      ],
-      "download_size": "98.12 MB",
-      "obb_expected": false,
-      "obb_missing": false,
       "has_data_files": true,
+      "obb_missing": false,
       "shots_ok": true,
-      "links_ok": true
-      
+      "links_ok": true,
+      "new_game_status": false
     },
     {
       "thumbnail": "https://apkvision.org/wp-content/uploads/2026/12/291018fa9418536fc12c4446a905245d2a1492131f1ccafb-140x140.webp",
@@ -687,7 +1284,6 @@
       "has_data_files": false,
       "shots_ok": true,
       "links_ok": true
-     
     },
     {
       "thumbnail": "https://apkvision.org/wp-content/uploads/2026/12/call_of_duty_black_ops_3-square-140x140.jpg",
@@ -787,7 +1383,6 @@
       "has_data_files": true,
       "shots_ok": true,
       "links_ok": true
-      
     },
     {
       "thumbnail": "https://apkvision.org/wp-content/uploads/2026/12/call_of_duty_ghosts-square_1-140x140.jpg",
@@ -1048,7 +1643,6 @@
       "has_data_files": false,
       "shots_ok": true,
       "links_ok": true
-      
     },
     {
       "thumbnail": "https://apkvision.org/wp-content/uploads/2026/12/lul-inc-140x140.png",
@@ -15889,35 +16483,27 @@
       "url": "https://apkvision.org/games/action/jojos-bizarre-adventure-all-star-battle-r-135834/",
       "genre": "action",
       "edition": "Full",
-      "version": "15 Nov 2026",
-      "images": [
-        "https://apkvision.org/wp-content/uploads/2026/11/jojos-bizarre-adventure-all-star-battle-r.jpg"
-      ],
+      "version": "v1.0",
       "description": "JoJo's Bizarre Adventure: All-Star Battle R is a stylish 3D fighting game inspired by the popular manga and anime series. Choose from a large roster of",
       "short_description": "JoJo's Bizarre Adventure: All-Star Battle R is a stylish 3D fighting game inspired by the popular manga and anime series. Choose from a large roster of",
       "rating": {
-        "value": 4.11,
-        "votes": 62,
+        "value": 3.89,
+        "votes": 102,
         "scale": 5
       },
       "works_percent": {
-        "votes": 683,
-        "percent": 53
+        "votes": 1231,
+        "percent": 52
       },
       "developer": "CAPCOM",
       "min_config": {
         "os_version": "Android 5.0",
         "other_requirements": [
-          "arm64-v8a",
-          "And adjust the settings I’m just a mali user but the game is working"
+          "arm64-v8a"
         ]
       },
-      "download_size": "125.58 MB",
-      "size_candidates": [
-        {
-          "text": "Download APK v1.0 125.58 MB · Full APK",
-          "size": "125.58 MB"
-        }
+      "images": [
+        "https://apkvision.org/wp-content/uploads/2026/11/jojos-bizarre-adventure-all-star-battle-r.jpg"
       ],
       "download_links": [
         {
@@ -15932,15 +16518,23 @@
           "size": "125.58 MB"
         }
       ],
+      "size_candidates": [
+        {
+          "text": "Download APK v1.0 125.58 MB · Full APK",
+          "size": "125.58 MB"
+        }
+      ],
+      "download_size": "125.58 MB",
+      "obb_expected": false,
       "emu_link": "https://dl.apkvision.org/jojos-bizarre-adventure-all-star-battle-r/JoJos-Bizarre-Adventure-All-Star-Battle-R-v1.0-APKVISION.apk",
       "direct_apk": "https://dl.apkvision.org/jojos-bizarre-adventure-all-star-battle-r/JoJos-Bizarre-Adventure-All-Star-Battle-R-v1.0-APKVISION.apk",
       "obb_link": null,
-      "obb_expected": false,
-      "obb_missing": false,
       "data_links": [],
       "has_data_files": false,
+      "obb_missing": false,
       "shots_ok": false,
-      "links_ok": true
+      "links_ok": true,
+      "new_game_status": false
     },
     {
       "thumbnail": "https://apkvision.org/wp-content/uploads/2017/09/2048x2048bb-140x140.png",
@@ -16564,23 +17158,17 @@
       "url": "https://apkvision.org/games/adventure/core-keeper-135235/",
       "genre": "adventure",
       "edition": "Full",
-      "version": "13 Nov 2026",
-      "images": [
-        "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1621690/ss_0c317ed9fbf20c3e7fc489d570ff84192e4914c2.1920x1080.jpg?t=1791454740",
-        "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1621690/632a42b91e005b2d2daf99fee946732c95a9737c/ss_632a42b91e005b2d2daf99fee946732c95a9737c.1920x1080.jpg?t=1791454740",
-        "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1621690/bca1feb5ec1bf64543f80c74effdcaed4216033c/ss_bca1feb5ec1bf64543f80c74effdcaed4216033c.1920x1080.jpg?t=1791454740",
-        "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1621690/804585b7772d3ae5c7d56fc80401469d5bf6fd27/ss_804585b7772d3ae5c7d56fc80401469d5bf6fd27.1920x1080.jpg?t=1791454740"
-      ],
+      "version": "v0.4.1",
       "description": "Core Keeper is an engaging sandbox adventure that takes you deep into a mysterious underground world filled with ancient secrets, hidden treasures,",
       "short_description": "Core Keeper is an engaging sandbox adventure that takes you deep into a mysterious underground world filled with ancient secrets, hidden treasures,",
       "rating": {
         "value": 4.18,
-        "votes": 132,
+        "votes": 135,
         "scale": 5
       },
       "works_percent": {
-        "votes": 113,
-        "percent": 88
+        "votes": 182,
+        "percent": 86
       },
       "developer": "Pugstorm",
       "min_config": {
@@ -16589,12 +17177,11 @@
           "arm64-v8a"
         ]
       },
-      "download_size": "833.38 MB",
-      "size_candidates": [
-        {
-          "text": "Download APK v0.4.1 833.38 MB · Full APK",
-          "size": "833.38 MB"
-        }
+      "images": [
+        "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1621690/ss_0c317ed9fbf20c3e7fc489d570ff84192e4914c2.1920x1080.jpg?t=1791454740",
+        "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1621690/632a42b91e005b2d2daf99fee946732c95a9737c/ss_632a42b91e005b2d2daf99fee946732c95a9737c.1920x1080.jpg?t=1791454740",
+        "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1621690/bca1feb5ec1bf64543f80c74effdcaed4216033c/ss_bca1feb5ec1bf64543f80c74effdcaed4216033c.1920x1080.jpg?t=1791454740",
+        "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1621690/804585b7772d3ae5c7d56fc80401469d5bf6fd27/ss_804585b7772d3ae5c7d56fc80401469d5bf6fd27.1920x1080.jpg?t=1791454740"
       ],
       "download_links": [
         {
@@ -16609,15 +17196,23 @@
           "size": "833.38 MB"
         }
       ],
+      "size_candidates": [
+        {
+          "text": "Download APK v0.4.1 833.38 MB · Full APK",
+          "size": "833.38 MB"
+        }
+      ],
+      "download_size": "833.38 MB",
+      "obb_expected": false,
       "emu_link": "https://dl.apkvision.org/core-keeper/Core-Keeper-v0.4.1-full-apkvision.apk?v=4620f1b7efcc9739",
       "direct_apk": "https://dl.apkvision.org/core-keeper/Core-Keeper-v0.4.1-full-apkvision.apk?v=4620f1b7efcc9739",
       "obb_link": null,
-      "obb_expected": false,
-      "obb_missing": false,
       "data_links": [],
       "has_data_files": false,
+      "obb_missing": false,
       "shots_ok": true,
-      "links_ok": true
+      "links_ok": true,
+      "new_game_status": false
     },
     {
       "thumbnail": "https://apkvision.org/wp-content/uploads/2026/11/just_cause_2-square-140x140.jpg",
@@ -17021,23 +17616,17 @@
       "url": "https://apkvision.org/games/action/naruto-x-boruto-ultimate-ninja-storm-connections-135231/",
       "genre": "action",
       "edition": "Full",
-      "version": "12 Nov 2026",
-      "images": [
-        "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1020790/ss_7148349d63019945d71d6057c002994807eb5c9d.1920x1080.jpg?t=1727301927",
-        "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1020790/ss_ec54af0d418014b5248ee6f8a1b66545b4baa29b.1920x1080.jpg?t=1727301927",
-        "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1020790/ss_b335f364a9e7bef84c54f5236f8557279e0f7ceb.1920x1080.jpg?t=1727301927",
-        "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1020790/ss_726a0954289660537a03f058ffa44aa42a199edc.1920x1080.jpg?t=1727301927"
-      ],
+      "version": "v0.6.37",
       "description": "NARUTO X BORUTO Ultimate Ninja STORM CONNECTIONS is an action-packed fighting game that brings together legendary ninjas from across the Naruto and Boruto",
       "short_description": "NARUTO X BORUTO Ultimate Ninja STORM CONNECTIONS is an action-packed fighting game that brings together legendary ninjas from across the Naruto and Boruto",
       "rating": {
         "value": 4.25,
-        "votes": 530,
+        "votes": 614,
         "scale": 5
       },
       "works_percent": {
-        "votes": 1696,
-        "percent": 77
+        "votes": 3037,
+        "percent": 76
       },
       "developer": "BANDAI NAMCO Entertainment Inc.",
       "min_config": {
@@ -17046,16 +17635,11 @@
           "arm64-v8a"
         ]
       },
-      "download_size": "27.23 MB",
-      "size_candidates": [
-        {
-          "text": "Download APK v0.6.37 27.23 MB · Full APK",
-          "size": "27.23 MB"
-        },
-        {
-          "text": "Download ZIP v0.6.37 3.65 GB ZIP",
-          "size": "3.65 GB"
-        }
+      "images": [
+        "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1020790/ss_7148349d63019945d71d6057c002994807eb5c9d.1920x1080.jpg?t=1727301927",
+        "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1020790/ss_ec54af0d418014b5248ee6f8a1b66545b4baa29b.1920x1080.jpg?t=1727301927",
+        "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1020790/ss_b335f364a9e7bef84c54f5236f8557279e0f7ceb.1920x1080.jpg?t=1727301927",
+        "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1020790/ss_726a0954289660537a03f058ffa44aa42a199edc.1920x1080.jpg?t=1727301927"
       ],
       "download_links": [
         {
@@ -17092,11 +17676,21 @@
           "size": "3.65 GB"
         }
       ],
+      "size_candidates": [
+        {
+          "text": "Download APK v0.6.37 27.23 MB · Full APK",
+          "size": "27.23 MB"
+        },
+        {
+          "text": "Download ZIP v0.6.37 3.65 GB ZIP",
+          "size": "3.65 GB"
+        }
+      ],
+      "download_size": "27.23 MB",
+      "obb_expected": false,
       "emu_link": "https://dl.apkvision.org/naruto-x-boruto-ultimate-ninja-storm-connections/Naruto-x-Boruto-Connections-v0.6.37-full-apkvision.apk",
       "direct_apk": "https://dl.apkvision.org/naruto-x-boruto-ultimate-ninja-storm-connections/Naruto-x-Boruto-Connections-v0.6.37-full-apkvision.apk",
       "obb_link": null,
-      "obb_expected": false,
-      "obb_missing": false,
       "data_links": [
         {
           "type": "ZIP",
@@ -17110,8 +17704,10 @@
         }
       ],
       "has_data_files": true,
+      "obb_missing": false,
       "shots_ok": true,
-      "links_ok": true
+      "links_ok": true,
+      "new_game_status": false
     },
     {
       "thumbnail": "https://apkvision.org/wp-content/uploads/2026/11/persona_4_arena_ultimax-square-140x140.png",
@@ -18526,39 +19122,27 @@
       "url": "https://apkvision.org/games/action/call-of-duty-2-135594/",
       "genre": "action",
       "edition": "Full",
-      "version": "8 Nov 2026",
-      "images": [
-        "https://apkvision.org/wp-content/uploads/2026/11/call-of-duty-2.jpg"
-      ],
+      "version": "v0.1.0",
       "description": "Call of Duty 2 is a classic World War II first-person shooter that puts players in the middle of intense historical battles. Experience the war through",
       "short_description": "Call of Duty 2 is a classic World War II first-person shooter that puts players in the middle of intense historical battles. Experience the war through",
       "rating": {
-        "value": 4.03,
-        "votes": 61,
+        "value": 4.14,
+        "votes": 79,
         "scale": 5
       },
       "works_percent": {
-        "votes": 212,
+        "votes": 326,
         "percent": 64
       },
       "developer": "Activision",
       "min_config": {
         "os_version": "Android 5.0",
         "other_requirements": [
-          "arm64-v8a",
-          "Arm64v3 se cierra sólo snapdragon 865"
+          "arm64-v8a"
         ]
       },
-      "download_size": "40.43 MB",
-      "size_candidates": [
-        {
-          "text": "Download APK v0.1.0 40.43 MB · Full APK",
-          "size": "40.43 MB"
-        },
-        {
-          "text-obb": "Download OBB/Cache v0.1.0 5.5 GB OBB",
-          "size-obb": "5.5 GB"
-        }
+      "images": [
+        "https://apkvision.org/wp-content/uploads/2026/11/call-of-duty-2.jpg"
       ],
       "download_links": [
         {
@@ -18573,15 +19157,27 @@
           "size": "40.43 MB"
         }
       ],
+      "size_candidates": [
+        {
+          "text": "Download APK v0.1.0 40.43 MB · Full APK",
+          "size": "40.43 MB"
+        },
+        {
+          "text-obb": "Download OBB/Cache v0.1.0 5.5 GB OBB",
+          "size-obb": "5.5 GB"
+        }
+      ],
+      "download_size": "40.43 MB",
+      "obb_expected": true,
       "emu_link": "https://dl.apkvision.org/call-of-duty-2/Call-of-Duty-2-v0.1.0-APKVISION.apk",
       "direct_apk": "https://dl.apkvision.org/call-of-duty-2/Call-of-Duty-2-v0.1.0-APKVISION.apk",
       "obb_link": null,
-      "obb_expected": true,
-      "obb_missing": true,
       "data_links": [],
       "has_data_files": false,
+      "obb_missing": true,
       "shots_ok": false,
-      "links_ok": true
+      "links_ok": true,
+      "new_game_status": false
     },
     {
       "thumbnail": "https://apkvision.org/wp-content/uploads/2026/11/last_of_us_the-square-140x140.png",
@@ -20408,38 +21004,28 @@
       "url": "https://apkvision.org/games/strategy/command-conquer-generals-zero-hour-135151/",
       "genre": "strategy",
       "edition": "Original",
-      "version": "1 Nov 2026",
-      "images": [
-        "https://img.apkvision.org/command-conquer-generals-zero-hour/command-conquer-generals-zero-hour-1.webp",
-        "https://img.apkvision.org/command-conquer-generals-zero-hour/command-conquer-generals-zero-hour-2.webp"
-      ],
-      "description": "Command &amp; Conquer: Generals – Zero Hour is a real-time strategy game that expands the original Generals experience with new factions, units, and",
-      "short_description": "Command &amp; Conquer: Generals – Zero Hour is a real-time strategy game that expands the original Generals experience with new factions, units, and",
+      "version": "v1.4.3",
+      "description": "Command & Conquer: Generals – Zero Hour is a real-time strategy game that expands the original Generals experience with new factions, units, and",
+      "short_description": "Command & Conquer: Generals – Zero Hour is a real-time strategy game that expands the original Generals experience with new factions, units, and",
       "rating": {
-        "value": 4.46,
-        "votes": 120,
+        "value": 4.41,
+        "votes": 161,
         "scale": 5
       },
       "works_percent": {
-        "votes": 626,
-        "percent": 82
+        "votes": 326,
+        "percent": 83
       },
       "developer": "ELECTRONIC ARTS",
       "min_config": {
         "os_version": "Android 5.0",
         "other_requirements": [
-          "arm64-v8a",
-          "Qualcomm Snapdragon 860",
-          "Adreno 640",
-          "Memory (RAM / storage)"
+          "arm64-v8a"
         ]
       },
-      "download_size": "88.70 MB",
-      "size_candidates": [
-        {
-          "text": "Download APK v1.4.3 88.70 MB · Original APK",
-          "size": "88.70 MB"
-        }
+      "images": [
+        "https://img.apkvision.org/command-conquer-generals-zero-hour/command-conquer-generals-zero-hour-1.webp",
+        "https://img.apkvision.org/command-conquer-generals-zero-hour/command-conquer-generals-zero-hour-2.webp"
       ],
       "download_links": [
         {
@@ -20454,15 +21040,23 @@
           "size": "88.70 MB"
         }
       ],
+      "size_candidates": [
+        {
+          "text": "Download APK v1.4.3 88.70 MB · Original APK",
+          "size": "88.70 MB"
+        }
+      ],
+      "download_size": "88.70 MB",
+      "obb_expected": false,
       "emu_link": "https://dl.apkvision.org/command-conquer-generals-zero-hour/Generals-Zero-Hour-v1.4.3-apkvision.apk",
       "direct_apk": "https://dl.apkvision.org/command-conquer-generals-zero-hour/Generals-Zero-Hour-v1.4.3-apkvision.apk",
       "obb_link": null,
-      "obb_expected": false,
-      "obb_missing": false,
       "data_links": [],
       "has_data_files": false,
+      "obb_missing": false,
       "shots_ok": true,
-      "links_ok": true
+      "links_ok": true,
+      "new_game_status": false
     },
     {
       "thumbnail": "https://apkvision.org/wp-content/uploads/2026/10/mirrors-edge-140x140.jpg",
@@ -20745,21 +21339,17 @@
       "url": "https://apkvision.org/games/strategy/stronghold-crusader-135237/",
       "genre": "strategy",
       "edition": "Full",
-      "version": "27 Oct 2026",
-      "images": [
-        "https://img.apkvision.org/stronghold-crusader/stronghold-crusader-1.webp",
-        "https://img.apkvision.org/stronghold-crusader/stronghold-crusader-2.webp"
-      ],
+      "version": "v0.3-dev",
       "description": "Stronghold Crusader is a classic real-time strategy game set during the medieval Crusades in the Middle East. Build and defend powerful castles, manage",
       "short_description": "Stronghold Crusader is a classic real-time strategy game set during the medieval Crusades in the Middle East. Build and defend powerful castles, manage",
       "rating": {
-        "value": 4.37,
-        "votes": 83,
+        "value": 4.33,
+        "votes": 90,
         "scale": 5
       },
       "works_percent": {
-        "votes": 530,
-        "percent": 79
+        "votes": 627,
+        "percent": 78
       },
       "developer": "Firefly Studios",
       "min_config": {
@@ -20768,16 +21358,9 @@
           "arm64-v8a"
         ]
       },
-      "download_size": "58.29 MB",
-      "size_candidates": [
-        {
-          "text": "Download APK v0.3-dev 58.29 MB · Full APK",
-          "size": "58.29 MB"
-        },
-        {
-          "text": "Download ZIP v0.3-dev 657.14 MB ZIP",
-          "size": "657.14 MB"
-        }
+      "images": [
+        "https://img.apkvision.org/stronghold-crusader/stronghold-crusader-1.webp",
+        "https://img.apkvision.org/stronghold-crusader/stronghold-crusader-2.webp"
       ],
       "download_links": [
         {
@@ -20803,11 +21386,21 @@
           "size": "657.14 MB"
         }
       ],
+      "size_candidates": [
+        {
+          "text": "Download APK v0.3-dev 58.29 MB · Full APK",
+          "size": "58.29 MB"
+        },
+        {
+          "text": "Download ZIP v0.3-dev 657.14 MB ZIP",
+          "size": "657.14 MB"
+        }
+      ],
+      "download_size": "58.29 MB",
+      "obb_expected": false,
       "emu_link": "https://dl.apkvision.org/stronghold-crusader/Stronghold-Crusader-v0.3-dev-APKVISION.apk",
       "direct_apk": "https://dl.apkvision.org/stronghold-crusader/Stronghold-Crusader-v0.3-dev-APKVISION.apk",
       "obb_link": null,
-      "obb_expected": false,
-      "obb_missing": false,
       "data_links": [
         {
           "type": "ZIP",
@@ -20821,8 +21414,10 @@
         }
       ],
       "has_data_files": true,
+      "obb_missing": false,
       "shots_ok": true,
-      "links_ok": true
+      "links_ok": true,
+      "new_game_status": false
     },
     {
       "thumbnail": "https://apkvision.org/wp-content/uploads/2026/10/sleeping-dogs-140x140.jpg",
