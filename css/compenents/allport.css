@@ -457,7 +457,7 @@ body{
 }
      body{
         overflow-x: hidden!important;
-        zoom: 0!important;
+        zoom: normal!important;
     }
     .burger-menu {
         position: fixed;

@@ -419,7 +419,7 @@
 
 @media screen and (max-width: 767px) {
        body{
-        zoom: normal!important;
+         zoom: normal!important;
     }
       .burger-menu {
         position: fixed;
