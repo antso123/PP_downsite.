@@ -2,8 +2,8 @@ name: Mise a jour des jeux
 
 on:
   schedule:
-       - cron: "7 3 * * 1-6"       # lundi-samedi 03:07 UTC : nouveaux jeux + nouvelles versions + reparation (60 jeux max)
-       - cron: "37 3 * * 0"        # dimanche 03:37 UTC : retest de TOUS les liens + reparation complete
+    - cron: "7 3 * * *"         # chaque jour 03:07 UTC : nouveaux jeux + nouvelles versions + reparation (60 jeux max)
+    - cron: "13 4 * * 0"        # chaque dimanche 04:13 UTC : retest de TOUS les liens + reparation complete
   workflow_dispatch:
     inputs:
       mode:
@@ -36,11 +36,11 @@ jobs:
           SCHEDULE: ${{ github.event.schedule }}
         run: |
           if [ "$SCHEDULE" = "13 4 * * 0" ] || [ "$MODE" = "recheck" ]; then
-            python scripts/update_games_v3.py --recheck
+            python scripts/update_games_v2.py --recheck
           elif [ "$MODE" = "repair" ]; then
-            python scripts/update_games_v3.py --repair
+            python scripts/update_games_v2.py --repair
           else
-            python scripts/update_games_v3.py --full
+            python scripts/update_games_v2.py --full
           fi
       - name: Enregistrer les changements
         run: |
