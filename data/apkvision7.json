@@ -3,6 +3,69 @@
   "total_games": 381,
   "games": [
     {
+      "thumbnail": "https://apkvision.org/wp-content/uploads/2026/12/outlast-140x140.png",
+      "id": 136698,
+      "title": "Outlast",
+      "url": "",
+      "genre": "Horror",
+      "edition": "Beta",
+      "version": "Beta",
+      "description": "Outlast is a first-person survival horror game developed by Red Barrels and originally released in 2013. You play as Miles Upshur, an investigative journalist who enters Mount Massive Asylum after a tip about illegal experiments on its patients. There is no combat: you can only run, hide in lockers and under beds, and use your camcorder's night vision to find your way through the dark. Battery management, tense chases and a disturbing atmosphere make every corridor a risk.",
+      "rating": {
+        "value": 4.61,
+        "votes": 28,
+        "scale": 5
+      },
+      "works_percent": {
+        "votes": 16,
+        "percent": 50
+      },
+      "developer": "Red Barrels",
+      "min_config": {
+        "os_version": "Android 10.0+",
+        "other_requirements": [
+          "arm64-v8a"
+        ]
+      },
+      "images": [
+        "https://m.gjcdn.net/game-screenshot/400/29193933-2zrbi3bx-v4.webp",
+        "https://m.gjcdn.net/game-screenshot/400/29193932-zierz7hc-v4.webp",
+        "https://m.gjcdn.net/game-screenshot/400/29193931-stsdckfw-v4.webp",
+        "https://m.gjcdn.net/game-screenshot/400/29193923-dddvzbkv-v4.webp"
+      ],
+      "download_links": [
+        {
+          "label": "Gamejolt",
+          "url": "https://download.gamejolt.net/5f44142d9d9c4ff251aa8cc833cebe61fadf1fa6ea9c31f65b64e83071f6905a,1796803095,7/data/games/13/164/864914/files/65903e1013289/outlastmobile.apk",
+          "type": "apk",
+          "file": "APK",
+          "button": "Download APK v0.6.0 304.07 MB · Full APK",
+          "verified": true,
+          "status": 200,
+          "bytes": 5620000,
+          "size": "562 MB"
+        }
+      ],
+      "size_candidates": [
+        {
+          "text": "Download APK v0.6.0 304.07 MB · Full APK",
+          "size": "562 MB"
+        }
+      ],
+      "download_size": "562 MB",
+      "obb_expected": false,
+      "emu_link": "https://download.gamejolt.net/5f44142d9d9c4ff251aa8cc833cebe61fadf1fa6ea9c31f65b64e83071f6905a,1796803095,7/data/games/13/164/864914/files/65903e1013289/outlastmobile.apk",
+      "direct_apk": "https://download.gamejolt.net/5f44142d9d9c4ff251aa8cc833cebe61fadf1fa6ea9c31f65b64e83071f6905a,1796803095,7/data/games/13/164/864914/files/65903e1013289/outlastmobile.apk",
+      "obb_link": null,
+      "data_links": [],
+      "has_data_files": false,
+      "obb_missing": false,
+      "steam_appid": "",
+      "shots_ok": true,
+      "links_ok": true,
+      "new_game_status": true
+    },
+    {
       "thumbnail": "https://apkvision.org/wp-content/uploads/2026/12/monomoon-square_1-140x140.jpg",
       "id": 136298,
       "title": "MONOMOON",

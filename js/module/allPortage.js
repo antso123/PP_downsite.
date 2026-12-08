@@ -19,6 +19,7 @@ async function getName() {
     console.log(modele);
 
     card.forEach((carte, index) => {
+      // carte.classList.add("reveal")
       if (index > 0) carte.remove();
     });
 
@@ -44,6 +45,7 @@ async function getName() {
       im.style.backgroundSize = "cover";
       im.style.position = "relative";
       im.style.overflow = "hidden";
+
 
       const newGame = cart.querySelector(".new");
       const statutnew = jeu.new_game_status;

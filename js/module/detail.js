@@ -21,12 +21,14 @@ async function getDetail() {
   box1.style.backgroundRepeat = "no-repeat";
   box1.style.backgroundSize = "100%";
   box1.onclick = () => {
-
+    window.location.href = `${jeu.images[0]}`
   }
+
   const box2 = document.querySelector(".box-img-2");
   box2.style.backgroundImage = `url("${jeu.images[1]}")`;
   box2.style.backgroundRepeat = "no-repeat";
   box2.style.backgroundSize = "100%";
+
   const box3 = document.querySelector(".box-img-3");
   box3.style.backgroundImage = `url("${jeu.images[2]}")`;
   box3.style.backgroundRepeat = "no-repeat";
