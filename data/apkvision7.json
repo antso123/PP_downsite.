@@ -3,6 +3,87 @@
   "total_games": 381,
   "games": [
     {
+  "thumbnail": "https://afrigaming.org/media/legacy/afrigames-images/games/1789677300973.jpg.webp",
+  "id": 136699,
+  "title": "Resident Evil 7: Biohazard",
+  "url": "",
+  "genre": "Horror",
+  "edition": "Beta",
+  "version": "Beta",
+  "description": "Resident Evil 7: Biohazard is a first-person survival horror game developed and published by Capcom, released in 2017. You play as Ethan Winters, who travels to an abandoned plantation in Louisiana to search for his missing wife and is trapped by the sinister Baker family. Scavenge scarce ammunition and herbs, solve puzzles and survive claustrophobic encounters in a return to the series' survival horror roots.",
+  "rating":
+        {
+        "values": 4.61,
+        "votes": 28,
+        "scale": 5
+        },
+  "works_percent": null,
+  "developer": "Capcom",
+  "min_config": {
+    "os_version": "Android 14",
+    "other_requirements": ["Processeur (SoC) Snapdragon870 (Adreno 6XX+) Snapdragon8Gen2/8Gen3 , GPU compatibles: Qualcomm Adreno uniquement ,Ram : 8 Go , Espace de stockage:~26 Go libres (pour décompression), Performances visées:~30 FPS (qualité Basse / Legacy)"]
+  },
+  "images": [
+    "https://afrigaming.org/media/legacy/afrigames-images/games/1789677415276.jpg.webp",
+    "https://afrigaming.org/media/legacy/afrigames-images/games/1789677415251.jpg.webp",
+    "https://afrigaming.org/media/legacy/afrigames-images/games/1789677415219.jpg.webp",
+    "https://afrigaming.org/media/legacy/afrigames-images/games/1789677415235.jpg.webp"
+  ],
+  "download_links": [
+     {
+          "label": "REB7",
+          "url": "https://ne12223-0619a51c39c9.herokuapp.com/stream/605929?hash=72ae4f&d=true",
+          "type": "apk",
+          "file": "APK",
+          "button": "Download APK  568.86 MB · Full APK",
+          "verified": true,
+          "status": 200,
+          "bytes": "",
+          "size": "568.86 MB"
+    },
+    {
+      "label": "Gofile",
+      "url": "https://gofile.io/d/Gp4WpjOM",
+      "type": "other",
+      "file": "OTHER",
+      "button": "Download",
+      "verified": false,
+      "status": null,
+      "bytes": null,
+      "size": "13.3 GB"
+    }
+  ],
+  "size_candidates": [
+     {
+          "text": "Download APK  568.86 MB · Full APK",
+          "size": "568.86  MB"
+        }
+  ],
+  "download_size": "568.86  MB",
+  "obb_expected": false,
+  "emu_link": "https://ne12223-0619a51c39c9.herokuapp.com/stream/605929?hash=72ae4f&d=true",
+  "direct_apk": "https://ne12223-0619a51c39c9.herokuapp.com/stream/605929?hash=72ae4f&d=true",
+  "obb_link": true,
+  "data_links": [
+    {
+      "type": "OTHER",
+      "role": "data",
+      "size": null,
+      "bytes": null,
+      "url": "https://gofile.io/d/Gp4WpjOM",
+      "mirror": null,
+      "verified": false,
+      "label": "Gofile"
+    }
+  ],
+  "has_data_files": true,
+  "obb_missing": false,
+  "steam_appid": "",
+  "shots_ok": true,
+  "links_ok": false,
+  "new_game_status": true
+},
+    {
       "thumbnail": "https://apkvision.org/wp-content/uploads/2026/12/outlast-140x140.png",
       "id": 136698,
       "title": "Outlast",
@@ -65,6 +146,7 @@
       "links_ok": true,
       "new_game_status": true
     },
+    
     {
       "thumbnail": "https://apkvision.org/wp-content/uploads/2026/12/monomoon-square_1-140x140.jpg",
       "id": 136298,

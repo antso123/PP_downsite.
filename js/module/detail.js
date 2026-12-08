@@ -168,6 +168,7 @@ async function getDetail() {
   const linksObbNull = jeu.obb_missing;
   const linksZipNull = jeu.has_data_files;
   const linksApks = jeu.download_links?.find((item) => item.type === "apk");
+  console.log(linksApks.size);
 
   if (linksZipNull === true) {
     downObb.style.display = "block";
