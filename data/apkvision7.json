@@ -1,36 +1,944 @@
 {
   "source": "https://apkvision.org/ports/",
-  "total_games": 381,
+  "total_games": 394,
   "games": [
     {
-  "thumbnail": "https://afrigaming.org/media/legacy/afrigames-images/games/1789677300973.jpg.webp",
-  "id": 136699,
-  "title": "Resident Evil 7: Biohazard",
-  "url": "",
-  "genre": "Horror",
-  "edition": "Beta",
-  "version": "Beta",
-  "description": "Resident Evil 7: Biohazard is a first-person survival horror game developed and published by Capcom, released in 2017. You play as Ethan Winters, who travels to an abandoned plantation in Louisiana to search for his missing wife and is trapped by the sinister Baker family. Scavenge scarce ammunition and herbs, solve puzzles and survive claustrophobic encounters in a return to the series' survival horror roots.",
-  "rating":
+      "thumbnail": "https://apkvision.org/wp-content/uploads/2026/12/amazing_spider-man_2012-square-140x140.jpg",
+      "id": 136353,
+      "title": "The Amazing Spider-Man (PC Port)",
+      "url": "https://apkvision.org/games/action/the-amazing-spider-man-pc-port-136353/",
+      "genre": "action",
+      "edition": "Full",
+      "version": "v0.0.2 beta",
+      "description": "The Amazing Spider-Man (PC Port) is an action-adventure game based on the movie of the same name, continuing the story shortly after the events of the",
+      "short_description": "The Amazing Spider-Man (PC Port) is an action-adventure game based on the movie of the same name, continuing the story shortly after the events of the",
+      "rating": {
+        "value": 4.37,
+        "votes": 104,
+        "scale": 5
+      },
+      "works_percent": {
+        "votes": 319,
+        "percent": 76
+      },
+      "developer": "Beenox",
+      "min_config": {
+        "os_version": "Android 10",
+        "other_requirements": [
+          "arm64-v8a"
+        ]
+      },
+      "images": [
+        "https://img.apkvision.org/the-amazing-spider-man-pc-port/the-amazing-spider-man-pc-port-1.webp",
+        "https://img.apkvision.org/the-amazing-spider-man-pc-port/the-amazing-spider-man-pc-port-2.webp",
+        "https://img.apkvision.org/the-amazing-spider-man-pc-port/the-amazing-spider-man-pc-port-3.webp",
+        "https://img.apkvision.org/the-amazing-spider-man-pc-port/the-amazing-spider-man-pc-port-4.webp"
+      ],
+      "download_links": [
         {
+          "label": "Download APK · APKVision Server 1 33.53 MB · Full · APK",
+          "url": "https://dl.apkvision.org/the-amazing-spider-man-pc-port/The-Amazing-Spider-Man-v0.0.2-beta-full-apkvision.apk",
+          "type": "apk",
+          "file": "APK",
+          "button": "Download APK v0.0.2 beta 33.53 MB · Full APK",
+          "verified": true,
+          "status": 200,
+          "bytes": 35162614,
+          "size": "33.53 MB"
+        },
+        {
+          "label": "Download 7Z · APKVision Server 1 7.3 GB · 7Z",
+          "url": "https://dl.apkvision.net/the-amazing-spider-man-pc-port/The-Amazing-Spider-Man-apkvision.7z",
+          "type": "7z",
+          "file": "7Z",
+          "button": "Download 7Z v0.0.2 beta 7.3 GB 7Z",
+          "verified": true,
+          "status": 200,
+          "bytes": 7843179736,
+          "size": "7.3 GB"
+        },
+        {
+          "label": "Download 7Z · APKVision Server 2 7.3 GB · 7Z",
+          "url": "https://dl2.apkvision.net/the-amazing-spider-man-pc-port/The-Amazing-Spider-Man-apkvision.7z",
+          "type": "7z",
+          "file": "7Z",
+          "button": "Download 7Z v0.0.2 beta 7.3 GB 7Z",
+          "verified": true,
+          "status": 200,
+          "bytes": 7843179736,
+          "size": "7.3 GB"
+        }
+      ],
+      "size_candidates": [
+        {
+          "text": "Download APK v0.0.2 beta 33.53 MB · Full APK",
+          "size": "33.53 MB"
+        },
+        {
+          "text": "Download 7Z v0.0.2 beta 7.3 GB 7Z",
+          "size": "7.3 GB"
+        }
+      ],
+      "download_size": "33.53 MB",
+      "obb_expected": false,
+      "emu_link": "https://dl.apkvision.org/the-amazing-spider-man-pc-port/The-Amazing-Spider-Man-v0.0.2-beta-full-apkvision.apk",
+      "direct_apk": "https://dl.apkvision.org/the-amazing-spider-man-pc-port/The-Amazing-Spider-Man-v0.0.2-beta-full-apkvision.apk",
+      "obb_link": null,
+      "data_links": [
+        {
+          "type": "7Z",
+          "role": "data",
+          "size": "7.3 GB",
+          "bytes": 7843179736,
+          "url": "https://dl.apkvision.net/the-amazing-spider-man-pc-port/The-Amazing-Spider-Man-apkvision.7z",
+          "mirror": "https://dl2.apkvision.net/the-amazing-spider-man-pc-port/The-Amazing-Spider-Man-apkvision.7z",
+          "verified": true,
+          "label": "Download 7Z · APKVision Server 1 7.3 GB · 7Z"
+        }
+      ],
+      "has_data_files": true,
+      "obb_missing": false,
+      "shots_ok": true,
+      "links_ok": true,
+      "new_game_status": true
+    },
+    {
+      "thumbnail": "https://apkvision.org/wp-content/uploads/2026/12/outlast-140x140.png",
+      "id": 136314,
+      "title": "Outlast",
+      "url": "https://apkvision.org/games/adventure/outlast-136314/",
+      "genre": "adventure",
+      "edition": "Full",
+      "version": "v0.1.9",
+      "description": "Outlast follows investigative journalist Miles Upshur into Mount Massive Asylum after a tip points to illegal experiments. Once inside, he finds the wards",
+      "short_description": "Outlast follows investigative journalist Miles Upshur into Mount Massive Asylum after a tip points to illegal experiments. Once inside, he finds the wards",
+      "rating": {
+        "value": 4.39,
+        "votes": 69,
+        "scale": 5
+      },
+      "works_percent": {
+        "votes": 48,
+        "percent": 69
+      },
+      "developer": "Red Barrels",
+      "min_config": {
+        "os_version": "Android 10",
+        "other_requirements": [
+          "arm64-v8a"
+        ]
+      },
+      "images": [
+        "https://img.apkvision.org/outlast/outlast-1.webp",
+        "https://img.apkvision.org/outlast/outlast-2.webp",
+        "https://img.apkvision.org/outlast/outlast-3.webp",
+        "https://img.apkvision.org/outlast/outlast-4.webp"
+      ],
+      "download_links": [
+        {
+          "label": "Download APK · APKVision Server 1 137.24 MB · Full · APK",
+          "url": "https://dl.apkvision.org/outlast/Outlast-v0.2.0-full-apkvision.apk?v=a685943279f68cf5",
+          "type": "apk",
+          "file": "APK",
+          "button": "Download APK v0.2.0 137.24 MB · Full APK",
+          "verified": true,
+          "status": 200,
+          "bytes": 143908009,
+          "size": "137.24 MB"
+        },
+        {
+          "label": "Download OBB / Cache · APKVision Server 1 4.49 GB · 7Z",
+          "url": "https://dl.apkvision.net/outlast/Outlast-apkvision.7z",
+          "type": "obb",
+          "file": "7Z",
+          "button": "Download OBB/Cache v0.2.0 4.49 GB OBB",
+          "verified": true,
+          "status": 200,
+          "bytes": 4815872151,
+          "size": "4.49 GB"
+        },
+        {
+          "label": "Download OBB / Cache · APKVision Server 2 4.49 GB · 7Z",
+          "url": "https://dl2.apkvision.net/outlast/Outlast-apkvision.7z",
+          "type": "obb",
+          "file": "7Z",
+          "button": "Download OBB/Cache v0.2.0 4.49 GB OBB",
+          "verified": true,
+          "status": 200,
+          "bytes": 4815872151,
+          "size": "4.49 GB"
+        }
+      ],
+      "size_candidates": [
+        {
+          "text": "Download APK v0.2.0 137.24 MB · Full APK",
+          "size": "137.24 MB"
+        },
+        {
+          "text-obb": "Download OBB/Cache v0.2.0 4.49 GB OBB",
+          "size-obb": "4.49 GB"
+        }
+      ],
+      "download_size": "137.24 MB",
+      "obb_expected": true,
+      "emu_link": "https://dl.apkvision.org/outlast/Outlast-v0.2.0-full-apkvision.apk?v=a685943279f68cf5",
+      "direct_apk": "https://dl.apkvision.org/outlast/Outlast-v0.2.0-full-apkvision.apk?v=a685943279f68cf5",
+      "obb_link": "https://dl.apkvision.net/outlast/Outlast-apkvision.7z",
+      "data_links": [
+        {
+          "type": "7Z",
+          "role": "obb",
+          "size": "4.49 GB",
+          "bytes": 4815872151,
+          "url": "https://dl.apkvision.net/outlast/Outlast-apkvision.7z",
+          "mirror": "https://dl2.apkvision.net/outlast/Outlast-apkvision.7z",
+          "verified": true,
+          "label": "Download OBB / Cache · APKVision Server 1 4.49 GB · 7Z"
+        }
+      ],
+      "has_data_files": true,
+      "obb_missing": false,
+      "shots_ok": true,
+      "links_ok": true,
+      "new_game_status": true
+    },
+    {
+      "thumbnail": "https://apkvision.org/wp-content/uploads/2026/12/the-forest-140x140.jpg",
+      "id": 136335,
+      "title": "The Forest",
+      "url": "https://apkvision.org/games/adventure/the-forest-136335/",
+      "genre": "adventure",
+      "edition": "Full",
+      "version": "v0.2.4",
+      "description": "The Forest is an open-world survival horror game that follows Eric LeBlanc, a plane crash survivor stranded on a mysterious island inhabited by hostile",
+      "short_description": "The Forest is an open-world survival horror game that follows Eric LeBlanc, a plane crash survivor stranded on a mysterious island inhabited by hostile",
+      "rating": {
+        "value": 3.85,
+        "votes": 105,
+        "scale": 5
+      },
+      "works_percent": {
+        "votes": 212,
+        "percent": 52
+      },
+      "developer": "Endnight Games",
+      "min_config": {
+        "os_version": "Android 5.0",
+        "other_requirements": [
+          "arm64-v8a"
+        ]
+      },
+      "images": [
+        "https://img.apkvision.org/the-forest/the-forest-1.webp",
+        "https://img.apkvision.org/the-forest/the-forest-2.webp",
+        "https://img.apkvision.org/the-forest/the-forest-3.webp"
+      ],
+      "download_links": [
+        {
+          "label": "Download APK · APKVision Server 1 67.32 MB · Full · APK",
+          "url": "https://dl.apkvision.org/the-forest/The-Forest-v0.2.6-APKVISION.apk",
+          "type": "apk",
+          "file": "APK",
+          "button": "Download APK v0.2.4 67.32 MB · Full APK",
+          "verified": true,
+          "status": 200,
+          "bytes": 70586272,
+          "size": "67.32 MB"
+        },
+        {
+          "label": "Download OBB / Cache · APKVision Server 1 2.29 GB · 7Z",
+          "url": "https://dl.apkvision.net/the-forest/The-Forest-apkvision.7z",
+          "type": "obb",
+          "file": "7Z",
+          "button": "Download OBB/Cache v0.2.4 2.29 GB OBB",
+          "verified": true,
+          "status": 200,
+          "bytes": 2453948383,
+          "size": "2.29 GB"
+        },
+        {
+          "label": "Download OBB / Cache · APKVision Server 2 2.29 GB · 7Z",
+          "url": "https://dl2.apkvision.net/the-forest/The-Forest-apkvision.7z",
+          "type": "obb",
+          "file": "7Z",
+          "button": "Download OBB/Cache v0.2.4 2.29 GB OBB",
+          "verified": true,
+          "status": 200,
+          "bytes": 2453948383,
+          "size": "2.29 GB"
+        }
+      ],
+      "size_candidates": [
+        {
+          "text": "Download APK v0.2.4 67.32 MB · Full APK",
+          "size": "67.32 MB"
+        },
+        {
+          "text-obb": "Download OBB/Cache v0.2.4 2.29 GB OBB",
+          "size-obb": "2.29 GB"
+        }
+      ],
+      "download_size": "67.32 MB",
+      "obb_expected": true,
+      "emu_link": "https://dl.apkvision.org/the-forest/The-Forest-v0.2.6-APKVISION.apk",
+      "direct_apk": "https://dl.apkvision.org/the-forest/The-Forest-v0.2.6-APKVISION.apk",
+      "obb_link": "https://dl.apkvision.net/the-forest/The-Forest-apkvision.7z",
+      "data_links": [
+        {
+          "type": "7Z",
+          "role": "obb",
+          "size": "2.29 GB",
+          "bytes": 2453948383,
+          "url": "https://dl.apkvision.net/the-forest/The-Forest-apkvision.7z",
+          "mirror": "https://dl2.apkvision.net/the-forest/The-Forest-apkvision.7z",
+          "verified": true,
+          "label": "Download OBB / Cache · APKVision Server 1 2.29 GB · 7Z"
+        }
+      ],
+      "has_data_files": true,
+      "obb_missing": false,
+      "shots_ok": true,
+      "links_ok": true,
+      "new_game_status": true
+    },
+    {
+      "thumbnail": "https://apkvision.org/wp-content/uploads/2022/05/gta-2-140x140.png",
+      "id": 96807,
+      "title": "Grand Theft Auto 2",
+      "url": "https://apkvision.org/games/action/gta-2-96807/",
+      "genre": "action",
+      "edition": "Full",
+      "version": "v0.9.0",
+      "description": "Grand Theft Auto 2 (reG2) is an enhanced reimplementation of the classic 1999 open-world action game, preserving the original gameplay while introducing a",
+      "short_description": "Grand Theft Auto 2 (reG2) is an enhanced reimplementation of the classic 1999 open-world action game, preserving the original gameplay while introducing a",
+      "rating": {
+        "value": 4.23,
+        "votes": 150,
+        "scale": 5
+      },
+      "works_percent": {
+        "votes": 65,
+        "percent": 74
+      },
+      "developer": "Rockstar Games",
+      "min_config": {
+        "os_version": "Android 8",
+        "other_requirements": [
+          "arm64-v8a"
+        ]
+      },
+      "images": [
+        "https://img.apkvision.org/grand-theft-auto-2/grand-theft-auto-2-1.webp",
+        "https://img.apkvision.org/grand-theft-auto-2/grand-theft-auto-2-2.webp",
+        "https://img.apkvision.org/grand-theft-auto-2/grand-theft-auto-2-3.webp",
+        "https://img.apkvision.org/grand-theft-auto-2/grand-theft-auto-2-4.webp"
+      ],
+      "download_links": [
+        {
+          "label": "Download APK · APKVision Server 1 355.56 MB · Full · APK",
+          "url": "https://dl.apkvision.org/grand-theft-auto-2/reG2-v0.9.0-full-apkvision.apk",
+          "type": "apk",
+          "file": "APK",
+          "button": "Download APK v0.9.0 355.56 MB · Full APK",
+          "verified": true,
+          "status": 200,
+          "bytes": 372832027,
+          "size": "355.56 MB"
+        }
+      ],
+      "size_candidates": [
+        {
+          "text": "Download APK v0.9.0 355.56 MB · Full APK",
+          "size": "355.56 MB"
+        }
+      ],
+      "download_size": "355.56 MB",
+      "obb_expected": false,
+      "emu_link": "https://dl.apkvision.org/grand-theft-auto-2/reG2-v0.9.0-full-apkvision.apk",
+      "direct_apk": "https://dl.apkvision.org/grand-theft-auto-2/reG2-v0.9.0-full-apkvision.apk",
+      "obb_link": null,
+      "data_links": [],
+      "has_data_files": false,
+      "obb_missing": false,
+      "shots_ok": true,
+      "links_ok": true,
+      "new_game_status": true
+    },
+    {
+      "thumbnail": "https://apkvision.org/wp-content/uploads/2026/12/resident-evil-7-140x140.webp",
+      "id": 136336,
+      "title": "Resident Evil 7",
+      "url": "https://apkvision.org/games/action/resident-evil-7-136336/",
+      "genre": "action",
+      "edition": "Full",
+      "version": "v0.3.5",
+      "description": "Resident Evil 7: Biohazard is a first-person survival horror game that takes players into a terrifying abandoned plantation in rural Louisiana. Play as",
+      "short_description": "Resident Evil 7: Biohazard is a first-person survival horror game that takes players into a terrifying abandoned plantation in rural Louisiana. Play as",
+      "rating": {
+        "value": 4.27,
+        "votes": 132,
+        "scale": 5
+      },
+      "works_percent": {
+        "votes": 254,
+        "percent": 67
+      },
+      "developer": "CAPCOM",
+      "min_config": {
+        "os_version": "Android 5.0",
+        "other_requirements": [
+          "arm64-v8a"
+        ]
+      },
+      "images": [
+        "https://img.apkvision.org/resident-evil-7/resident-evil-7-1.webp",
+        "https://img.apkvision.org/resident-evil-7/resident-evil-7-3.webp",
+        "https://img.apkvision.org/resident-evil-7/resident-evil-7-2.webp"
+      ],
+      "download_links": [
+        {
+          "label": "Download APK · APKVision Server 1 351.16 MB · Full · APK",
+          "url": "https://dl.apkvision.org/resident-evil-7/Resident-Evil-7-v0.3.5-APKVISION.apk",
+          "type": "apk",
+          "file": "APK",
+          "button": "Download APK v0.3.5 351.16 MB · Full APK",
+          "verified": true,
+          "status": 200,
+          "bytes": 368219883,
+          "size": "351.16 MB"
+        },
+        {
+          "label": "Download OBB / Cache · APKVision Server 1 12.4 GB · ZIP",
+          "url": "https://dl.apkvision.net/resident-evil-7/resident-evil-7-apkvision.zip",
+          "type": "obb",
+          "file": "ZIP",
+          "button": "Download OBB/Cache v0.3.5 12.4 GB OBB",
+          "verified": true,
+          "status": 200,
+          "bytes": 13313836743,
+          "size": "12.4 GB"
+        },
+        {
+          "label": "Download OBB / Cache · APKVision Server 2 12.4 GB · ZIP",
+          "url": "https://dl2.apkvision.net/resident-evil-7/resident-evil-7-apkvision.zip",
+          "type": "obb",
+          "file": "ZIP",
+          "button": "Download OBB/Cache v0.3.5 12.4 GB OBB",
+          "verified": true,
+          "status": 200,
+          "bytes": 13313836743,
+          "size": "12.4 GB"
+        }
+      ],
+      "size_candidates": [
+        {
+          "text": "Download APK v0.3.5 351.16 MB · Full APK",
+          "size": "351.16 MB"
+        },
+        {
+          "text-obb": "Download OBB/Cache v0.3.5 12.4 GB OBB",
+          "size-obb": "12.4 GB"
+        }
+      ],
+      "download_size": "351.16 MB",
+      "obb_expected": true,
+      "emu_link": "https://dl.apkvision.org/resident-evil-7/Resident-Evil-7-v0.3.5-APKVISION.apk",
+      "direct_apk": "https://dl.apkvision.org/resident-evil-7/Resident-Evil-7-v0.3.5-APKVISION.apk",
+      "obb_link": "https://dl.apkvision.net/resident-evil-7/resident-evil-7-apkvision.zip",
+      "data_links": [
+        {
+          "type": "ZIP",
+          "role": "obb",
+          "size": "12.4 GB",
+          "bytes": 13313836743,
+          "url": "https://dl.apkvision.net/resident-evil-7/resident-evil-7-apkvision.zip",
+          "mirror": "https://dl2.apkvision.net/resident-evil-7/resident-evil-7-apkvision.zip",
+          "verified": true,
+          "label": "Download OBB / Cache · APKVision Server 1 12.4 GB · ZIP"
+        }
+      ],
+      "has_data_files": true,
+      "obb_missing": false,
+      "shots_ok": true,
+      "links_ok": true,
+      "new_game_status": true
+    },
+    {
+      "thumbnail": "https://apkvision.org/wp-content/uploads/2026/12/driver-3-140x140.jpg",
+      "id": 136350,
+      "title": "Driver 3",
+      "url": "https://apkvision.org/games/action/driver-3-136350/",
+      "genre": "action",
+      "edition": "Full",
+      "version": "v1.0",
+      "description": "Driver 3 (Driv3r) is an open-world action-adventure game that combines high-speed car chases, intense shootouts, and undercover police missions. Play as",
+      "short_description": "Driver 3 (Driv3r) is an open-world action-adventure game that combines high-speed car chases, intense shootouts, and undercover police missions. Play as",
+      "rating": {
+        "value": 3.76,
+        "votes": 21,
+        "scale": 5
+      },
+      "works_percent": {
+        "votes": 37,
+        "percent": 76
+      },
+      "developer": "Ubisoft",
+      "min_config": {
+        "os_version": "Android 5.0",
+        "other_requirements": [
+          "arm64-v8a"
+        ]
+      },
+      "images": [
+        "https://img.apkvision.org/driver-3/driver-3-1.webp",
+        "https://img.apkvision.org/driver-3/driver-3-2.webp",
+        "https://img.apkvision.org/driver-3/driver-3-3.webp"
+      ],
+      "download_links": [
+        {
+          "label": "Download APK · APKVision Server 1 124.27 MB · Full · APK",
+          "url": "https://dl.apkvision.org/driver-3/DRIV3R-v1.0-APKVISION.apk",
+          "type": "apk",
+          "file": "APK",
+          "button": "Download APK v1.0 124.27 MB · Full APK",
+          "verified": true,
+          "status": 200,
+          "bytes": 130308702,
+          "size": "124.27 MB"
+        }
+      ],
+      "size_candidates": [
+        {
+          "text": "Download APK v1.0 124.27 MB · Full APK",
+          "size": "124.27 MB"
+        }
+      ],
+      "download_size": "124.27 MB",
+      "obb_expected": false,
+      "emu_link": "https://dl.apkvision.org/driver-3/DRIV3R-v1.0-APKVISION.apk",
+      "direct_apk": "https://dl.apkvision.org/driver-3/DRIV3R-v1.0-APKVISION.apk",
+      "obb_link": null,
+      "data_links": [],
+      "has_data_files": false,
+      "obb_missing": false,
+      "shots_ok": true,
+      "links_ok": true,
+      "new_game_status": true
+    },
+    {
+      "thumbnail": "https://apkvision.org/wp-content/uploads/2026/12/age-of-empires-ii-hd-140x140.webp",
+      "id": 136323,
+      "title": "Age of Empires II HD",
+      "url": "https://apkvision.org/games/strategy/age-of-empires-ii-hd-136323/",
+      "genre": "strategy",
+      "edition": "Full",
+      "version": "v1.2.2",
+      "description": "Age of Empires II HD turns a handful of villagers and a town center into the opening moves of a medieval war. Send workers to gather food, wood, gold and",
+      "short_description": "Age of Empires II HD turns a handful of villagers and a town center into the opening moves of a medieval war. Send workers to gather food, wood, gold and",
+      "rating": {
+        "value": 4.3,
+        "votes": 83,
+        "scale": 5
+      },
+      "works_percent": {
+        "votes": 141,
+        "percent": 84
+      },
+      "developer": "Hidden Path Entertainment",
+      "min_config": {
+        "os_version": "Android 7.0+",
+        "other_requirements": [
+          "arm64-v8a"
+        ]
+      },
+      "images": [
+        "https://img.apkvision.org/age-of-empires-ii-hd/age-of-empires-ii-hd-1.webp",
+        "https://img.apkvision.org/age-of-empires-ii-hd/age-of-empires-ii-hd-2.webp",
+        "https://img.apkvision.org/age-of-empires-ii-hd/age-of-empires-ii-hd-3.webp"
+      ],
+      "download_links": [
+        {
+          "label": "Download APK · APKVision Server 1 27.27 Mb · Full · APK",
+          "url": "https://dl.apkvision.org/age-of-empires-ii-hd/Age-of-Empires-II-HD-v1.2.2-apkvision.apk",
+          "type": "apk",
+          "file": "APK",
+          "button": "Download APK v1.2.2 27.27 Mb · Full APK",
+          "verified": true,
+          "status": 200,
+          "bytes": 28766891,
+          "size": "27.27 Mb"
+        },
+        {
+          "label": "Download OBB / Cache · APKVision Server 1 749.29 MB · 7Z",
+          "url": "https://dl.apkvision.net/age-of-empires-ii-hd/Age-of-Empires-II-HD-apkvision.7z",
+          "type": "obb",
+          "file": "7Z",
+          "button": "Download OBB/Cache v1.2.2 749.29 MB OBB",
+          "verified": true,
+          "status": 200,
+          "bytes": 785691778,
+          "size": "749.29 MB"
+        },
+        {
+          "label": "Download OBB / Cache · APKVision Server 2 749.29 MB · 7Z",
+          "url": "https://dl2.apkvision.net/age-of-empires-ii-hd/Age-of-Empires-II-HD-apkvision.7z",
+          "type": "obb",
+          "file": "7Z",
+          "button": "Download OBB/Cache v1.2.2 749.29 MB OBB",
+          "verified": true,
+          "status": 200,
+          "bytes": 785691778,
+          "size": "749.29 MB"
+        }
+      ],
+      "size_candidates": [
+        {
+          "text": "Download APK v1.2.2 27.27 Mb · Full APK",
+          "size": "27.27 Mb"
+        },
+        {
+          "text-obb": "Download OBB/Cache v1.2.2 749.29 MB OBB",
+          "size-obb": "749.29 MB"
+        }
+      ],
+      "download_size": "27.27 Mb",
+      "obb_expected": true,
+      "emu_link": "https://dl.apkvision.org/age-of-empires-ii-hd/Age-of-Empires-II-HD-v1.2.2-apkvision.apk",
+      "direct_apk": "https://dl.apkvision.org/age-of-empires-ii-hd/Age-of-Empires-II-HD-v1.2.2-apkvision.apk",
+      "obb_link": "https://dl.apkvision.net/age-of-empires-ii-hd/Age-of-Empires-II-HD-apkvision.7z",
+      "data_links": [
+        {
+          "type": "7Z",
+          "role": "obb",
+          "size": "749.29 MB",
+          "bytes": 785691778,
+          "url": "https://dl.apkvision.net/age-of-empires-ii-hd/Age-of-Empires-II-HD-apkvision.7z",
+          "mirror": "https://dl2.apkvision.net/age-of-empires-ii-hd/Age-of-Empires-II-HD-apkvision.7z",
+          "verified": true,
+          "label": "Download OBB / Cache · APKVision Server 1 749.29 MB · 7Z"
+        }
+      ],
+      "has_data_files": true,
+      "obb_missing": false,
+      "shots_ok": true,
+      "links_ok": true,
+      "new_game_status": true
+    },
+    {
+      "thumbnail": "https://apkvision.org/wp-content/uploads/2017/09/doom-3-140x140.jpg",
+      "id": 8352,
+      "title": "DOOM 3",
+      "url": "https://apkvision.org/games/action/doom-3-8352/",
+      "genre": "action",
+      "edition": "Full",
+      "version": "v1.0",
+      "description": "DOOM 3 is a sci-fi first-person shooter that combines intense action with survival horror. Set in a research facility on Mars, the game follows a lone",
+      "short_description": "DOOM 3 is a sci-fi first-person shooter that combines intense action with survival horror. Set in a research facility on Mars, the game follows a lone",
+      "rating": {
+        "value": 4.13,
+        "votes": 79,
+        "scale": 5
+      },
+      "works_percent": {
+        "votes": 144,
+        "percent": 72
+      },
+      "developer": "id Software",
+      "min_config": {
+        "os_version": "Android 5.0",
+        "other_requirements": [
+          "arm64-v8a"
+        ]
+      },
+      "images": [
+        "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/208200/ss_69af57e45c0d66506b568d816ac95f6dd357f941.1920x1080.jpg?t=1664292843",
+        "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/208200/ss_02d54960755f49731b246fc618c725b3cf9a039f.1920x1080.jpg?t=1664292843",
+        "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/208200/ss_4ef531d962d08f1c60746cac733d6ff8415e6778.1920x1080.jpg?t=1664292843",
+        "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/208200/ss_15559ce8d50ad32f959531815d21b10238fb7344.1920x1080.jpg?t=1664292843"
+      ],
+      "download_links": [
+        {
+          "label": "Download APK · APKVision Server 1 145.01 MB · Full · APK",
+          "url": "https://dl.apkvision.org/doom-3/Doom-3-v1.0-APKVISION.apk",
+          "type": "apk",
+          "file": "APK",
+          "button": "Download APK v1.0 145.01 MB · Full APK",
+          "verified": true,
+          "status": 200,
+          "bytes": 152091229,
+          "size": "145.01 MB"
+        }
+      ],
+      "size_candidates": [
+        {
+          "text": "Download APK v1.0 145.01 MB · Full APK",
+          "size": "145.01 MB"
+        }
+      ],
+      "download_size": "145.01 MB",
+      "obb_expected": false,
+      "emu_link": "https://dl.apkvision.org/doom-3/Doom-3-v1.0-APKVISION.apk",
+      "direct_apk": "https://dl.apkvision.org/doom-3/Doom-3-v1.0-APKVISION.apk",
+      "obb_link": null,
+      "data_links": [],
+      "has_data_files": false,
+      "obb_missing": false,
+      "steam_appid": 208200,
+      "shots_ok": true,
+      "links_ok": true,
+      "new_game_status": true
+    },
+    {
+      "thumbnail": "https://apkvision.org/wp-content/uploads/2026/12/bloody-knuckles-street-boxing-140x140.png",
+      "id": 136303,
+      "title": "Bloody Knuckles Street Boxing",
+      "url": "https://apkvision.org/games/action/bloody-knuckles-street-boxing-136303/",
+      "genre": "action",
+      "edition": "Full",
+      "version": "v0.4",
+      "description": "Bloody Knuckles Street Boxing is a realistic physics-based boxing simulator that brings intense underground fights to life. Step into the ring and master",
+      "short_description": "Bloody Knuckles Street Boxing is a realistic physics-based boxing simulator that brings intense underground fights to life. Step into the ring and master",
+      "rating": {
+        "value": 3.88,
+        "votes": 17,
+        "scale": 5
+      },
+      "works_percent": {
+        "votes": 20,
+        "percent": 75
+      },
+      "developer": "Luvseatshawty",
+      "min_config": {
+        "os_version": "Android 5.0",
+        "other_requirements": []
+      },
+      "images": [
+        "https://img.apkvision.org/bloody-knuckles-street-boxing/bloody-knuckles-street-boxing-1.webp",
+        "https://img.apkvision.org/bloody-knuckles-street-boxing/bloody-knuckles-street-boxing-2.webp",
+        "https://img.apkvision.org/bloody-knuckles-street-boxing/bloody-knuckles-street-boxing-3.webp"
+      ],
+      "download_links": [
+        {
+          "label": "Download APK · APKVision Server 1 279.29 MB · Full · APK",
+          "url": "https://dl.apkvision.org/bloody-knuckles-street-boxing/Bloody-Knuckles-Street-Boxing-v0.4-APKVISION.apk",
+          "type": "apk",
+          "file": "APK",
+          "button": "Download APK v0.4 279.29 MB · Full APK",
+          "verified": true,
+          "status": 200,
+          "bytes": 292860457,
+          "size": "279.29 MB"
+        }
+      ],
+      "size_candidates": [
+        {
+          "text": "Download APK v0.4 279.29 MB · Full APK",
+          "size": "279.29 MB"
+        }
+      ],
+      "download_size": "279.29 MB",
+      "obb_expected": false,
+      "emu_link": "https://dl.apkvision.org/bloody-knuckles-street-boxing/Bloody-Knuckles-Street-Boxing-v0.4-APKVISION.apk",
+      "direct_apk": "https://dl.apkvision.org/bloody-knuckles-street-boxing/Bloody-Knuckles-Street-Boxing-v0.4-APKVISION.apk",
+      "obb_link": null,
+      "data_links": [],
+      "has_data_files": false,
+      "obb_missing": false,
+      "shots_ok": true,
+      "links_ok": true,
+      "new_game_status": true
+    },
+    {
+      "thumbnail": "https://apkvision.org/wp-content/uploads/2026/12/far-cry-2-140x140.webp",
+      "id": 136307,
+      "title": "Far Cry 2",
+      "url": "https://apkvision.org/games/action/far-cry-2-136307/",
+      "genre": "action",
+      "edition": "Full",
+      "version": "v0.1.6",
+      "description": "Far Cry 2 is an open-world first-person shooter set in a fictional African country torn apart by civil war. Play as a mercenary sent to track down a",
+      "short_description": "Far Cry 2 is an open-world first-person shooter set in a fictional African country torn apart by civil war. Play as a mercenary sent to track down a",
+      "rating": {
+        "value": 4.33,
+        "votes": 91,
+        "scale": 5
+      },
+      "works_percent": {
+        "votes": 256,
+        "percent": 68
+      },
+      "developer": "Ubisoft",
+      "min_config": {
+        "os_version": "Android 5.0",
+        "other_requirements": [
+          "arm64-v8a"
+        ]
+      },
+      "images": [
+        "https://img.apkvision.org/far-cry-2/far-cry-2-1.webp",
+        "https://img.apkvision.org/far-cry-2/far-cry-2-2.webp",
+        "https://img.apkvision.org/far-cry-2/far-cry-2-3.webp",
+        "https://img.apkvision.org/far-cry-2/far-cry-2-4.webp"
+      ],
+      "download_links": [
+        {
+          "label": "Download APK · APKVision Server 1 6.86 MB · Full · APK",
+          "url": "https://dl.apkvision.org/far-cry-2/FarCry2-Android-v0.1.6-APKVISION.apk",
+          "type": "apk",
+          "file": "APK",
+          "button": "Download APK v0.1.6 6.86 MB · Full APK",
+          "verified": true,
+          "status": 200,
+          "bytes": 7197980,
+          "size": "6.86 MB"
+        },
+        {
+          "label": "Download OBB / Cache · APKVision Server 1 2.41 GB · 7Z",
+          "url": "https://dl.apkvision.net/far-cry-2/FarCry2-apkvision.7z",
+          "type": "obb",
+          "file": "7Z",
+          "button": "Download OBB/Cache v0.1.6 2.41 GB OBB",
+          "verified": true,
+          "status": 200,
+          "bytes": 2584146553,
+          "size": "2.41 GB"
+        },
+        {
+          "label": "Download OBB / Cache · APKVision Server 2 2.41 GB · 7Z",
+          "url": "https://dl2.apkvision.net/far-cry-2/FarCry2-apkvision.7z",
+          "type": "obb",
+          "file": "7Z",
+          "button": "Download OBB/Cache v0.1.6 2.41 GB OBB",
+          "verified": true,
+          "status": 200,
+          "bytes": 2584146553,
+          "size": "2.41 GB"
+        }
+      ],
+      "size_candidates": [
+        {
+          "text": "Download APK v0.1.6 6.86 MB · Full APK",
+          "size": "6.86 MB"
+        },
+        {
+          "text-obb": "Download OBB/Cache v0.1.6 2.41 GB OBB",
+          "size-obb": "2.41 GB"
+        }
+      ],
+      "download_size": "6.86 MB",
+      "obb_expected": true,
+      "emu_link": "https://dl.apkvision.org/far-cry-2/FarCry2-Android-v0.1.6-APKVISION.apk",
+      "direct_apk": "https://dl.apkvision.org/far-cry-2/FarCry2-Android-v0.1.6-APKVISION.apk",
+      "obb_link": "https://dl.apkvision.net/far-cry-2/FarCry2-apkvision.7z",
+      "data_links": [
+        {
+          "type": "7Z",
+          "role": "obb",
+          "size": "2.41 GB",
+          "bytes": 2584146553,
+          "url": "https://dl.apkvision.net/far-cry-2/FarCry2-apkvision.7z",
+          "mirror": "https://dl2.apkvision.net/far-cry-2/FarCry2-apkvision.7z",
+          "verified": true,
+          "label": "Download OBB / Cache · APKVision Server 1 2.41 GB · 7Z"
+        }
+      ],
+      "has_data_files": true,
+      "obb_missing": false,
+      "shots_ok": true,
+      "links_ok": true,
+      "new_game_status": true
+    },
+    {
+      "thumbnail": "https://apkvision.org/wp-content/uploads/2026/12/dragon-quest-ix-sentinels-of-the-starry-skies-140x140.jpg",
+      "id": 136309,
+      "title": "Dragon Quest IX: Sentinels of the Starry Skies",
+      "url": "https://apkvision.org/games/role-playing/dragon-quest-ix-sentinels-of-the-starry-skies-136309/",
+      "genre": "role-playing",
+      "edition": "Full",
+      "version": "v2.0.557",
+      "description": "Dragon Quest IX: Sentinels of the Starry Skies begins with a fall from the heavens. As a guardian stranded among mortals, you set out to recover the",
+      "short_description": "Dragon Quest IX: Sentinels of the Starry Skies begins with a fall from the heavens. As a guardian stranded among mortals, you set out to recover the",
+      "rating": {
+        "value": 3.75,
+        "votes": 8,
+        "scale": 5
+      },
+      "works_percent": {
+        "votes": 10,
+        "percent": 70
+      },
+      "developer": "SQUARE ENIX",
+      "min_config": {
+        "os_version": "Android 8.0+",
+        "other_requirements": [
+          "arm64-v8a"
+        ]
+      },
+      "images": [
+        "https://apkvision.org/wp-content/uploads/2026/12/dragon-quest-ix-sentinels-of-the-starry-skies.jpg"
+      ],
+      "download_links": [
+        {
+          "label": "Download APK · APKVision Server 1 20.19 Mb · Full · APK",
+          "url": "https://dl.apkvision.org/dragon-quest-ix-sentinels-of-the-starry-skies/Dragon-Quest-IX-Sentinels-of-the-Starry-Skies-v2.0.557-apkvision.apk",
+          "type": "apk",
+          "file": "APK",
+          "button": "Download APK v2.0.557 20.19 Mb · Full APK",
+          "verified": true,
+          "status": 200,
+          "bytes": 21175453,
+          "size": "20.19 Mb"
+        }
+      ],
+      "size_candidates": [
+        {
+          "text": "Download APK v2.0.557 20.19 Mb · Full APK",
+          "size": "20.19 Mb"
+        }
+      ],
+      "download_size": "20.19 Mb",
+      "obb_expected": false,
+      "emu_link": "https://dl.apkvision.org/dragon-quest-ix-sentinels-of-the-starry-skies/Dragon-Quest-IX-Sentinels-of-the-Starry-Skies-v2.0.557-apkvision.apk",
+      "direct_apk": "https://dl.apkvision.org/dragon-quest-ix-sentinels-of-the-starry-skies/Dragon-Quest-IX-Sentinels-of-the-Starry-Skies-v2.0.557-apkvision.apk",
+      "obb_link": null,
+      "data_links": [],
+      "has_data_files": false,
+      "obb_missing": false,
+      "steam_appid": null,
+      "shots_ok": false,
+      "links_ok": true,
+      "new_game_status": true
+    },
+    {
+      "thumbnail": "https://afrigaming.org/media/legacy/afrigames-images/games/1789677300973.jpg.webp",
+      "id": 136699,
+      "title": "Resident Evil 7: Biohazard",
+      "url": "",
+      "genre": "Horror",
+      "edition": "Beta",
+      "version": "Beta",
+      "description": "Resident Evil 7: Biohazard is a first-person survival horror game developed and published by Capcom, released in 2017. You play as Ethan Winters, who travels to an abandoned plantation in Louisiana to search for his missing wife and is trapped by the sinister Baker family. Scavenge scarce ammunition and herbs, solve puzzles and survive claustrophobic encounters in a return to the series' survival horror roots.",
+      "rating": {
         "value": 4.61,
         "votes": 28,
         "scale": 5
-        },
-  "works_percent": null,
-  "developer": "Capcom",
-  "min_config": {
-    "os_version": "Android 14",
-    "other_requirements": ["Processeur (SoC) Snapdragon870 (Adreno 6XX+) Snapdragon8Gen2/8Gen3 , GPU compatibles: Qualcomm Adreno uniquement ,Ram : 8 Go , Espace de stockage:~26 Go libres (pour décompression), Performances visées:~30 FPS (qualité Basse / Legacy)"]
-  },
-  "images": [
-    "https://afrigaming.org/media/legacy/afrigames-images/games/1789677415276.jpg.webp",
-    "https://afrigaming.org/media/legacy/afrigames-images/games/1789677415251.jpg.webp",
-    "https://afrigaming.org/media/legacy/afrigames-images/games/1789677415219.jpg.webp",
-    "https://afrigaming.org/media/legacy/afrigames-images/games/1789677415235.jpg.webp"
-  ],
-  "download_links": [
-     {
+      },
+      "works_percent": null,
+      "developer": "Capcom",
+      "min_config": {
+        "os_version": "Android 14",
+        "other_requirements": [
+          "Processeur (SoC) Snapdragon870 (Adreno 6XX+) Snapdragon8Gen2/8Gen3 , GPU compatibles: Qualcomm Adreno uniquement ,Ram : 8 Go , Espace de stockage:~26 Go libres (pour décompression), Performances visées:~30 FPS (qualité Basse / Legacy)"
+        ]
+      },
+      "images": [
+        "https://afrigaming.org/media/legacy/afrigames-images/games/1789677415276.jpg.webp",
+        "https://afrigaming.org/media/legacy/afrigames-images/games/1789677415251.jpg.webp",
+        "https://afrigaming.org/media/legacy/afrigames-images/games/1789677415219.jpg.webp",
+        "https://afrigaming.org/media/legacy/afrigames-images/games/1789677415235.jpg.webp"
+      ],
+      "download_links": [
+        {
           "label": "REB7",
           "url": "https://ne12223-0619a51c39c9.herokuapp.com/stream/605929?hash=72ae4f&d=true",
           "type": "apk",
@@ -40,49 +948,49 @@
           "status": 200,
           "bytes": "",
           "size": "568.86 MB"
-    },
-    {
-      "label": "Gofile",
-      "url": "https://gofile.io/d/Gp4WpjOM",
-      "type": "other",
-      "file": "OTHER",
-      "button": "Download",
-      "verified": false,
-      "status": null,
-      "bytes": null,
-      "size": "13.3 GB"
-    }
-  ],
-  "size_candidates": [
-     {
+        },
+        {
+          "label": "Gofile",
+          "url": "https://gofile.io/d/Gp4WpjOM",
+          "type": "other",
+          "file": "OTHER",
+          "button": "Download",
+          "verified": false,
+          "status": null,
+          "bytes": null,
+          "size": "13.3 GB"
+        }
+      ],
+      "size_candidates": [
+        {
           "text": "Download APK  568.86 MB · Full APK",
           "size": "568.86  MB"
         }
-  ],
-  "download_size": "568.86  MB",
-  "obb_expected": false,
-  "emu_link": "https://ne12223-0619a51c39c9.herokuapp.com/stream/605929?hash=72ae4f&d=true",
-  "direct_apk": "https://ne12223-0619a51c39c9.herokuapp.com/stream/605929?hash=72ae4f&d=true",
-  "obb_link": true,
-  "data_links": [
-    {
-      "type": "OTHER",
-      "role": "data",
-      "size": null,
-      "bytes": null,
-      "url": "https://gofile.io/d/Gp4WpjOM",
-      "mirror": null,
-      "verified": false,
-      "label": "Gofile"
-    }
-  ],
-  "has_data_files": true,
-  "obb_missing": false,
-  "steam_appid": "",
-  "shots_ok": true,
-  "links_ok": false,
-  "new_game_status": true
-},
+      ],
+      "download_size": "568.86  MB",
+      "obb_expected": false,
+      "emu_link": "https://ne12223-0619a51c39c9.herokuapp.com/stream/605929?hash=72ae4f&d=true",
+      "direct_apk": "https://ne12223-0619a51c39c9.herokuapp.com/stream/605929?hash=72ae4f&d=true",
+      "obb_link": true,
+      "data_links": [
+        {
+          "type": "OTHER",
+          "role": "data",
+          "size": null,
+          "bytes": null,
+          "url": "https://gofile.io/d/Gp4WpjOM",
+          "mirror": null,
+          "verified": false,
+          "label": "Gofile"
+        }
+      ],
+      "has_data_files": true,
+      "obb_missing": false,
+      "steam_appid": "",
+      "shots_ok": true,
+      "links_ok": false,
+      "new_game_status": false
+    },
     {
       "thumbnail": "https://apkvision.org/wp-content/uploads/2026/12/outlast-140x140.png",
       "id": 136698,
@@ -144,9 +1052,8 @@
       "steam_appid": "",
       "shots_ok": true,
       "links_ok": true,
-      "new_game_status": true
+      "new_game_status": false
     },
-    
     {
       "thumbnail": "https://apkvision.org/wp-content/uploads/2026/12/monomoon-square_1-140x140.jpg",
       "id": 136298,
@@ -209,7 +1116,7 @@
       "steam_appid": 3285880,
       "shots_ok": true,
       "links_ok": true,
-      "new_game_status": true
+      "new_game_status": false
     },
     {
       "thumbnail": "https://apkvision.org/wp-content/uploads/2026/12/asura_s_wrath-square-140x140.png",
@@ -345,7 +1252,7 @@
       "obb_missing": false,
       "shots_ok": true,
       "links_ok": true,
-      "new_game_status": true
+      "new_game_status": false
     },
     {
       "thumbnail": "https://apkvision.org/wp-content/uploads/2026/12/laceys_flash_games-square_1-140x140.jpg",
@@ -409,7 +1316,7 @@
       "steam_appid": 3459340,
       "shots_ok": true,
       "links_ok": true,
-      "new_game_status": true
+      "new_game_status": false
     },
     {
       "thumbnail": "https://apkvision.org/wp-content/uploads/2026/12/battlefield2-1650071125280-140x140.jpg",
@@ -545,7 +1452,7 @@
       "obb_missing": false,
       "shots_ok": true,
       "links_ok": true,
-      "new_game_status": true
+      "new_game_status": false
     },
     {
       "thumbnail": "https://apkvision.org/wp-content/uploads/2026/12/orig-4-140x140.webp",
@@ -609,7 +1516,7 @@
       "steam_appid": 250760,
       "shots_ok": true,
       "links_ok": true,
-      "new_game_status": true
+      "new_game_status": false
     },
     {
       "thumbnail": "https://apkvision.org/wp-content/uploads/2026/12/p1_4051625_c1f85335-140x140.jpg",
@@ -710,7 +1617,7 @@
       "steam_appid": 2769570,
       "shots_ok": true,
       "links_ok": true,
-      "new_game_status": true
+      "new_game_status": false
     },
     {
       "thumbnail": "https://apkvision.org/wp-content/uploads/2026/12/6033830-street-fighter-x-tekken-ps-vita-front-cover-140x140.jpg",
@@ -810,7 +1717,7 @@
       "obb_missing": false,
       "shots_ok": true,
       "links_ok": true,
-      "new_game_status": true
+      "new_game_status": false
     },
     {
       "thumbnail": "https://apkvision.org/wp-content/uploads/2026/12/singularity_2009-square-140x140.png",
@@ -911,7 +1818,7 @@
       "steam_appid": 42670,
       "shots_ok": true,
       "links_ok": true,
-      "new_game_status": true
+      "new_game_status": false
     },
     {
       "thumbnail": "https://apkvision.org/wp-content/uploads/2026/12/767961_front-140x140.jpg",
@@ -1033,7 +1940,7 @@
       "steam_appid": 1277400,
       "shots_ok": true,
       "links_ok": true,
-      "new_game_status": true
+      "new_game_status": false
     },
     {
       "thumbnail": "https://apkvision.org/wp-content/uploads/2019/09/Castlevania-Grimoire-of-Souls-140x140.png",
@@ -1096,7 +2003,7 @@
       "obb_missing": false,
       "shots_ok": true,
       "links_ok": true,
-      "new_game_status": true
+      "new_game_status": false
     },
     {
       "thumbnail": "https://apkvision.org/wp-content/uploads/2026/12/world_of_demons-square-140x140.jpg",
@@ -1158,7 +2065,7 @@
       "obb_missing": false,
       "shots_ok": true,
       "links_ok": true,
-      "new_game_status": true
+      "new_game_status": false
     },
     {
       "thumbnail": "https://apkvision.org/wp-content/uploads/2026/12/super_meat_boy-square-140x140.png",
@@ -1222,7 +2129,7 @@
       "steam_appid": 40800,
       "shots_ok": true,
       "links_ok": true,
-      "new_game_status": true
+      "new_game_status": false
     },
     {
       "thumbnail": "https://apkvision.org/wp-content/uploads/2026/12/deadpool-square-140x140.jpg",
@@ -1321,7 +2228,7 @@
       "obb_missing": false,
       "shots_ok": true,
       "links_ok": true,
-      "new_game_status": true
+      "new_game_status": false
     },
     {
       "thumbnail": "https://apkvision.org/wp-content/uploads/2026/12/state-of-war-140x140.png",
@@ -1381,7 +2288,7 @@
       "obb_missing": false,
       "shots_ok": true,
       "links_ok": true,
-      "new_game_status": true
+      "new_game_status": false
     },
     {
       "thumbnail": "https://apkvision.org/wp-content/uploads/2026/10/luigis-mansion-140x140.png",
@@ -1469,7 +2376,7 @@
       "obb_missing": false,
       "shots_ok": true,
       "links_ok": true,
-      "new_game_status": true
+      "new_game_status": false
     },
     {
       "thumbnail": "https://apkvision.org/wp-content/uploads/2026/11/disco-elysium-the-final-cut_x4mc-140x140.jpg",
@@ -1558,7 +2465,7 @@
       "obb_missing": false,
       "shots_ok": true,
       "links_ok": true,
-      "new_game_status": true
+      "new_game_status": false
     },
     {
       "thumbnail": "https://apkvision.org/wp-content/uploads/2026/01/ninesols_ava-140x140.jpg",
@@ -1623,7 +2530,7 @@
       "steam_appid": 1809540,
       "shots_ok": true,
       "links_ok": true,
-      "new_game_status": true
+      "new_game_status": false
     },
     {
       "thumbnail": "https://apkvision.org/wp-content/uploads/2026/11/mewgenics-square_2-140x140.jpg",
@@ -1724,7 +2631,7 @@
       "steam_appid": 686060,
       "shots_ok": true,
       "links_ok": true,
-      "new_game_status": true
+      "new_game_status": false
     },
     {
       "thumbnail": "https://apkvision.org/wp-content/uploads/2026/11/zero-sievert-140x140.jpg",
@@ -1786,7 +2693,7 @@
       "obb_missing": false,
       "shots_ok": true,
       "links_ok": true,
-      "new_game_status": true
+      "new_game_status": false
     },
     {
       "thumbnail": "https://apkvision.org/wp-content/uploads/2026/11/gunsaw-140x140.webp",
@@ -1863,7 +2770,7 @@
       "steam_appid": null,
       "shots_ok": false,
       "links_ok": true,
-      "new_game_status": true
+      "new_game_status": false
     },
     {
       "thumbnail": "https://apkvision.org/wp-content/uploads/2026/11/painkiller-hell-wars-140x140.webp",
@@ -1925,7 +2832,7 @@
       "obb_missing": false,
       "shots_ok": true,
       "links_ok": true,
-      "new_game_status": true
+      "new_game_status": false
     },
     {
       "thumbnail": "https://apkvision.org/wp-content/uploads/2026/11/goldeneye_007_2010-square-140x140.png",
@@ -2025,7 +2932,7 @@
       "obb_missing": false,
       "shots_ok": true,
       "links_ok": true,
-      "new_game_status": true
+      "new_game_status": false
     },
     {
       "thumbnail": "https://apkvision.org/wp-content/uploads/2026/11/007-from-russia-with-love-140x140.png",
@@ -2124,7 +3031,7 @@
       "obb_missing": false,
       "shots_ok": true,
       "links_ok": true,
-      "new_game_status": true
+      "new_game_status": false
     },
     {
       "thumbnail": "https://apkvision.org/wp-content/uploads/2026/11/bioshock-square-140x140.jpg",
@@ -2257,7 +3164,7 @@
       "steam_appid": 7670,
       "shots_ok": true,
       "links_ok": true,
-      "new_game_status": true
+      "new_game_status": false
     },
     {
       "thumbnail": "https://apkvision.org/wp-content/uploads/2026/11/shrek_2_the_game-square_1-140x140.jpg",
@@ -2357,7 +3264,7 @@
       "obb_missing": false,
       "shots_ok": true,
       "links_ok": true,
-      "new_game_status": true
+      "new_game_status": false
     },
     {
       "thumbnail": "https://apkvision.org/wp-content/uploads/2026/11/IMG_1675-140x140.png",
@@ -2419,7 +3326,7 @@
       "obb_missing": false,
       "shots_ok": true,
       "links_ok": true,
-      "new_game_status": true
+      "new_game_status": false
     },
     {
       "thumbnail": "https://apkvision.org/wp-content/uploads/2026/11/pro_evolution_soccer_2018-square-140x140.jpg",
@@ -2519,7 +3426,7 @@
       "obb_missing": false,
       "shots_ok": true,
       "links_ok": true,
-      "new_game_status": true
+      "new_game_status": false
     },
     {
       "thumbnail": "https://apkvision.org/wp-content/uploads/2026/11/cars-3-driven-to-win-140x140.png",
@@ -2606,7 +3513,7 @@
       "obb_missing": false,
       "shots_ok": true,
       "links_ok": true,
-      "new_game_status": true
+      "new_game_status": false
     },
     {
       "thumbnail": "https://apkvision.org/wp-content/uploads/2026/11/mario-kart-ds-140x140.jpg",
@@ -2693,7 +3600,7 @@
       "steam_appid": null,
       "shots_ok": false,
       "links_ok": true,
-      "new_game_status": true
+      "new_game_status": false
     },
     {
       "thumbnail": "https://apkvision.org/wp-content/uploads/2026/11/33efd49d26d011ec828ebcaec5e06d8f_ef421e4e5eed11ef82c0bcaec5e06d8f-768x768-1-140x140.jpg",
@@ -2793,7 +3700,7 @@
       "obb_missing": false,
       "shots_ok": true,
       "links_ok": true,
-      "new_game_status": true
+      "new_game_status": false
     },
     {
       "thumbnail": "https://apkvision.org/wp-content/uploads/2026/11/windmills-140x140.png",
@@ -2857,7 +3764,7 @@
       "steam_appid": 1803760,
       "shots_ok": true,
       "links_ok": true,
-      "new_game_status": true
+      "new_game_status": false
     },
     {
       "thumbnail": "https://apkvision.org/wp-content/uploads/2026/01/orig-140x140.png",
@@ -2918,7 +3825,7 @@
       "steam_appid": null,
       "shots_ok": false,
       "links_ok": true,
-      "new_game_status": true
+      "new_game_status": false
     },
     {
       "thumbnail": "https://apkvision.org/wp-content/uploads/2024/01/buckshot_roulette-square_1-140x140.jpg",
@@ -2982,7 +3889,7 @@
       "steam_appid": 2835570,
       "shots_ok": true,
       "links_ok": true,
-      "new_game_status": true
+      "new_game_status": false
     },
     {
       "thumbnail": "https://apkvision.org/wp-content/uploads/2026/12/no_im_not_a_human-square-140x140.jpg",
@@ -8660,10 +9567,10 @@
       "download_links": [
         {
           "label": "Download APK · APKVision Server 1 49.21 MB · Full · APK",
-          "url": "https://dl.apkvision.org/the-elder-scrolls-v-skyrim/Skyrim-v0.50.6-apkvision.apk",
+          "url": "https://dl.apkvision.org/the-elder-scrolls-v-skyrim/Skyrim-v0.50.8-apkvision.apk",
           "type": "apk",
           "file": "APK",
-          "button": "Download APK v0.50.6 49.21 MB · Full APK",
+          "button": "Download APK v0.50.8 49.21 MB · Full APK",
           "verified": true,
           "status": 200,
           "bytes": 51602827,
@@ -8674,10 +9581,10 @@
           "url": "https://dl2.apkvision.net/the-elder-scrolls-v-skyrim/the-elder-scrolls-v-skyrim-apkvision.zip",
           "type": "zip",
           "file": "ZIP",
-          "button": "Download ZIP v0.50.6 5.1 GB ZIP",
-          "verified": true,
-          "status": 200,
-          "bytes": 5476622924,
+          "button": "Download ZIP v0.50.8 5.1 GB ZIP",
+          "verified": false,
+          "status": 429,
+          "bytes": 124,
           "size": "5.1 GB"
         },
         {
@@ -8685,7 +9592,7 @@
           "url": "https://dl.apkvision.net/the-elder-scrolls-v-skyrim/the-elder-scrolls-v-skyrim-apkvision.zip",
           "type": "zip",
           "file": "ZIP",
-          "button": "Download ZIP v0.50.6 5.1 GB ZIP",
+          "button": "Download ZIP v0.50.8 5.1 GB ZIP",
           "verified": true,
           "status": 200,
           "bytes": 5476622924,
@@ -8696,7 +9603,7 @@
           "url": "https://www.mediafire.com/file_premium/jb7zmrm25002mfx/the-elder-scrolls-v-skyrim-apkvision.zip/file",
           "type": "zip",
           "file": "ZIP",
-          "button": "Download ZIP v0.50.6 5.1 GB ZIP",
+          "button": "Download ZIP v0.50.8 5.1 GB ZIP",
           "verified": true,
           "status": 403,
           "bytes": null,
@@ -8707,7 +9614,7 @@
           "url": "https://pixeldrain.com/u/XhBmrrwB",
           "type": "zip",
           "file": "ZIP",
-          "button": "Download ZIP v0.50.6 5.1 GB ZIP",
+          "button": "Download ZIP v0.50.8 5.1 GB ZIP",
           "verified": false,
           "status": 404,
           "bytes": null,
@@ -8716,18 +9623,18 @@
       ],
       "size_candidates": [
         {
-          "text": "Download APK v0.50.6 49.21 MB · Full APK",
+          "text": "Download APK v0.50.8 49.21 MB · Full APK",
           "size": "49.21 MB"
         },
         {
-          "text": "Download ZIP v0.50.6 5.1 GB ZIP",
+          "text": "Download ZIP v0.50.8 5.1 GB ZIP",
           "size": "5.1 GB"
         }
       ],
       "download_size": "49.21 MB",
       "obb_expected": false,
-      "emu_link": "https://dl.apkvision.org/the-elder-scrolls-v-skyrim/Skyrim-v0.50.6-apkvision.apk",
-      "direct_apk": "https://dl.apkvision.org/the-elder-scrolls-v-skyrim/Skyrim-v0.50.6-apkvision.apk",
+      "emu_link": "https://dl.apkvision.org/the-elder-scrolls-v-skyrim/Skyrim-v0.50.8-apkvision.apk",
+      "direct_apk": "https://dl.apkvision.org/the-elder-scrolls-v-skyrim/Skyrim-v0.50.8-apkvision.apk",
       "obb_link": null,
       "data_links": [
         {
@@ -15228,67 +16135,67 @@
       "links_ok": true
     },
     {
-      "thumbnail": "https://apkvision.org/wp-content/uploads/2026/08/your_only_move_is_hustle-square_-140x140.png",
+      "thumbnail": "https://apkvision.org/wp-content/uploads/2026/08/your-only-move-is-hustle-140x140.png",
       "id": 134190,
       "title": "Your Only Move Is HUSTLE",
       "url": "https://apkvision.org/games/action/your-only-move-is-hustle-134190/",
       "genre": "action",
       "edition": "Full",
-      "version": "v1.10.0",
-      "images": [
-        "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/2212330/ss_60c3da6fc5167eeae449958f738ffb6e619d97fd.1920x1080.jpg?t=1702425086",
-        "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/2212330/ss_cc6673b6712f2f02b2b6b76347e34b81d8999c4b.1920x1080.jpg?t=1702425086",
-        "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/2212330/ss_d599d834fef67128a332f60b50e4599186768851.1920x1080.jpg?t=1702425086",
-        "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/2212330/ss_db91af65ae68e8426e8b522a9f61ab0fd5edf455.1920x1080.jpg?t=1702425086"
-      ],
+      "version": "v1.11.0",
       "description": "Your Only Move Is HUSTLE is a unique turn-based fighting game that transforms fast-paced anime-style battles into a tactical experience where every move",
       "short_description": "Your Only Move Is HUSTLE is a unique turn-based fighting game that transforms fast-paced anime-style battles into a tactical experience where every move",
       "rating": {
-        "value": 4.27,
-        "votes": 114,
+        "value": 4.3,
+        "votes": 154,
         "scale": 5
       },
       "works_percent": {
-        "votes": 415,
-        "percent": 75
+        "votes": 82,
+        "percent": 63
       },
       "developer": "Ivy Sly",
       "min_config": {
         "os_version": "Android 5",
         "other_requirements": [
-          "arm64-v8a",
-          "armeabi-v7a"
+          "arm64-v8a"
         ]
       },
-      "download_size": "59.08 MB",
-      "size_candidates": [
-        {
-          "text": "Download APK v1.10.0 59.08 MB · Full APK",
-          "size": "59.08 MB"
-        }
+      "images": [
+        "https://img.apkvision.org/your-only-move-is-hustle/your-only-move-is-hustle-1.webp",
+        "https://img.apkvision.org/your-only-move-is-hustle/your-only-move-is-hustle-2.webp",
+        "https://img.apkvision.org/your-only-move-is-hustle/your-only-move-is-hustle-3.webp",
+        "https://img.apkvision.org/your-only-move-is-hustle/your-only-move-is-hustle-4.webp"
       ],
       "download_links": [
         {
-          "label": "Download APK · APKVision Server 1 59.08 MB · Full · APK",
-          "url": "https://dl.apkvision.org/your-only-move-is-hustle/Yomidroid-v1.10.0-full-apkvision.apk",
+          "label": "Download APK · APKVision Server 1 54.84 MB · Full · APK",
+          "url": "https://dl.apkvision.org/your-only-move-is-hustle/Your-Only-Move-Is-Hustle-v1.11.0-full-apkvision.apk",
           "type": "apk",
           "file": "APK",
-          "button": "Download APK v1.10.0 59.08 MB · Full APK",
+          "button": "Download APK v1.11.0 54.84 MB · Full APK",
           "verified": true,
           "status": 200,
-          "bytes": 61949482,
-          "size": "59.08 MB"
+          "bytes": 57506449,
+          "size": "54.84 MB"
         }
       ],
-      "emu_link": "https://dl.apkvision.org/your-only-move-is-hustle/Yomidroid-v1.10.0-full-apkvision.apk",
-      "direct_apk": "https://dl.apkvision.org/your-only-move-is-hustle/Yomidroid-v1.10.0-full-apkvision.apk",
-      "obb_link": null,
+      "size_candidates": [
+        {
+          "text": "Download APK v1.11.0 54.84 MB · Full APK",
+          "size": "54.84 MB"
+        }
+      ],
+      "download_size": "54.84 MB",
       "obb_expected": false,
-      "obb_missing": false,
+      "emu_link": "https://dl.apkvision.org/your-only-move-is-hustle/Your-Only-Move-Is-Hustle-v1.11.0-full-apkvision.apk",
+      "direct_apk": "https://dl.apkvision.org/your-only-move-is-hustle/Your-Only-Move-Is-Hustle-v1.11.0-full-apkvision.apk",
+      "obb_link": null,
       "data_links": [],
       "has_data_files": false,
+      "obb_missing": false,
       "shots_ok": true,
-      "links_ok": true
+      "links_ok": true,
+      "new_game_status": false
     },
     {
       "thumbnail": "https://apkvision.org/wp-content/uploads/2026/08/untitled-1-1717426650437-140x140.png",
@@ -25546,9 +26453,9 @@
           "type": "7z",
           "file": "7Z",
           "button": "Download ISO v0.0.2-alpha 6.78 GB ISO",
-          "verified": true,
-          "status": 200,
-          "bytes": 7283030371,
+          "verified": false,
+          "status": 429,
+          "bytes": 124,
           "size": "6.78 GB"
         },
         {
@@ -26389,9 +27296,9 @@
           "type": "obb",
           "file": "RAR",
           "button": "Download OBB/Cache v2.3.8 5.2 GB OBB",
-          "verified": true,
-          "status": 200,
-          "bytes": 5561557420,
+          "verified": false,
+          "status": 429,
+          "bytes": 124,
           "size": "5.2 GB"
         },
         {
