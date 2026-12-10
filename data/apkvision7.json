@@ -1,7 +1,360 @@
 {
   "source": "https://apkvision.org/ports/",
-  "total_games": 394,
+  "total_games": 398,
   "games": [
+    {
+      "thumbnail": "https://apkvision.org/wp-content/uploads/2026/12/bomb_rush_cyberfunk-square_1-140x140.jpg",
+      "id": 136392,
+      "title": "Bomb Rush Cyberfunk",
+      "url": "https://apkvision.org/games/action/bomb-rush-cyberfunk-136392/",
+      "genre": "action",
+      "edition": "Full",
+      "version": "v0.1.0-beta.4",
+      "description": "Bomb Rush Cyberfunk is an action-adventure game set in a futuristic urban world where graffiti crews compete for control of the streets of New Amsterdam.",
+      "short_description": "Bomb Rush Cyberfunk is an action-adventure game set in a futuristic urban world where graffiti crews compete for control of the streets of New Amsterdam.",
+      "rating": {
+        "value": 4.32,
+        "votes": 19,
+        "scale": 5
+      },
+      "works_percent": {
+        "votes": 10,
+        "percent": 90
+      },
+      "developer": "Team Reptile",
+      "min_config": {
+        "os_version": "Android 7",
+        "other_requirements": [
+          "arm64-v8a"
+        ]
+      },
+      "images": [
+        "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1353230/ss_88eb0d62109e0994e6b7efc23d4d8f3b6ad7d08e.1920x1080.jpg?t=1785851738",
+        "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1353230/ss_df565f3d006ab2b42435b70cc4c4feea0fe00bc4.1920x1080.jpg?t=1785851738",
+        "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1353230/ss_044bea0014a39e31e6c3893dc6a4e80ad52896cd.1920x1080.jpg?t=1785851738",
+        "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1353230/ss_843772514e648d1c38da29433e1ac1b9bbe487fb.1920x1080.jpg?t=1785851738"
+      ],
+      "download_links": [
+        {
+          "label": "Download APK · APKVision Server 1 37.77 MB · Full · APK",
+          "url": "https://dl.apkvision.org/bomb-rush-cyberfunk/RushFuture-v0.1.0-beta.4-full-apkvision.apk",
+          "type": "apk",
+          "file": "APK",
+          "button": "Download APK v0.1.0-beta.4 37.77 MB · Full APK",
+          "verified": true,
+          "status": 200,
+          "bytes": 39601971,
+          "size": "37.77 MB"
+        },
+        {
+          "label": "Download 7Z · APKVision Server 1 1.29 GB · 7Z",
+          "url": "https://dl.apkvision.net/bomb-rush-cyberfunk/Bomb-Rush-Cyberfunk-apkvision.7z",
+          "type": "7z",
+          "file": "7Z",
+          "button": "Download 7Z v0.1.0-beta.4 1.29 GB 7Z",
+          "verified": true,
+          "status": 200,
+          "bytes": 1388847541,
+          "size": "1.29 GB"
+        },
+        {
+          "label": "Download 7Z · APKVision Server 2 1.29 GB · 7Z",
+          "url": "https://dl2.apkvision.net/bomb-rush-cyberfunk/Bomb-Rush-Cyberfunk-apkvision.7z",
+          "type": "7z",
+          "file": "7Z",
+          "button": "Download 7Z v0.1.0-beta.4 1.29 GB 7Z",
+          "verified": true,
+          "status": 200,
+          "bytes": 1388847541,
+          "size": "1.29 GB"
+        }
+      ],
+      "size_candidates": [
+        {
+          "text": "Download APK v0.1.0-beta.4 37.77 MB · Full APK",
+          "size": "37.77 MB"
+        },
+        {
+          "text": "Download 7Z v0.1.0-beta.4 1.29 GB 7Z",
+          "size": "1.29 GB"
+        }
+      ],
+      "download_size": "37.77 MB",
+      "obb_expected": false,
+      "emu_link": "https://dl.apkvision.org/bomb-rush-cyberfunk/RushFuture-v0.1.0-beta.4-full-apkvision.apk",
+      "direct_apk": "https://dl.apkvision.org/bomb-rush-cyberfunk/RushFuture-v0.1.0-beta.4-full-apkvision.apk",
+      "obb_link": null,
+      "data_links": [
+        {
+          "type": "7Z",
+          "role": "data",
+          "size": "1.29 GB",
+          "bytes": 1388847541,
+          "url": "https://dl.apkvision.net/bomb-rush-cyberfunk/Bomb-Rush-Cyberfunk-apkvision.7z",
+          "mirror": "https://dl2.apkvision.net/bomb-rush-cyberfunk/Bomb-Rush-Cyberfunk-apkvision.7z",
+          "verified": true,
+          "label": "Download 7Z · APKVision Server 1 1.29 GB · 7Z"
+        }
+      ],
+      "has_data_files": true,
+      "obb_missing": false,
+      "steam_appid": 1353230,
+      "shots_ok": true,
+      "links_ok": true,
+      "new_game_status": true
+    },
+    {
+      "thumbnail": "https://apkvision.org/wp-content/uploads/2026/12/orig-5-140x140.webp",
+      "id": 136371,
+      "title": "GOD EATER 3",
+      "url": "https://apkvision.org/games/action/god-eater-3-136371/",
+      "genre": "action",
+      "edition": "Full",
+      "version": "v1.0.3",
+      "description": "GOD EATER 3 is an action-packed hack-and-slash game set in a post-apocalyptic world where humanity struggles to survive against powerful, god-like",
+      "short_description": "GOD EATER 3 is an action-packed hack-and-slash game set in a post-apocalyptic world where humanity struggles to survive against powerful, god-like",
+      "rating": {
+        "value": 4.09,
+        "votes": 81,
+        "scale": 5
+      },
+      "works_percent": {
+        "votes": 63,
+        "percent": 73
+      },
+      "developer": "BANDAI NAMCO Entertainment Inc.",
+      "min_config": {
+        "os_version": "Android 11",
+        "other_requirements": [
+          "arm64-v8a"
+        ]
+      },
+      "images": [
+        "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/899440/ss_cb48c68d3b4127d32e75e4f840eb0fe14c3db927.1920x1080.jpg?t=1701317278",
+        "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/899440/ss_75fd69c74ccd3a264ec26e9fded37aa18f603f1c.1920x1080.jpg?t=1701317278",
+        "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/899440/ss_554b2b37dc5b98810396f964e87bcd591cad43ef.1920x1080.jpg?t=1701317278",
+        "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/899440/ss_aa42d78691ad5e515741fe04adea460e54beb6fa.1920x1080.jpg?t=1701317278"
+      ],
+      "download_links": [
+        {
+          "label": "Download APK · APKVision Server 1 4.39 MB · Full · APK",
+          "url": "https://dl.apkvision.org/god-eater-3/God-Eater-3-port-v1.0.3-full-apkvision.apk",
+          "type": "apk",
+          "file": "APK",
+          "button": "Download APK v1.0.3 4.39 MB · Full APK",
+          "verified": true,
+          "status": 200,
+          "bytes": 4605403,
+          "size": "4.39 MB"
+        },
+        {
+          "label": "Download 7Z · APKVision Server 1 13.85 GB · 7Z",
+          "url": "https://dl.apkvision.net/god-eater-3/GOD-EATER-3-apkvision.7z",
+          "type": "7z",
+          "file": "7Z",
+          "button": "Download 7Z v1.0.3 13.85 GB 7Z",
+          "verified": true,
+          "status": 200,
+          "bytes": 14873998351,
+          "size": "13.85 GB"
+        },
+        {
+          "label": "Download 7Z · APKVision Server 2 13.85 GB · 7Z",
+          "url": "https://dl2.apkvision.net/god-eater-3/GOD-EATER-3-apkvision.7z",
+          "type": "7z",
+          "file": "7Z",
+          "button": "Download 7Z v1.0.3 13.85 GB 7Z",
+          "verified": true,
+          "status": 200,
+          "bytes": 14873998351,
+          "size": "13.85 GB"
+        }
+      ],
+      "size_candidates": [
+        {
+          "text": "Download APK v1.0.3 4.39 MB · Full APK",
+          "size": "4.39 MB"
+        },
+        {
+          "text": "Download 7Z v1.0.3 13.85 GB 7Z",
+          "size": "13.85 GB"
+        }
+      ],
+      "download_size": "4.39 MB",
+      "obb_expected": false,
+      "emu_link": "https://dl.apkvision.org/god-eater-3/God-Eater-3-port-v1.0.3-full-apkvision.apk",
+      "direct_apk": "https://dl.apkvision.org/god-eater-3/God-Eater-3-port-v1.0.3-full-apkvision.apk",
+      "obb_link": null,
+      "data_links": [
+        {
+          "type": "7Z",
+          "role": "data",
+          "size": "13.85 GB",
+          "bytes": 14873998351,
+          "url": "https://dl.apkvision.net/god-eater-3/GOD-EATER-3-apkvision.7z",
+          "mirror": "https://dl2.apkvision.net/god-eater-3/GOD-EATER-3-apkvision.7z",
+          "verified": true,
+          "label": "Download 7Z · APKVision Server 1 13.85 GB · 7Z"
+        }
+      ],
+      "has_data_files": true,
+      "obb_missing": false,
+      "steam_appid": 899440,
+      "shots_ok": true,
+      "links_ok": true,
+      "new_game_status": true
+    },
+    {
+      "thumbnail": "https://apkvision.org/wp-content/uploads/2026/12/persona-3-fes-140x140.jpg",
+      "id": 136343,
+      "title": "Persona 3 FES",
+      "url": "https://apkvision.org/games/simulation/persona-3-fes-136343/",
+      "genre": "simulation",
+      "edition": "Full",
+      "version": "v0.1.1",
+      "description": "Persona 3 FES is a Japanese role-playing game that combines turn-based combat, social simulation, and a mysterious supernatural storyline. Play as a high",
+      "short_description": "Persona 3 FES is a Japanese role-playing game that combines turn-based combat, social simulation, and a mysterious supernatural storyline. Play as a high",
+      "rating": {
+        "value": 3.98,
+        "votes": 41,
+        "scale": 5
+      },
+      "works_percent": {
+        "votes": 35,
+        "percent": 94
+      },
+      "developer": "ATLUS",
+      "min_config": {
+        "os_version": "Android 5.0",
+        "other_requirements": [
+          "arm64-v8a"
+        ]
+      },
+      "images": [
+        "https://img.apkvision.org/persona-3-fes/persona-3-fes-1.webp",
+        "https://img.apkvision.org/persona-3-fes/persona-3-fes-2.webp"
+      ],
+      "download_links": [
+        {
+          "label": "Download APK · APKVision Server 1 33.99 MB · Full · APK",
+          "url": "https://dl.apkvision.org/persona-3-fes/Persona-3-FES-v0.1.1-APKVISION.apk",
+          "type": "apk",
+          "file": "APK",
+          "button": "Download APK v0.1.1 33.99 MB · Full APK",
+          "verified": true,
+          "status": 200,
+          "bytes": 35635904,
+          "size": "33.99 MB"
+        },
+        {
+          "label": "Download OBB / Cache · APKVision Server 1 4.28 GB · ISO",
+          "url": "https://dl.apkvision.net/persona-3-fes/Persona-3-FES-apkvision.iso",
+          "type": "obb",
+          "file": "ISO",
+          "button": "Download OBB/Cache v0.1.1 4.28 GB OBB",
+          "verified": true,
+          "status": 200,
+          "bytes": 4594302976,
+          "size": "4.28 GB"
+        }
+      ],
+      "size_candidates": [
+        {
+          "text": "Download APK v0.1.1 33.99 MB · Full APK",
+          "size": "33.99 MB"
+        },
+        {
+          "text-obb": "Download OBB/Cache v0.1.1 4.28 GB OBB",
+          "size-obb": "4.28 GB"
+        }
+      ],
+      "download_size": "33.99 MB",
+      "obb_expected": true,
+      "emu_link": "https://dl.apkvision.org/persona-3-fes/Persona-3-FES-v0.1.1-APKVISION.apk",
+      "direct_apk": "https://dl.apkvision.org/persona-3-fes/Persona-3-FES-v0.1.1-APKVISION.apk",
+      "obb_link": "https://dl.apkvision.net/persona-3-fes/Persona-3-FES-apkvision.iso",
+      "data_links": [
+        {
+          "type": "ISO",
+          "role": "obb",
+          "size": "4.28 GB",
+          "bytes": 4594302976,
+          "url": "https://dl.apkvision.net/persona-3-fes/Persona-3-FES-apkvision.iso",
+          "mirror": null,
+          "verified": true,
+          "label": "Download OBB / Cache · APKVision Server 1 4.28 GB · ISO"
+        }
+      ],
+      "has_data_files": true,
+      "obb_missing": false,
+      "shots_ok": true,
+      "links_ok": true,
+      "new_game_status": true
+    },
+    {
+      "thumbnail": "https://apkvision.org/wp-content/uploads/2026/12/bruisers-2d-boxing-140x140.jpg",
+      "id": 136359,
+      "title": "Bruisers 2D Boxing",
+      "url": "https://apkvision.org/games/sports/bruisers-2d-boxing-136359/",
+      "genre": "sports",
+      "edition": "Full",
+      "version": "v1.0.2 bug fix",
+      "description": "Bruisers 2D Boxing is a retro-style boxing simulator that combines realistic fighting mechanics with RPG career progression. Create your own boxer, train",
+      "short_description": "Bruisers 2D Boxing is a retro-style boxing simulator that combines realistic fighting mechanics with RPG career progression. Create your own boxer, train",
+      "rating": {
+        "value": 4.16,
+        "votes": 19,
+        "scale": 5
+      },
+      "works_percent": {
+        "votes": 12,
+        "percent": 75
+      },
+      "developer": "Halfbrick Studios",
+      "min_config": {
+        "os_version": "Android 5.0",
+        "other_requirements": [
+          "arm64-v8a",
+          "armeabi-v7a"
+        ]
+      },
+      "images": [
+        "https://img.apkvision.org/bruisers-2d-boxing/bruisers-2d-boxing-1.webp",
+        "https://img.apkvision.org/bruisers-2d-boxing/bruisers-2d-boxing-2.webp",
+        "https://img.apkvision.org/bruisers-2d-boxing/bruisers-2d-boxing-3.webp",
+        "https://img.apkvision.org/bruisers-2d-boxing/bruisers-2d-boxing-4.webp"
+      ],
+      "download_links": [
+        {
+          "label": "Download APK · APKVision Server 1 248.26 MB · Full · APK",
+          "url": "https://dl.apkvision.org/bruisers-2d-boxing/Bruisers-2D-Boxing-v1.0.2-bug-fix-APKVISION.apk?v=34b6ab7e6d192303",
+          "type": "apk",
+          "file": "APK",
+          "button": "Download APK v1.0.2 bug fix 248.26 MB · Full APK",
+          "verified": true,
+          "status": 200,
+          "bytes": 260323298,
+          "size": "248.26 MB"
+        }
+      ],
+      "size_candidates": [
+        {
+          "text": "Download APK v1.0.2 bug fix 248.26 MB · Full APK",
+          "size": "248.26 MB"
+        }
+      ],
+      "download_size": "248.26 MB",
+      "obb_expected": false,
+      "emu_link": "https://dl.apkvision.org/bruisers-2d-boxing/Bruisers-2D-Boxing-v1.0.2-bug-fix-APKVISION.apk?v=34b6ab7e6d192303",
+      "direct_apk": "https://dl.apkvision.org/bruisers-2d-boxing/Bruisers-2D-Boxing-v1.0.2-bug-fix-APKVISION.apk?v=34b6ab7e6d192303",
+      "obb_link": null,
+      "data_links": [],
+      "has_data_files": false,
+      "obb_missing": false,
+      "shots_ok": true,
+      "links_ok": true,
+      "new_game_status": true
+    },
     {
       "thumbnail": "https://apkvision.org/wp-content/uploads/2026/12/amazing_spider-man_2012-square-140x140.jpg",
       "id": 136353,
@@ -9,17 +362,17 @@
       "url": "https://apkvision.org/games/action/the-amazing-spider-man-pc-port-136353/",
       "genre": "action",
       "edition": "Full",
-      "version": "v0.0.2 beta",
+      "version": "v0.0.10 beta",
       "description": "The Amazing Spider-Man (PC Port) is an action-adventure game based on the movie of the same name, continuing the story shortly after the events of the",
       "short_description": "The Amazing Spider-Man (PC Port) is an action-adventure game based on the movie of the same name, continuing the story shortly after the events of the",
       "rating": {
-        "value": 4.37,
-        "votes": 104,
+        "value": 4.26,
+        "votes": 152,
         "scale": 5
       },
       "works_percent": {
-        "votes": 319,
-        "percent": 76
+        "votes": 216,
+        "percent": 80
       },
       "developer": "Beenox",
       "min_config": {
@@ -36,22 +389,22 @@
       ],
       "download_links": [
         {
-          "label": "Download APK · APKVision Server 1 33.53 MB · Full · APK",
-          "url": "https://dl.apkvision.org/the-amazing-spider-man-pc-port/The-Amazing-Spider-Man-v0.0.2-beta-full-apkvision.apk",
+          "label": "Download APK · APKVision Server 1 39.21 MB · Full · APK",
+          "url": "https://dl.apkvision.org/the-amazing-spider-man-pc-port/The-Amazing-Spider-Man-v0.0.10-beta-full-apkvision.apk",
           "type": "apk",
           "file": "APK",
-          "button": "Download APK v0.0.2 beta 33.53 MB · Full APK",
+          "button": "Download APK v0.0.10 beta 39.21 MB · Full APK",
           "verified": true,
           "status": 200,
-          "bytes": 35162614,
-          "size": "33.53 MB"
+          "bytes": 41110076,
+          "size": "39.21 MB"
         },
         {
           "label": "Download 7Z · APKVision Server 1 7.3 GB · 7Z",
           "url": "https://dl.apkvision.net/the-amazing-spider-man-pc-port/The-Amazing-Spider-Man-apkvision.7z",
           "type": "7z",
           "file": "7Z",
-          "button": "Download 7Z v0.0.2 beta 7.3 GB 7Z",
+          "button": "Download 7Z v0.0.10 beta 7.3 GB 7Z",
           "verified": true,
           "status": 200,
           "bytes": 7843179736,
@@ -62,7 +415,7 @@
           "url": "https://dl2.apkvision.net/the-amazing-spider-man-pc-port/The-Amazing-Spider-Man-apkvision.7z",
           "type": "7z",
           "file": "7Z",
-          "button": "Download 7Z v0.0.2 beta 7.3 GB 7Z",
+          "button": "Download 7Z v0.0.10 beta 7.3 GB 7Z",
           "verified": true,
           "status": 200,
           "bytes": 7843179736,
@@ -71,18 +424,18 @@
       ],
       "size_candidates": [
         {
-          "text": "Download APK v0.0.2 beta 33.53 MB · Full APK",
-          "size": "33.53 MB"
+          "text": "Download APK v0.0.10 beta 39.21 MB · Full APK",
+          "size": "39.21 MB"
         },
         {
-          "text": "Download 7Z v0.0.2 beta 7.3 GB 7Z",
+          "text": "Download 7Z v0.0.10 beta 7.3 GB 7Z",
           "size": "7.3 GB"
         }
       ],
-      "download_size": "33.53 MB",
+      "download_size": "39.21 MB",
       "obb_expected": false,
-      "emu_link": "https://dl.apkvision.org/the-amazing-spider-man-pc-port/The-Amazing-Spider-Man-v0.0.2-beta-full-apkvision.apk",
-      "direct_apk": "https://dl.apkvision.org/the-amazing-spider-man-pc-port/The-Amazing-Spider-Man-v0.0.2-beta-full-apkvision.apk",
+      "emu_link": "https://dl.apkvision.org/the-amazing-spider-man-pc-port/The-Amazing-Spider-Man-v0.0.10-beta-full-apkvision.apk",
+      "direct_apk": "https://dl.apkvision.org/the-amazing-spider-man-pc-port/The-Amazing-Spider-Man-v0.0.10-beta-full-apkvision.apk",
       "obb_link": null,
       "data_links": [
         {
@@ -100,7 +453,7 @@
       "obb_missing": false,
       "shots_ok": true,
       "links_ok": true,
-      "new_game_status": true
+      "new_game_status": false
     },
     {
       "thumbnail": "https://apkvision.org/wp-content/uploads/2026/12/outlast-140x140.png",
@@ -109,17 +462,17 @@
       "url": "https://apkvision.org/games/adventure/outlast-136314/",
       "genre": "adventure",
       "edition": "Full",
-      "version": "v0.1.9",
+      "version": "v0.2.0",
       "description": "Outlast follows investigative journalist Miles Upshur into Mount Massive Asylum after a tip points to illegal experiments. Once inside, he finds the wards",
       "short_description": "Outlast follows investigative journalist Miles Upshur into Mount Massive Asylum after a tip points to illegal experiments. Once inside, he finds the wards",
       "rating": {
-        "value": 4.39,
-        "votes": 69,
+        "value": 4.31,
+        "votes": 86,
         "scale": 5
       },
       "works_percent": {
-        "votes": 48,
-        "percent": 69
+        "votes": 134,
+        "percent": 66
       },
       "developer": "Red Barrels",
       "min_config": {
@@ -200,7 +553,7 @@
       "obb_missing": false,
       "shots_ok": true,
       "links_ok": true,
-      "new_game_status": true
+      "new_game_status": false
     },
     {
       "thumbnail": "https://apkvision.org/wp-content/uploads/2026/12/the-forest-140x140.jpg",
@@ -299,7 +652,7 @@
       "obb_missing": false,
       "shots_ok": true,
       "links_ok": true,
-      "new_game_status": true
+      "new_game_status": false
     },
     {
       "thumbnail": "https://apkvision.org/wp-content/uploads/2022/05/gta-2-140x140.png",
@@ -362,7 +715,7 @@
       "obb_missing": false,
       "shots_ok": true,
       "links_ok": true,
-      "new_game_status": true
+      "new_game_status": false
     },
     {
       "thumbnail": "https://apkvision.org/wp-content/uploads/2026/12/resident-evil-7-140x140.webp",
@@ -461,7 +814,7 @@
       "obb_missing": false,
       "shots_ok": true,
       "links_ok": true,
-      "new_game_status": true
+      "new_game_status": false
     },
     {
       "thumbnail": "https://apkvision.org/wp-content/uploads/2026/12/driver-3-140x140.jpg",
@@ -523,7 +876,7 @@
       "obb_missing": false,
       "shots_ok": true,
       "links_ok": true,
-      "new_game_status": true
+      "new_game_status": false
     },
     {
       "thumbnail": "https://apkvision.org/wp-content/uploads/2026/12/age-of-empires-ii-hd-140x140.webp",
@@ -622,7 +975,7 @@
       "obb_missing": false,
       "shots_ok": true,
       "links_ok": true,
-      "new_game_status": true
+      "new_game_status": false
     },
     {
       "thumbnail": "https://apkvision.org/wp-content/uploads/2017/09/doom-3-140x140.jpg",
@@ -686,7 +1039,7 @@
       "steam_appid": 208200,
       "shots_ok": true,
       "links_ok": true,
-      "new_game_status": true
+      "new_game_status": false
     },
     {
       "thumbnail": "https://apkvision.org/wp-content/uploads/2026/12/bloody-knuckles-street-boxing-140x140.png",
@@ -695,22 +1048,25 @@
       "url": "https://apkvision.org/games/action/bloody-knuckles-street-boxing-136303/",
       "genre": "action",
       "edition": "Full",
-      "version": "v0.4",
+      "version": "v0.4 fix",
       "description": "Bloody Knuckles Street Boxing is a realistic physics-based boxing simulator that brings intense underground fights to life. Step into the ring and master",
       "short_description": "Bloody Knuckles Street Boxing is a realistic physics-based boxing simulator that brings intense underground fights to life. Step into the ring and master",
       "rating": {
-        "value": 3.88,
-        "votes": 17,
+        "value": 3.79,
+        "votes": 24,
         "scale": 5
       },
       "works_percent": {
-        "votes": 20,
-        "percent": 75
+        "votes": 21,
+        "percent": 67
       },
       "developer": "Luvseatshawty",
       "min_config": {
         "os_version": "Android 5.0",
-        "other_requirements": []
+        "other_requirements": [
+          "arm64-v8a",
+          "armeabi-v7a"
+        ]
       },
       "images": [
         "https://img.apkvision.org/bloody-knuckles-street-boxing/bloody-knuckles-street-boxing-1.webp",
@@ -719,34 +1075,34 @@
       ],
       "download_links": [
         {
-          "label": "Download APK · APKVision Server 1 279.29 MB · Full · APK",
-          "url": "https://dl.apkvision.org/bloody-knuckles-street-boxing/Bloody-Knuckles-Street-Boxing-v0.4-APKVISION.apk",
+          "label": "Download APK · APKVision Server 1 279.45 MB · Full · APK",
+          "url": "https://dl.apkvision.org/bloody-knuckles-street-boxing/Bloody-Knuckles-Street-Boxing-v0.4-fix-APKVISION.apk?v=6082fc43c1e6bb29",
           "type": "apk",
           "file": "APK",
-          "button": "Download APK v0.4 279.29 MB · Full APK",
+          "button": "Download APK v0.4 fix 279.45 MB · Full APK",
           "verified": true,
           "status": 200,
-          "bytes": 292860457,
-          "size": "279.29 MB"
+          "bytes": 293028275,
+          "size": "279.45 MB"
         }
       ],
       "size_candidates": [
         {
-          "text": "Download APK v0.4 279.29 MB · Full APK",
-          "size": "279.29 MB"
+          "text": "Download APK v0.4 fix 279.45 MB · Full APK",
+          "size": "279.45 MB"
         }
       ],
-      "download_size": "279.29 MB",
+      "download_size": "279.45 MB",
       "obb_expected": false,
-      "emu_link": "https://dl.apkvision.org/bloody-knuckles-street-boxing/Bloody-Knuckles-Street-Boxing-v0.4-APKVISION.apk",
-      "direct_apk": "https://dl.apkvision.org/bloody-knuckles-street-boxing/Bloody-Knuckles-Street-Boxing-v0.4-APKVISION.apk",
+      "emu_link": "https://dl.apkvision.org/bloody-knuckles-street-boxing/Bloody-Knuckles-Street-Boxing-v0.4-fix-APKVISION.apk?v=6082fc43c1e6bb29",
+      "direct_apk": "https://dl.apkvision.org/bloody-knuckles-street-boxing/Bloody-Knuckles-Street-Boxing-v0.4-fix-APKVISION.apk?v=6082fc43c1e6bb29",
       "obb_link": null,
       "data_links": [],
       "has_data_files": false,
       "obb_missing": false,
       "shots_ok": true,
       "links_ok": true,
-      "new_game_status": true
+      "new_game_status": false
     },
     {
       "thumbnail": "https://apkvision.org/wp-content/uploads/2026/12/far-cry-2-140x140.webp",
@@ -846,7 +1202,7 @@
       "obb_missing": false,
       "shots_ok": true,
       "links_ok": true,
-      "new_game_status": true
+      "new_game_status": false
     },
     {
       "thumbnail": "https://apkvision.org/wp-content/uploads/2026/12/dragon-quest-ix-sentinels-of-the-starry-skies-140x140.jpg",
@@ -907,7 +1263,7 @@
       "steam_appid": null,
       "shots_ok": false,
       "links_ok": true,
-      "new_game_status": true
+      "new_game_status": false
     },
     {
       "thumbnail": "https://afrigaming.org/media/legacy/afrigames-images/games/1789677300973.jpg.webp",
@@ -9582,9 +9938,9 @@
           "type": "zip",
           "file": "ZIP",
           "button": "Download ZIP v0.50.8 5.1 GB ZIP",
-          "verified": false,
-          "status": 429,
-          "bytes": 124,
+          "verified": true,
+          "status": 200,
+          "bytes": 5476622924,
           "size": "5.1 GB"
         },
         {
@@ -16141,17 +16497,17 @@
       "url": "https://apkvision.org/games/action/your-only-move-is-hustle-134190/",
       "genre": "action",
       "edition": "Full",
-      "version": "v1.11.0",
+      "version": "v1.11.1",
       "description": "Your Only Move Is HUSTLE is a unique turn-based fighting game that transforms fast-paced anime-style battles into a tactical experience where every move",
       "short_description": "Your Only Move Is HUSTLE is a unique turn-based fighting game that transforms fast-paced anime-style battles into a tactical experience where every move",
       "rating": {
-        "value": 4.3,
-        "votes": 154,
+        "value": 4.28,
+        "votes": 165,
         "scale": 5
       },
       "works_percent": {
-        "votes": 82,
-        "percent": 63
+        "votes": 39,
+        "percent": 85
       },
       "developer": "Ivy Sly",
       "min_config": {
@@ -16168,27 +16524,27 @@
       ],
       "download_links": [
         {
-          "label": "Download APK · APKVision Server 1 54.84 MB · Full · APK",
-          "url": "https://dl.apkvision.org/your-only-move-is-hustle/Your-Only-Move-Is-Hustle-v1.11.0-full-apkvision.apk",
+          "label": "Download APK · APKVision Server 1 54.12 MB · Full · APK",
+          "url": "https://dl.apkvision.org/your-only-move-is-hustle/Your-Only-Move-Is-Hustle-v1.11.1-full-apkvision.apk",
           "type": "apk",
           "file": "APK",
-          "button": "Download APK v1.11.0 54.84 MB · Full APK",
+          "button": "Download APK v1.11.1 54.12 MB · Full APK",
           "verified": true,
           "status": 200,
-          "bytes": 57506449,
-          "size": "54.84 MB"
+          "bytes": 56748689,
+          "size": "54.12 MB"
         }
       ],
       "size_candidates": [
         {
-          "text": "Download APK v1.11.0 54.84 MB · Full APK",
-          "size": "54.84 MB"
+          "text": "Download APK v1.11.1 54.12 MB · Full APK",
+          "size": "54.12 MB"
         }
       ],
-      "download_size": "54.84 MB",
+      "download_size": "54.12 MB",
       "obb_expected": false,
-      "emu_link": "https://dl.apkvision.org/your-only-move-is-hustle/Your-Only-Move-Is-Hustle-v1.11.0-full-apkvision.apk",
-      "direct_apk": "https://dl.apkvision.org/your-only-move-is-hustle/Your-Only-Move-Is-Hustle-v1.11.0-full-apkvision.apk",
+      "emu_link": "https://dl.apkvision.org/your-only-move-is-hustle/Your-Only-Move-Is-Hustle-v1.11.1-full-apkvision.apk",
+      "direct_apk": "https://dl.apkvision.org/your-only-move-is-hustle/Your-Only-Move-Is-Hustle-v1.11.1-full-apkvision.apk",
       "obb_link": null,
       "data_links": [],
       "has_data_files": false,
