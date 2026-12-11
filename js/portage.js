@@ -13,7 +13,7 @@ getName();
 function createName(data) {
   const jeu = data.games;
   const bestGame = jeu.filter((best) => parseFloat(best.rating.value) >= 4.0);
-  const newGame = jeu.filter((best) => best.new_game_status === true);
+  const newGame = jeu.filter((n) => n.new_game_status === true  && parseFloat(n.rating.value) >= 4.0 );
   console.log(newGame);
   paragraphe.forEach((p, index) => {
     if (bestGame[index]) {
