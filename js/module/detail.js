@@ -29,7 +29,7 @@ async function getDetail() {
   box2.style.backgroundRepeat = "no-repeat";
   box2.style.backgroundSize = "100%";
    box2.onclick = () => {
-    window.location.href = `${jeu.images[0]}`
+    window.location.href = `${jeu.images[1]}`
   }
 
   const box3 = document.querySelector(".box-img-3");
@@ -37,7 +37,7 @@ async function getDetail() {
   box3.style.backgroundRepeat = "no-repeat";
   box3.style.backgroundSize = "100%";
    box3.onclick = () => {
-    window.location.href = `${jeu.images[0]}`
+    window.location.href = `${jeu.images[2]}`
   }
 
   const box4 = document.querySelector(".box-img-4");
@@ -45,7 +45,7 @@ async function getDetail() {
   box4.style.backgroundRepeat = "no-repeat";
   box4.style.backgroundSize = "100%";
    box4.onclick = () => {
-    window.location.href = `${jeu.images[0]}`
+    window.location.href = `${jeu.images[3]}`
   }
   console.log(box1);
   console.log(jeu.images[0]);
