@@ -1300,9 +1300,9 @@
           "type": "apk",
           "file": "APK",
           "button": "Download APK  568.86 MB · Full APK",
-          "verified": true,
-          "status": 200,
-          "bytes": "",
+          "verified": false,
+          "status": 404,
+          "bytes": null,
           "size": "568.86 MB"
         },
         {
@@ -1311,8 +1311,8 @@
           "type": "other",
           "file": "OTHER",
           "button": "Download",
-          "verified": false,
-          "status": null,
+          "verified": true,
+          "status": 200,
           "bytes": null,
           "size": "13.3 GB"
         }
@@ -1325,18 +1325,18 @@
       ],
       "download_size": "568.86  MB",
       "obb_expected": false,
-      "emu_link": "https://ne12223-0619a51c39c9.herokuapp.com/stream/605929?hash=72ae4f&d=true",
-      "direct_apk": "https://ne12223-0619a51c39c9.herokuapp.com/stream/605929?hash=72ae4f&d=true",
-      "obb_link": true,
+      "emu_link": null,
+      "direct_apk": null,
+      "obb_link": null,
       "data_links": [
         {
           "type": "OTHER",
           "role": "data",
-          "size": null,
+          "size": "13.3 GB",
           "bytes": null,
           "url": "https://gofile.io/d/Gp4WpjOM",
           "mirror": null,
-          "verified": false,
+          "verified": true,
           "label": "Gofile"
         }
       ],
@@ -4282,27 +4282,27 @@
       ],
       "download_links": [
         {
-          "label": "Download APK · APKVision Server 1 798.69 MB · Full · APK",
-          "url": "https://dl.apkvision.org/no-im-not-a-human/No-I-m-not-a-Human-v1.6-gles-full-apkvision.apk",
+          "label": "Download APK · APKVision Server 1 865.92 MB · Full · APK",
+          "url": "https://dl.apkvision.org/no-im-not-a-human/No-I-m-not-a-Human-v1.8-full-apkvision.apk",
           "type": "apk",
           "file": "APK",
-          "button": "Download APK v1.6-gles 798.69 MB · Full APK",
+          "button": "Download APK v1.8 865.92 MB · Full APK",
           "verified": true,
           "status": 200,
-          "bytes": 837492234,
-          "size": "798.69 MB"
+          "bytes": 907979929,
+          "size": "865.92 MB"
         }
       ],
       "size_candidates": [
         {
-          "text": "Download APK v1.6-gles 798.69 MB · Full APK",
-          "size": "798.69 MB"
+          "text": "Download APK v1.8 865.92 MB · Full APK",
+          "size": "865.92 MB"
         }
       ],
-      "download_size": "798.69 MB",
+      "download_size": "865.92 MB",
       "obb_expected": false,
-      "emu_link": "https://dl.apkvision.org/no-im-not-a-human/No-I-m-not-a-Human-v1.6-gles-full-apkvision.apk",
-      "direct_apk": "https://dl.apkvision.org/no-im-not-a-human/No-I-m-not-a-Human-v1.6-gles-full-apkvision.apk",
+      "emu_link": "https://dl.apkvision.org/no-im-not-a-human/No-I-m-not-a-Human-v1.8-full-apkvision.apk",
+      "direct_apk": "https://dl.apkvision.org/no-im-not-a-human/No-I-m-not-a-Human-v1.8-full-apkvision.apk",
       "obb_link": null,
       "data_links": [],
       "has_data_files": false,
@@ -5093,7 +5093,7 @@
           "button": "Download DLL v0.1.256-bringup 7.17 MB · ZIP",
           "verified": true,
           "status": 200,
-          "bytes": 640000000000,
+          "bytes": null,
           "size": "80 GB"
         }
       ],
@@ -5110,6 +5110,16 @@
           "mirror": null,
           "verified": true,
           "label": "Download APK · APKVision Server 1 7.17 MB · DLL"
+        },
+        {
+          "type": "ZIP",
+          "role": "data",
+          "size": "80 GB",
+          "bytes": null,
+          "url": "https://pixeldrain.com/u/LPbZmuEx",
+          "mirror": null,
+          "verified": true,
+          "label": "Download APK · APKVision Server 1 7.17 MB · ZIP"
         }
       ],
       "size_candidates": [
@@ -12209,27 +12219,27 @@
       ],
       "download_links": [
         {
-          "label": "Download APK · APKVision Server 1 61.3 MB · Original · APK",
-          "url": "https://dl.apkvision.org/need-for-speed-underground-2/need-for-speed-underground-2-0.14.18-apkvision.apk",
+          "label": "Download APK · APKVision Server 1 61.32 MB · Original · APK",
+          "url": "https://dl.apkvision.org/need-for-speed-underground-2/need-for-speed_underground-2_0.14.19-apkvision.apk",
           "type": "apk",
           "file": "APK",
-          "button": "Download APK v0.14.18 61.3 MB · Original APK",
+          "button": "Download APK v0.14.19 61.32 MB · Original APK",
           "verified": true,
           "status": 200,
-          "bytes": 64280092,
-          "size": "61.3 MB"
+          "bytes": 64296476,
+          "size": "61.32 MB"
         }
       ],
       "size_candidates": [
         {
-          "text": "Download APK v0.14.18 61.3 MB · Original APK",
-          "size": "61.3 MB"
+          "text": "Download APK v0.14.19 61.32 MB · Original APK",
+          "size": "61.32 MB"
         }
       ],
-      "download_size": "61.3 MB",
+      "download_size": "61.32 MB",
       "obb_expected": false,
-      "emu_link": "https://dl.apkvision.org/need-for-speed-underground-2/need-for-speed-underground-2-0.14.18-apkvision.apk",
-      "direct_apk": "https://dl.apkvision.org/need-for-speed-underground-2/need-for-speed-underground-2-0.14.18-apkvision.apk",
+      "emu_link": "https://dl.apkvision.org/need-for-speed-underground-2/need-for-speed_underground-2_0.14.19-apkvision.apk",
+      "direct_apk": "https://dl.apkvision.org/need-for-speed-underground-2/need-for-speed_underground-2_0.14.19-apkvision.apk",
       "obb_link": null,
       "data_links": [],
       "has_data_files": false,
@@ -16524,27 +16534,27 @@
       ],
       "download_links": [
         {
-          "label": "Download APK · APKVision Server 1 54.12 MB · Full · APK",
-          "url": "https://dl.apkvision.org/your-only-move-is-hustle/Your-Only-Move-Is-Hustle-v1.11.1-full-apkvision.apk",
+          "label": "Download APK · APKVision Server 1 54.92 MB · Full · APK",
+          "url": "https://dl.apkvision.org/your-only-move-is-hustle/Your-Only-Move-Is-Hustle-v1.11.2.1-full-apkvision.apk",
           "type": "apk",
           "file": "APK",
-          "button": "Download APK v1.11.1 54.12 MB · Full APK",
+          "button": "Download APK v1.11.2.1 54.92 MB · Full APK",
           "verified": true,
           "status": 200,
-          "bytes": 56748689,
-          "size": "54.12 MB"
+          "bytes": 57587410,
+          "size": "54.92 MB"
         }
       ],
       "size_candidates": [
         {
-          "text": "Download APK v1.11.1 54.12 MB · Full APK",
-          "size": "54.12 MB"
+          "text": "Download APK v1.11.2.1 54.92 MB · Full APK",
+          "size": "54.92 MB"
         }
       ],
-      "download_size": "54.12 MB",
+      "download_size": "54.92 MB",
       "obb_expected": false,
-      "emu_link": "https://dl.apkvision.org/your-only-move-is-hustle/Your-Only-Move-Is-Hustle-v1.11.1-full-apkvision.apk",
-      "direct_apk": "https://dl.apkvision.org/your-only-move-is-hustle/Your-Only-Move-Is-Hustle-v1.11.1-full-apkvision.apk",
+      "emu_link": "https://dl.apkvision.org/your-only-move-is-hustle/Your-Only-Move-Is-Hustle-v1.11.2.1-full-apkvision.apk",
+      "direct_apk": "https://dl.apkvision.org/your-only-move-is-hustle/Your-Only-Move-Is-Hustle-v1.11.2.1-full-apkvision.apk",
       "obb_link": null,
       "data_links": [],
       "has_data_files": false,
@@ -18617,7 +18627,7 @@
           "file": "OBB",
           "button": "Download OBB/Cache v0.3.8 40 GB OBB",
           "verified": true,
-          "status": 502,
+          "status": 200,
           "bytes": null,
           "size": "40 GB"
         }
@@ -28236,28 +28246,28 @@
           "arm64-v8a"
         ]
       },
-      "download_size": "823.67 MB",
+      "download_size": "1.74 GB",
       "size_candidates": [
         {
-          "text": "Download APK v1.0 823.67 MB · Full APK",
-          "size": "823.67 MB"
+          "text": "Download APK v1.3 1.74 GB · Original APK",
+          "size": "1.74 GB"
         }
       ],
       "download_links": [
         {
-          "label": "Download APK · APKVision Server 1 823.67 MB · Full · APK",
-          "url": "https://dl.apkvision.org/miside/MiSide-v1.0-APKVISION.apk",
+          "label": "Download APK · APKVision Server 1 1.74 GB · Original · APK",
+          "url": "https://dl.apkvision.org/miside/miside_1.3-apkvision.apk",
           "type": "apk",
           "file": "APK",
-          "button": "Download APK v1.0 823.67 MB · Full APK",
+          "button": "Download APK v1.3 1.74 GB · Original APK",
           "verified": true,
           "status": 200,
-          "bytes": 863675820,
-          "size": "823.67 MB"
+          "bytes": 1872916752,
+          "size": "1.74 GB"
         }
       ],
-      "emu_link": "https://dl.apkvision.org/miside/MiSide-v1.0-APKVISION.apk",
-      "direct_apk": "https://dl.apkvision.org/miside/MiSide-v1.0-APKVISION.apk",
+      "emu_link": "https://dl.apkvision.org/miside/miside_1.3-apkvision.apk",
+      "direct_apk": "https://dl.apkvision.org/miside/miside_1.3-apkvision.apk",
       "obb_link": null,
       "obb_expected": false,
       "obb_missing": false,
