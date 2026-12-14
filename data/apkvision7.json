@@ -1,7 +1,1340 @@
 {
   "source": "https://apkvision.org/ports/",
-  "total_games": 398,
+  "total_games": 412,
   "games": [
+    {
+      "thumbnail": "https://apkvision.org/wp-content/uploads/2026/12/risen-140x140.png",
+      "id": 136435,
+      "title": "Risen",
+      "url": "https://apkvision.org/games/role-playing/risen-136435/",
+      "genre": "role-playing",
+      "edition": "Full",
+      "version": "v0.1.1",
+      "description": "Risen is an open-world fantasy RPG that takes players to a mysterious volcanic island filled with ancient ruins, dangerous creatures, and powerful magic.",
+      "short_description": "Risen is an open-world fantasy RPG that takes players to a mysterious volcanic island filled with ancient ruins, dangerous creatures, and powerful magic.",
+      "rating": {
+        "value": 4.0,
+        "votes": 39,
+        "scale": 5
+      },
+      "works_percent": {
+        "votes": 37,
+        "percent": 65
+      },
+      "developer": "THQ Nordic",
+      "min_config": {
+        "os_version": "Android 11.0",
+        "other_requirements": [
+          "arm64-v8a"
+        ]
+      },
+      "images": [
+        "https://img.apkvision.org/risen/risen-1.webp",
+        "https://img.apkvision.org/risen/risen-2.webp",
+        "https://img.apkvision.org/risen/risen-3.webp",
+        "https://img.apkvision.org/risen/risen-4.webp"
+      ],
+      "download_links": [
+        {
+          "label": "Download APK · APKVision Server 1 57.25 MB · Full · APK",
+          "url": "https://dl.apkvision.org/risen/Risen-v0.1.1-APKVISION.apk?v=6f4370dd980f4e82",
+          "type": "apk",
+          "file": "APK",
+          "button": "Download APK v0.1.1 57.25 MB · Full APK",
+          "verified": true,
+          "status": 200,
+          "bytes": 60034342,
+          "size": "57.25 MB"
+        },
+        {
+          "label": "Download OBB / Cache · APKVision Server 1 5.02 GB · ZIP",
+          "url": "https://dl.apkvision.net/risen/risen-apkvision.zip",
+          "type": "obb",
+          "file": "ZIP",
+          "button": "Download OBB/Cache v0.1.1 5.02 GB OBB",
+          "verified": true,
+          "status": 200,
+          "bytes": 5392168281,
+          "size": "5.02 GB"
+        },
+        {
+          "label": "Download OBB / Cache · APKVision Server 2 5.02 GB · ZIP",
+          "url": "https://dl2.apkvision.net/risen/risen-apkvision.zip",
+          "type": "obb",
+          "file": "ZIP",
+          "button": "Download OBB/Cache v0.1.1 5.02 GB OBB",
+          "verified": true,
+          "status": 200,
+          "bytes": 5392168281,
+          "size": "5.02 GB"
+        }
+      ],
+      "size_candidates": [
+        {
+          "text": "Download APK v0.1.1 57.25 MB · Full APK",
+          "size": "57.25 MB"
+        },
+        {
+          "text-obb": "Download OBB/Cache v0.1.1 5.02 GB OBB",
+          "size-obb": "5.02 GB"
+        }
+      ],
+      "download_size": "57.25 MB",
+      "obb_expected": true,
+      "emu_link": "https://dl.apkvision.org/risen/Risen-v0.1.1-APKVISION.apk?v=6f4370dd980f4e82",
+      "direct_apk": "https://dl.apkvision.org/risen/Risen-v0.1.1-APKVISION.apk?v=6f4370dd980f4e82",
+      "obb_link": "https://dl.apkvision.net/risen/risen-apkvision.zip",
+      "data_links": [
+        {
+          "type": "ZIP",
+          "role": "obb",
+          "size": "5.02 GB",
+          "bytes": 5392168281,
+          "url": "https://dl.apkvision.net/risen/risen-apkvision.zip",
+          "mirror": "https://dl2.apkvision.net/risen/risen-apkvision.zip",
+          "verified": true,
+          "label": "Download OBB / Cache · APKVision Server 1 5.02 GB · ZIP"
+        }
+      ],
+      "has_data_files": true,
+      "obb_missing": false,
+      "shots_ok": true,
+      "links_ok": true,
+      "new_game_status": true
+    },
+    {
+      "thumbnail": "https://apkvision.org/wp-content/uploads/2026/12/NFS-The-Run-140x140.png",
+      "id": 136437,
+      "title": "Need for Speed: The Run",
+      "url": "https://apkvision.org/games/need-for-speed-the-run-136437/",
+      "genre": null,
+      "edition": "Full",
+      "version": "vbeta 0.2",
+      "description": "Need for Speed: The Run is an action-packed racing game that follows Jackson “Jack” Rourke, a street racer caught in a dangerous situation after falling",
+      "short_description": "Need for Speed: The Run is an action-packed racing game that follows Jackson “Jack” Rourke, a street racer caught in a dangerous situation after falling",
+      "rating": {
+        "value": 4.57,
+        "votes": 54,
+        "scale": 5
+      },
+      "works_percent": {
+        "votes": 57,
+        "percent": 79
+      },
+      "developer": "ELECTRONIC ARTS",
+      "min_config": {
+        "os_version": "Android 10",
+        "other_requirements": [
+          "arm64-v8a"
+        ]
+      },
+      "images": [
+        "https://img.apkvision.org/need-for-speed-the-run/need-for-speed-the-run-1.webp",
+        "https://img.apkvision.org/need-for-speed-the-run/need-for-speed-the-run-2.webp",
+        "https://img.apkvision.org/need-for-speed-the-run/need-for-speed-the-run-3.webp",
+        "https://img.apkvision.org/need-for-speed-the-run/need-for-speed-the-run-4.webp"
+      ],
+      "download_links": [
+        {
+          "label": "Download APK · APKVision Server 1 81.08 MB · Full · APK",
+          "url": "https://dl.apkvision.org/need-for-speed-the-run/NFS-The-Run-vbeta-0.2-full-apkvision.apk",
+          "type": "apk",
+          "file": "APK",
+          "button": "Download APK vbeta 0.2 81.08 MB · Full APK",
+          "verified": true,
+          "status": 200,
+          "bytes": 85019730,
+          "size": "81.08 MB"
+        },
+        {
+          "label": "Download 7Z · APKVision Server 1 10.56 GB · 7Z",
+          "url": "https://dl.apkvision.net/need-for-speed-the-run/NFSTheRun-apkvision.7z",
+          "type": "7z",
+          "file": "7Z",
+          "button": "Download 7Z vbeta 0.2 10.56 GB 7Z",
+          "verified": true,
+          "status": 200,
+          "bytes": 11339919373,
+          "size": "10.56 GB"
+        },
+        {
+          "label": "Download 7Z · APKVision Server 2 10.56 GB · 7Z",
+          "url": "https://dl2.apkvision.net/need-for-speed-the-run/NFSTheRun-apkvision.7z",
+          "type": "7z",
+          "file": "7Z",
+          "button": "Download 7Z vbeta 0.2 10.56 GB 7Z",
+          "verified": true,
+          "status": 200,
+          "bytes": 11339919373,
+          "size": "10.56 GB"
+        }
+      ],
+      "size_candidates": [
+        {
+          "text": "Download APK vbeta 0.2 81.08 MB · Full APK",
+          "size": "81.08 MB"
+        },
+        {
+          "text": "Download 7Z vbeta 0.2 10.56 GB 7Z",
+          "size": "10.56 GB"
+        }
+      ],
+      "download_size": "81.08 MB",
+      "obb_expected": false,
+      "emu_link": "https://dl.apkvision.org/need-for-speed-the-run/NFS-The-Run-vbeta-0.2-full-apkvision.apk",
+      "direct_apk": "https://dl.apkvision.org/need-for-speed-the-run/NFS-The-Run-vbeta-0.2-full-apkvision.apk",
+      "obb_link": null,
+      "data_links": [
+        {
+          "type": "7Z",
+          "role": "data",
+          "size": "10.56 GB",
+          "bytes": 11339919373,
+          "url": "https://dl.apkvision.net/need-for-speed-the-run/NFSTheRun-apkvision.7z",
+          "mirror": "https://dl2.apkvision.net/need-for-speed-the-run/NFSTheRun-apkvision.7z",
+          "verified": true,
+          "label": "Download 7Z · APKVision Server 1 10.56 GB · 7Z"
+        }
+      ],
+      "has_data_files": true,
+      "obb_missing": false,
+      "shots_ok": true,
+      "links_ok": true,
+      "new_game_status": true
+    },
+    {
+      "thumbnail": "https://apkvision.org/wp-content/uploads/2026/12/haiku-the-robot-140x140.jpg",
+      "id": 136425,
+      "title": "Haiku the Robot",
+      "url": "https://apkvision.org/games/adventure/haiku-the-robot-136425/",
+      "genre": "adventure",
+      "edition": "Full",
+      "version": "v1.0.0",
+      "description": "Haiku, the Robot is a charming 2D Metroidvania set in the mysterious mechanical world of Arcadia, where corrupted machines have taken over. Play as a",
+      "short_description": "Haiku, the Robot is a charming 2D Metroidvania set in the mysterious mechanical world of Arcadia, where corrupted machines have taken over. Play as a",
+      "rating": {
+        "value": 3.85,
+        "votes": 62,
+        "scale": 5
+      },
+      "works_percent": {
+        "votes": 63,
+        "percent": 73
+      },
+      "developer": "Mister Morris Games",
+      "min_config": {
+        "os_version": "Android 5.0",
+        "other_requirements": [
+          "arm64-v8a"
+        ]
+      },
+      "images": [
+        "https://img.apkvision.org/haiku-the-robot/haiku-the-robot-1.webp",
+        "https://img.apkvision.org/haiku-the-robot/haiku-the-robot-2.webp",
+        "https://img.apkvision.org/haiku-the-robot/haiku-the-robot-3.webp",
+        "https://img.apkvision.org/haiku-the-robot/haiku-the-robot-4.webp"
+      ],
+      "download_links": [
+        {
+          "label": "Download APK · APKVision Server 1 544.65 MB · Full · APK",
+          "url": "https://dl.apkvision.org/haiku-the-robot/Haiku-v1.0.0-APKVISION.apk",
+          "type": "apk",
+          "file": "APK",
+          "button": "Download APK v1.0.0 544.65 MB · Full APK",
+          "verified": true,
+          "status": 200,
+          "bytes": 571108350,
+          "size": "544.65 MB"
+        }
+      ],
+      "size_candidates": [
+        {
+          "text": "Download APK v1.0.0 544.65 MB · Full APK",
+          "size": "544.65 MB"
+        }
+      ],
+      "download_size": "544.65 MB",
+      "obb_expected": false,
+      "emu_link": "https://dl.apkvision.org/haiku-the-robot/Haiku-v1.0.0-APKVISION.apk",
+      "direct_apk": "https://dl.apkvision.org/haiku-the-robot/Haiku-v1.0.0-APKVISION.apk",
+      "obb_link": null,
+      "data_links": [],
+      "has_data_files": false,
+      "obb_missing": false,
+      "shots_ok": true,
+      "links_ok": true,
+      "new_game_status": true
+    },
+    {
+      "thumbnail": "https://apkvision.org/wp-content/uploads/2026/12/tokyo-xanadu-ex-140x140.jpg",
+      "id": 136420,
+      "title": "Tokyo Xanadu eX+",
+      "url": "https://apkvision.org/games/role-playing/tokyo-xanadu-ex-136420/",
+      "genre": "role-playing",
+      "edition": "Full",
+      "version": "v1.1",
+      "description": "Tokyo Xanadu eX+ is an action RPG that blends modern Japanese school life with supernatural adventures. Follow Kou Tokisaka, a high school student who",
+      "short_description": "Tokyo Xanadu eX+ is an action RPG that blends modern Japanese school life with supernatural adventures. Follow Kou Tokisaka, a high school student who",
+      "rating": {
+        "value": 3.77,
+        "votes": 48,
+        "scale": 5
+      },
+      "works_percent": {
+        "votes": 12,
+        "percent": 83
+      },
+      "developer": "Nihon Falcom",
+      "min_config": {
+        "os_version": "Android 5.0",
+        "other_requirements": [
+          "arm64-v8a"
+        ]
+      },
+      "images": [
+        "https://img.apkvision.org/tokyo-xanadu-ex/tokyo-xanadu-ex-1.webp",
+        "https://img.apkvision.org/tokyo-xanadu-ex/tokyo-xanadu-ex-2.webp",
+        "https://img.apkvision.org/tokyo-xanadu-ex/tokyo-xanadu-ex-3.webp"
+      ],
+      "download_links": [
+        {
+          "label": "Download APK · APKVision Server 1 26.43 MB · Full · APK",
+          "url": "https://dl.apkvision.org/tokyo-xanadu-ex/Tokyo-Xanadu-eX-Plus-v1.1-APKVISION.apk?v=42e21bf47c17cb4b",
+          "type": "apk",
+          "file": "APK",
+          "button": "Download APK v1.1 26.43 MB · Full APK",
+          "verified": true,
+          "status": 200,
+          "bytes": 27709524,
+          "size": "26.43 MB"
+        },
+        {
+          "label": "Download OBB / Cache · APKVision Server 1 6.83 GB · ZIP",
+          "url": "https://dl.apkvision.net/tokyo-xanadu-ex/TokyoXanaduEXPlus-apkvision.zip",
+          "type": "obb",
+          "file": "ZIP",
+          "button": "Download OBB/Cache v1.1 6.83 GB OBB",
+          "verified": true,
+          "status": 200,
+          "bytes": 7336967287,
+          "size": "6.83 GB"
+        },
+        {
+          "label": "Download OBB / Cache · APKVision Server 2 6.83 GB · ZIP",
+          "url": "https://dl2.apkvision.net/tokyo-xanadu-ex/TokyoXanaduEXPlus-apkvision.zip",
+          "type": "obb",
+          "file": "ZIP",
+          "button": "Download OBB/Cache v1.1 6.83 GB OBB",
+          "verified": true,
+          "status": 200,
+          "bytes": 7336967287,
+          "size": "6.83 GB"
+        },
+        {
+          "label": "Download OBB / Cache · Google Drive 6.83 GB · ZIP",
+          "url": "https://drive.google.com/file/d/1TNJrxNdnFU9mxHqbUd_FtgdjqRRTTGwk/view",
+          "type": "obb",
+          "file": "ZIP",
+          "button": "Download OBB/Cache v1.1 6.83 GB OBB",
+          "verified": true,
+          "status": 200,
+          "bytes": null,
+          "size": "6.83 GB"
+        }
+      ],
+      "size_candidates": [
+        {
+          "text": "Download APK v1.1 26.43 MB · Full APK",
+          "size": "26.43 MB"
+        },
+        {
+          "text-obb": "Download OBB/Cache v1.1 6.83 GB OBB",
+          "size-obb": "6.83 GB"
+        }
+      ],
+      "download_size": "26.43 MB",
+      "obb_expected": true,
+      "emu_link": "https://dl.apkvision.org/tokyo-xanadu-ex/Tokyo-Xanadu-eX-Plus-v1.1-APKVISION.apk?v=42e21bf47c17cb4b",
+      "direct_apk": "https://dl.apkvision.org/tokyo-xanadu-ex/Tokyo-Xanadu-eX-Plus-v1.1-APKVISION.apk?v=42e21bf47c17cb4b",
+      "obb_link": "https://dl.apkvision.net/tokyo-xanadu-ex/TokyoXanaduEXPlus-apkvision.zip",
+      "data_links": [
+        {
+          "type": "ZIP",
+          "role": "obb",
+          "size": "6.83 GB",
+          "bytes": 7336967287,
+          "url": "https://dl.apkvision.net/tokyo-xanadu-ex/TokyoXanaduEXPlus-apkvision.zip",
+          "mirror": "https://dl2.apkvision.net/tokyo-xanadu-ex/TokyoXanaduEXPlus-apkvision.zip",
+          "verified": true,
+          "label": "Download OBB / Cache · APKVision Server 1 6.83 GB · ZIP"
+        },
+        {
+          "type": "ZIP",
+          "role": "obb",
+          "size": "6.83 GB",
+          "bytes": null,
+          "url": "https://drive.google.com/file/d/1TNJrxNdnFU9mxHqbUd_FtgdjqRRTTGwk/view",
+          "mirror": null,
+          "verified": true,
+          "label": "Download OBB / Cache · Google Drive 6.83 GB · ZIP"
+        }
+      ],
+      "has_data_files": true,
+      "obb_missing": false,
+      "shots_ok": true,
+      "links_ok": true,
+      "new_game_status": true
+    },
+    {
+      "thumbnail": "https://apkvision.org/wp-content/uploads/2026/12/flatout_2-square-140x140.png",
+      "id": 136418,
+      "title": "FlatOut 2",
+      "url": "https://apkvision.org/games/racing/flatout-2-136418/",
+      "genre": "racing",
+      "edition": "Full",
+      "version": "v0.1.2",
+      "description": "FlatOut 2 is an adrenaline-fueled arcade racing game that combines high-speed competition with spectacular vehicular destruction. Players take part in",
+      "short_description": "FlatOut 2 is an adrenaline-fueled arcade racing game that combines high-speed competition with spectacular vehicular destruction. Players take part in",
+      "rating": {
+        "value": 4.05,
+        "votes": 58,
+        "scale": 5
+      },
+      "works_percent": {
+        "votes": 27,
+        "percent": 81
+      },
+      "developer": "Bugbear Entertainment",
+      "min_config": {
+        "os_version": "Android 8",
+        "other_requirements": [
+          "arm64-v8a"
+        ]
+      },
+      "images": [
+        "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2990/0000001055.1920x1080.jpg?t=1765237363",
+        "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2990/0000001056.1920x1080.jpg?t=1765237363",
+        "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2990/0000001057.1920x1080.jpg?t=1765237363",
+        "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2990/0000001058.1920x1080.jpg?t=1765237363"
+      ],
+      "download_links": [
+        {
+          "label": "Download APK · APKVision Server 1 44.59 MB · Full · APK",
+          "url": "https://dl.apkvision.org/flatout-2/FlatOut-2-v0.1.2-full-apkvision.apk?v=9331614f5034530e",
+          "type": "apk",
+          "file": "APK",
+          "button": "Download APK v0.1.2 44.59 MB · Full APK",
+          "verified": true,
+          "status": 200,
+          "bytes": 46758985,
+          "size": "44.59 MB"
+        },
+        {
+          "label": "Download OBB / Cache · APKVision Server 1 2.46 GB · 7Z",
+          "url": "https://dl.apkvision.net/flatout-2/FlatOut-2-apkvision.7z",
+          "type": "obb",
+          "file": "7Z",
+          "button": "Download OBB/Cache v0.1.2 2.46 GB OBB",
+          "verified": true,
+          "status": 200,
+          "bytes": 2639944497,
+          "size": "2.46 GB"
+        },
+        {
+          "label": "Download OBB / Cache · APKVision Server 2 2.46 GB · 7Z",
+          "url": "https://dl2.apkvision.net/flatout-2/FlatOut-2-apkvision.7z",
+          "type": "obb",
+          "file": "7Z",
+          "button": "Download OBB/Cache v0.1.2 2.46 GB OBB",
+          "verified": true,
+          "status": 200,
+          "bytes": 2639944497,
+          "size": "2.46 GB"
+        },
+        {
+          "label": "Download OBB / Cache · Mirror 1 2.46 GB · 7Z",
+          "url": "https://gofile.io/d/AiH1DzPP",
+          "type": "obb",
+          "file": "7Z",
+          "button": "Download OBB/Cache v0.1.2 2.46 GB OBB",
+          "verified": true,
+          "status": 200,
+          "bytes": null,
+          "size": "2.46 GB"
+        }
+      ],
+      "size_candidates": [
+        {
+          "text": "Download APK v0.1.2 44.59 MB · Full APK",
+          "size": "44.59 MB"
+        },
+        {
+          "text-obb": "Download OBB/Cache v0.1.2 2.46 GB OBB",
+          "size-obb": "2.46 GB"
+        }
+      ],
+      "download_size": "44.59 MB",
+      "obb_expected": true,
+      "emu_link": "https://dl.apkvision.org/flatout-2/FlatOut-2-v0.1.2-full-apkvision.apk?v=9331614f5034530e",
+      "direct_apk": "https://dl.apkvision.org/flatout-2/FlatOut-2-v0.1.2-full-apkvision.apk?v=9331614f5034530e",
+      "obb_link": "https://dl.apkvision.net/flatout-2/FlatOut-2-apkvision.7z",
+      "data_links": [
+        {
+          "type": "7Z",
+          "role": "obb",
+          "size": "2.46 GB",
+          "bytes": 2639944497,
+          "url": "https://dl.apkvision.net/flatout-2/FlatOut-2-apkvision.7z",
+          "mirror": "https://dl2.apkvision.net/flatout-2/FlatOut-2-apkvision.7z",
+          "verified": true,
+          "label": "Download OBB / Cache · APKVision Server 1 2.46 GB · 7Z"
+        },
+        {
+          "type": "7Z",
+          "role": "obb",
+          "size": "2.46 GB",
+          "bytes": null,
+          "url": "https://gofile.io/d/AiH1DzPP",
+          "mirror": null,
+          "verified": true,
+          "label": "Download OBB / Cache · Mirror 1 2.46 GB · 7Z"
+        }
+      ],
+      "has_data_files": true,
+      "obb_missing": false,
+      "steam_appid": 2990,
+      "shots_ok": true,
+      "links_ok": true,
+      "new_game_status": true
+    },
+    {
+      "thumbnail": "https://apkvision.org/wp-content/uploads/2026/12/pukey-goddess-shot-trick-140x140.jpg",
+      "id": 136413,
+      "title": "PUKEY GODDESS SHOT TRICK",
+      "url": "https://apkvision.org/games/casual/pukey-goddess-shot-trick-136413/",
+      "genre": "casual",
+      "edition": "Full",
+      "version": "v1.0",
+      "description": "PUKEY GODDESS SHOT TRICK is a dark psychological horror game that combines risky drinking challenges, card-based strategy, and anime-style visuals. Enter",
+      "short_description": "PUKEY GODDESS SHOT TRICK is a dark psychological horror game that combines risky drinking challenges, card-based strategy, and anime-style visuals. Enter",
+      "rating": {
+        "value": 3.9,
+        "votes": 302,
+        "scale": 5
+      },
+      "works_percent": {
+        "votes": 934,
+        "percent": 74
+      },
+      "developer": "Alliance Arts",
+      "min_config": {
+        "os_version": "Android 5.0",
+        "other_requirements": [
+          "arm64-v8a"
+        ]
+      },
+      "images": [
+        "https://img.apkvision.org/pukey-goddess-shot-trick/pukey-goddess-shot-trick-1.webp",
+        "https://img.apkvision.org/pukey-goddess-shot-trick/pukey-goddess-shot-trick-2.webp",
+        "https://img.apkvision.org/pukey-goddess-shot-trick/pukey-goddess-shot-trick-3.webp",
+        "https://img.apkvision.org/pukey-goddess-shot-trick/pukey-goddess-shot-trick-4.webp"
+      ],
+      "download_links": [
+        {
+          "label": "Download APK · APKVision Server 1 835.66 MB · Full · APK",
+          "url": "https://dl.apkvision.org/pukey-goddess-shot-trick/Pukey-Goddess-Rebuild-v1.0-APKVISION.apk",
+          "type": "apk",
+          "file": "APK",
+          "button": "Download APK v1.0 835.66 MB · Full APK",
+          "verified": true,
+          "status": 200,
+          "bytes": 876252142,
+          "size": "835.66 MB"
+        }
+      ],
+      "size_candidates": [
+        {
+          "text": "Download APK v1.0 835.66 MB · Full APK",
+          "size": "835.66 MB"
+        }
+      ],
+      "download_size": "835.66 MB",
+      "obb_expected": false,
+      "emu_link": "https://dl.apkvision.org/pukey-goddess-shot-trick/Pukey-Goddess-Rebuild-v1.0-APKVISION.apk",
+      "direct_apk": "https://dl.apkvision.org/pukey-goddess-shot-trick/Pukey-Goddess-Rebuild-v1.0-APKVISION.apk",
+      "obb_link": null,
+      "data_links": [],
+      "has_data_files": false,
+      "obb_missing": false,
+      "shots_ok": true,
+      "links_ok": true,
+      "new_game_status": true
+    },
+    {
+      "thumbnail": "https://apkvision.org/wp-content/uploads/2026/12/fight-night-champion-140x140.jpg",
+      "id": 136409,
+      "title": "Fight Night Champion",
+      "url": "https://apkvision.org/games/sports/fight-night-champion-136409/",
+      "genre": "sports",
+      "edition": "Full",
+      "version": "v3.1.0",
+      "description": "Fight Night Champion is a realistic boxing simulator developed by EA Sports, featuring intense fights, detailed fighter animations, and authentic boxing",
+      "short_description": "Fight Night Champion is a realistic boxing simulator developed by EA Sports, featuring intense fights, detailed fighter animations, and authentic boxing",
+      "rating": {
+        "value": 3.75,
+        "votes": 153,
+        "scale": 5
+      },
+      "works_percent": {
+        "votes": 23,
+        "percent": 48
+      },
+      "developer": "ELECTRONIC ARTS",
+      "min_config": {
+        "os_version": "Android 5.0",
+        "other_requirements": [
+          "arm64-v8a",
+          "armeabi-v7a"
+        ]
+      },
+      "images": [
+        "https://apkvision.org/wp-content/uploads/2026/12/fight-night-champion.jpg"
+      ],
+      "download_links": [
+        {
+          "label": "Download APK · APKVision Server 1 79.27 MB · Full · APK",
+          "url": "https://dl.apkvision.org/fight-night-champion/Fight-Night-Champion-v3.2.0-APKVISION.apk?v=8b508ea350e031b5",
+          "type": "apk",
+          "file": "APK",
+          "button": "Download APK v3.2.0 79.27 MB · Full APK",
+          "verified": true,
+          "status": 200,
+          "bytes": 83122599,
+          "size": "79.27 MB"
+        },
+        {
+          "label": "Download OBB / Cache · APKVision Server 1 5.37 GB · ZIP",
+          "url": "https://dl.apkvision.net/fight-night-champion/Fight-Night-Champion-apkvision.zip",
+          "type": "obb",
+          "file": "ZIP",
+          "button": "Download OBB/Cache v3.2.0 5.37 GB OBB",
+          "verified": true,
+          "status": 200,
+          "bytes": 5765730966,
+          "size": "5.37 GB"
+        },
+        {
+          "label": "Download OBB / Cache · APKVision Server 2 5.37 GB · ZIP",
+          "url": "https://dl2.apkvision.net/fight-night-champion/Fight-Night-Champion-apkvision.zip",
+          "type": "obb",
+          "file": "ZIP",
+          "button": "Download OBB/Cache v3.2.0 5.37 GB OBB",
+          "verified": true,
+          "status": 200,
+          "bytes": 5765730966,
+          "size": "5.37 GB"
+        }
+      ],
+      "size_candidates": [
+        {
+          "text": "Download APK v3.2.0 79.27 MB · Full APK",
+          "size": "79.27 MB"
+        },
+        {
+          "text-obb": "Download OBB/Cache v3.2.0 5.37 GB OBB",
+          "size-obb": "5.37 GB"
+        }
+      ],
+      "download_size": "79.27 MB",
+      "obb_expected": true,
+      "emu_link": "https://dl.apkvision.org/fight-night-champion/Fight-Night-Champion-v3.2.0-APKVISION.apk?v=8b508ea350e031b5",
+      "direct_apk": "https://dl.apkvision.org/fight-night-champion/Fight-Night-Champion-v3.2.0-APKVISION.apk?v=8b508ea350e031b5",
+      "obb_link": "https://dl.apkvision.net/fight-night-champion/Fight-Night-Champion-apkvision.zip",
+      "data_links": [
+        {
+          "type": "ZIP",
+          "role": "obb",
+          "size": "5.37 GB",
+          "bytes": 5765730966,
+          "url": "https://dl.apkvision.net/fight-night-champion/Fight-Night-Champion-apkvision.zip",
+          "mirror": "https://dl2.apkvision.net/fight-night-champion/Fight-Night-Champion-apkvision.zip",
+          "verified": true,
+          "label": "Download OBB / Cache · APKVision Server 1 5.37 GB · ZIP"
+        }
+      ],
+      "has_data_files": true,
+      "obb_missing": false,
+      "steam_appid": null,
+      "shots_ok": false,
+      "links_ok": true,
+      "new_game_status": true
+    },
+    {
+      "thumbnail": "https://apkvision.org/wp-content/uploads/2026/12/need_for_speed_hot_pursuit-square_1-140x140.jpg",
+      "id": 136407,
+      "title": "Need for Speed Hot Pursuit Remastered",
+      "url": "https://apkvision.org/games/racing/need-for-speed-hot-pursuit-remastered-136407/",
+      "genre": "racing",
+      "edition": "Full",
+      "version": "v2.1.1",
+      "description": "Need for Speed Hot Pursuit Remastered is a high-speed arcade racing game that puts players behind the wheels of some of the world's most powerful",
+      "short_description": "Need for Speed Hot Pursuit Remastered is a high-speed arcade racing game that puts players behind the wheels of some of the world's most powerful",
+      "rating": {
+        "value": 4.4,
+        "votes": 80,
+        "scale": 5
+      },
+      "works_percent": {
+        "votes": 14,
+        "percent": 79
+      },
+      "developer": "Stellar Entertainment",
+      "min_config": {
+        "os_version": "Android 10",
+        "other_requirements": [
+          "arm64-v8a"
+        ]
+      },
+      "images": [
+        "https://img.apkvision.org/need-for-speed-hot-pursuit-remastered/need-for-speed-hot-pursuit-remastered-1.webp",
+        "https://img.apkvision.org/need-for-speed-hot-pursuit-remastered/need-for-speed-hot-pursuit-remastered-2.webp",
+        "https://img.apkvision.org/need-for-speed-hot-pursuit-remastered/need-for-speed-hot-pursuit-remastered-3.webp",
+        "https://img.apkvision.org/need-for-speed-hot-pursuit-remastered/need-for-speed-hot-pursuit-remastered-4.webp"
+      ],
+      "download_links": [
+        {
+          "label": "Download APK · APKVision Server 1 42.90 MB · Full · APK",
+          "url": "https://dl.apkvision.org/need-for-speed-hot-pursuit-remastered/Hot-Pursuit-Remastered-v2.1.2-full-apkvision.apk?v=972e851eae2ea5e7",
+          "type": "apk",
+          "file": "APK",
+          "button": "Download APK v2.1.2 42.90 MB · Full APK",
+          "verified": true,
+          "status": 200,
+          "bytes": 44982663,
+          "size": "42.90 MB"
+        },
+        {
+          "label": "Download OBB / Cache · APKVision Server 1 6.79 GB · ZIP",
+          "url": "https://dl.apkvision.net/need-for-speed-hot-pursuit-remastered/NFSHPR-apkvision.zip",
+          "type": "obb",
+          "file": "ZIP",
+          "button": "Download OBB/Cache v2.1.2 6.79 GB OBB",
+          "verified": true,
+          "status": 200,
+          "bytes": 7289109959,
+          "size": "6.79 GB"
+        },
+        {
+          "label": "Download OBB / Cache · APKVision Server 2 6.79 GB · ZIP",
+          "url": "https://dl2.apkvision.net/need-for-speed-hot-pursuit-remastered/NFSHPR-apkvision.zip",
+          "type": "obb",
+          "file": "ZIP",
+          "button": "Download OBB/Cache v2.1.2 6.79 GB OBB",
+          "verified": true,
+          "status": 200,
+          "bytes": 7289109959,
+          "size": "6.79 GB"
+        },
+        {
+          "label": "Download OBB / Cache · Pixeldrain 6.79 GB · ZIP",
+          "url": "https://pixeldrain.com/u/wgdk36yS",
+          "type": "obb",
+          "file": "ZIP",
+          "button": "Download OBB/Cache v2.1.2 6.79 GB OBB",
+          "verified": true,
+          "status": 200,
+          "bytes": null,
+          "size": "6.79 GB"
+        }
+      ],
+      "size_candidates": [
+        {
+          "text": "Download APK v2.1.2 42.90 MB · Full APK",
+          "size": "42.90 MB"
+        },
+        {
+          "text-obb": "Download OBB/Cache v2.1.2 6.79 GB OBB",
+          "size-obb": "6.79 GB"
+        }
+      ],
+      "download_size": "42.90 MB",
+      "obb_expected": true,
+      "emu_link": "https://dl.apkvision.org/need-for-speed-hot-pursuit-remastered/Hot-Pursuit-Remastered-v2.1.2-full-apkvision.apk?v=972e851eae2ea5e7",
+      "direct_apk": "https://dl.apkvision.org/need-for-speed-hot-pursuit-remastered/Hot-Pursuit-Remastered-v2.1.2-full-apkvision.apk?v=972e851eae2ea5e7",
+      "obb_link": "https://dl.apkvision.net/need-for-speed-hot-pursuit-remastered/NFSHPR-apkvision.zip",
+      "data_links": [
+        {
+          "type": "ZIP",
+          "role": "obb",
+          "size": "6.79 GB",
+          "bytes": 7289109959,
+          "url": "https://dl.apkvision.net/need-for-speed-hot-pursuit-remastered/NFSHPR-apkvision.zip",
+          "mirror": "https://dl2.apkvision.net/need-for-speed-hot-pursuit-remastered/NFSHPR-apkvision.zip",
+          "verified": true,
+          "label": "Download OBB / Cache · APKVision Server 1 6.79 GB · ZIP"
+        },
+        {
+          "type": "ZIP",
+          "role": "obb",
+          "size": "6.79 GB",
+          "bytes": null,
+          "url": "https://pixeldrain.com/u/wgdk36yS",
+          "mirror": null,
+          "verified": true,
+          "label": "Download OBB / Cache · Pixeldrain 6.79 GB · ZIP"
+        }
+      ],
+      "has_data_files": true,
+      "obb_missing": false,
+      "shots_ok": true,
+      "links_ok": true,
+      "new_game_status": true
+    },
+    {
+      "thumbnail": "https://apkvision.org/wp-content/uploads/2026/12/coffee-talk-episode-2-hibiscus-butterfly-140x140.avif",
+      "id": 136415,
+      "title": "Coffee Talk Episode 2: Hibiscus & Butterfly",
+      "url": "https://apkvision.org/games/simulation/coffee-talk-episode-2-hibiscus-butterfly-136415/",
+      "genre": "simulation",
+      "edition": "Full",
+      "version": "v1.2.1",
+      "description": "Coffee Talk Episode 2: Hibiscus & Butterfly is a relaxing visual novel set in a cozy late-night coffee shop in an alternative version of Seattle. Step",
+      "short_description": "Coffee Talk Episode 2: Hibiscus & Butterfly is a relaxing visual novel set in a cozy late-night coffee shop in an alternative version of Seattle. Step",
+      "rating": {
+        "value": 3.5,
+        "votes": 14,
+        "scale": 5
+      },
+      "works_percent": {
+        "votes": 10,
+        "percent": 80
+      },
+      "developer": "Toge Productions",
+      "min_config": {
+        "os_version": "Android 5.0",
+        "other_requirements": [
+          "arm64-v8a"
+        ]
+      },
+      "images": [
+        "https://img.apkvision.org/coffee-talk-episode-2-hibiscus-butterfly/coffee-talk-episode-2-hibiscus-butterfly-1.webp",
+        "https://img.apkvision.org/coffee-talk-episode-2-hibiscus-butterfly/coffee-talk-episode-2-hibiscus-butterfly-2.webp",
+        "https://img.apkvision.org/coffee-talk-episode-2-hibiscus-butterfly/coffee-talk-episode-2-hibiscus-butterfly-3.webp",
+        "https://img.apkvision.org/coffee-talk-episode-2-hibiscus-butterfly/coffee-talk-episode-2-hibiscus-butterfly-4.webp"
+      ],
+      "download_links": [
+        {
+          "label": "Download APK · APKVision Server 1 453.18 MB · Full · APK",
+          "url": "https://dl.apkvision.org/coffee-talk-episode-2-hibiscus-butterfly/Coffee-Talk-Episode-2-v1.2.1-APKVISION.apk",
+          "type": "apk",
+          "file": "APK",
+          "button": "Download APK v1.2.1 453.18 MB · Full APK",
+          "verified": true,
+          "status": 200,
+          "bytes": 475196513,
+          "size": "453.18 MB"
+        }
+      ],
+      "size_candidates": [
+        {
+          "text": "Download APK v1.2.1 453.18 MB · Full APK",
+          "size": "453.18 MB"
+        }
+      ],
+      "download_size": "453.18 MB",
+      "obb_expected": false,
+      "emu_link": "https://dl.apkvision.org/coffee-talk-episode-2-hibiscus-butterfly/Coffee-Talk-Episode-2-v1.2.1-APKVISION.apk",
+      "direct_apk": "https://dl.apkvision.org/coffee-talk-episode-2-hibiscus-butterfly/Coffee-Talk-Episode-2-v1.2.1-APKVISION.apk",
+      "obb_link": null,
+      "data_links": [],
+      "has_data_files": false,
+      "obb_missing": false,
+      "shots_ok": true,
+      "links_ok": true,
+      "new_game_status": true
+    },
+    {
+      "thumbnail": "https://apkvision.org/wp-content/uploads/2026/12/drakengard-3-140x140.jpg",
+      "id": 136403,
+      "title": "Drakengard 3",
+      "url": "https://apkvision.org/games/drakengard-3-136403/",
+      "genre": null,
+      "edition": "Full",
+      "version": "v0.7.0",
+      "description": "Drakengard 3 is a dark fantasy action RPG that follows Zero, a mysterious warrior determined to eliminate her five sisters, powerful beings known as",
+      "short_description": "Drakengard 3 is a dark fantasy action RPG that follows Zero, a mysterious warrior determined to eliminate her five sisters, powerful beings known as",
+      "rating": {
+        "value": 3.72,
+        "votes": 43,
+        "scale": 5
+      },
+      "works_percent": {
+        "votes": 0,
+        "percent": 0
+      },
+      "developer": "SQUARE ENIX",
+      "min_config": {
+        "os_version": "Android 5.0",
+        "other_requirements": [
+          "arm64-v8a"
+        ]
+      },
+      "images": [
+        "https://apkvision.org/wp-content/uploads/2026/12/drakengard-3.jpg"
+      ],
+      "download_links": [
+        {
+          "label": "Download APK · APKVision Server 1 124.65 MB · Full · APK",
+          "url": "https://dl.apkvision.org/drakengard-3/drakengard-3-v0.7.1-APKVISION.apk?v=b773db7c98d82bf6",
+          "type": "apk",
+          "file": "APK",
+          "button": "Download APK v0.7.1 124.65 MB · Full APK",
+          "verified": true,
+          "status": 200,
+          "bytes": 130704535,
+          "size": "124.65 MB"
+        },
+        {
+          "label": "Download OBB / Cache · APKVision Server 1 14.5 GB · ZIP",
+          "url": "https://dl.apkvision.net/drakengard-3/Drakengard-3.zip",
+          "type": "obb",
+          "file": "ZIP",
+          "button": "Download OBB/Cache v0.7.1 14.5 GB OBB",
+          "verified": true,
+          "status": 200,
+          "bytes": 15676309379,
+          "size": "14.5 GB"
+        },
+        {
+          "label": "Download OBB / Cache · APKVision Server 2 14.5 GB · ZIP",
+          "url": "https://dl2.apkvision.net/drakengard-3/Drakengard-3.zip",
+          "type": "obb",
+          "file": "ZIP",
+          "button": "Download OBB/Cache v0.7.1 14.5 GB OBB",
+          "verified": true,
+          "status": 200,
+          "bytes": 15676309379,
+          "size": "14.5 GB"
+        }
+      ],
+      "size_candidates": [
+        {
+          "text": "Download APK v0.7.1 124.65 MB · Full APK",
+          "size": "124.65 MB"
+        },
+        {
+          "text-obb": "Download OBB/Cache v0.7.1 14.5 GB OBB",
+          "size-obb": "14.5 GB"
+        }
+      ],
+      "download_size": "124.65 MB",
+      "obb_expected": true,
+      "emu_link": "https://dl.apkvision.org/drakengard-3/drakengard-3-v0.7.1-APKVISION.apk?v=b773db7c98d82bf6",
+      "direct_apk": "https://dl.apkvision.org/drakengard-3/drakengard-3-v0.7.1-APKVISION.apk?v=b773db7c98d82bf6",
+      "obb_link": "https://dl.apkvision.net/drakengard-3/Drakengard-3.zip",
+      "data_links": [
+        {
+          "type": "ZIP",
+          "role": "obb",
+          "size": "14.5 GB",
+          "bytes": 15676309379,
+          "url": "https://dl.apkvision.net/drakengard-3/Drakengard-3.zip",
+          "mirror": "https://dl2.apkvision.net/drakengard-3/Drakengard-3.zip",
+          "verified": true,
+          "label": "Download OBB / Cache · APKVision Server 1 14.5 GB · ZIP"
+        }
+      ],
+      "has_data_files": true,
+      "obb_missing": false,
+      "steam_appid": null,
+      "shots_ok": false,
+      "links_ok": true,
+      "new_game_status": true
+    },
+    {
+      "thumbnail": "https://apkvision.org/wp-content/uploads/2026/12/mortal_kombat_1-square-140x140.jpg",
+      "id": 136400,
+      "title": "Mortal Kombat 1",
+      "url": "https://apkvision.org/games/action/mortal-kombat-1-136400/",
+      "genre": "action",
+      "edition": "Full",
+      "version": "v1.29.0",
+      "description": "Mortal Kombat 1 is a fighting game developed by NetherRealm Studios that introduces a completely reborn Mortal Kombat universe shaped by the Fire God Liu",
+      "short_description": "Mortal Kombat 1 is a fighting game developed by NetherRealm Studios that introduces a completely reborn Mortal Kombat universe shaped by the Fire God Liu",
+      "rating": {
+        "value": 3.66,
+        "votes": 148,
+        "scale": 5
+      },
+      "works_percent": {
+        "votes": 275,
+        "percent": 70
+      },
+      "developer": "NetherRealm Studios",
+      "min_config": {
+        "os_version": "Android 10",
+        "other_requirements": [
+          "arm64-v8a"
+        ]
+      },
+      "images": [
+        "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1971870/ss_7eb14734a264570367c607698371e492415f48a4.1920x1080.jpg?t=1778795130",
+        "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1971870/ss_29b0a9e87d5a4981d7403994b661c43117a87d84.1920x1080.jpg?t=1778795130",
+        "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1971870/ss_18eadd6859ed15531d25cd67fe1d2402e9bf75b3.1920x1080.jpg?t=1778795130",
+        "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1971870/ss_02b8c4f08fbf4d1a5affb9e6e64716d63df16760.1920x1080.jpg?t=1778795130"
+      ],
+      "download_links": [
+        {
+          "label": "Download APK · APKVision Server 1 14.66 MB · Full · APK",
+          "url": "https://dl.apkvision.org/mortal-kombat-1/Mortal-Kombat-1-v1.29.0-full-apkvision.apk",
+          "type": "apk",
+          "file": "APK",
+          "button": "Download APK v1.29.0 14.66 MB · Full APK",
+          "verified": true,
+          "status": 200,
+          "bytes": 15370340,
+          "size": "14.66 MB"
+        },
+        {
+          "label": "Download ZIP · APKVision Server 1 44.42 GB · ZIP",
+          "url": "https://dl.apkvision.net/mortal-kombat-1/MortalKombat1-apkvision.zip",
+          "type": "zip",
+          "file": "ZIP",
+          "button": "Download ZIP v1.29.0 44.42 GB ZIP",
+          "verified": true,
+          "status": 200,
+          "bytes": 47694095906,
+          "size": "44.42 GB"
+        },
+        {
+          "label": "Download ZIP · APKVision Server 2 44.42 GB · ZIP",
+          "url": "https://dl2.apkvision.net/mortal-kombat-1/MortalKombat1-apkvision.zip",
+          "type": "zip",
+          "file": "ZIP",
+          "button": "Download ZIP v1.29.0 44.42 GB ZIP",
+          "verified": true,
+          "status": 200,
+          "bytes": 47694095906,
+          "size": "44.42 GB"
+        },
+        {
+          "label": "Download ZIP · Mirror 1 44.42 GB · ZIP",
+          "url": "https://gofile.io/d/0ZDIJwNH",
+          "type": "zip",
+          "file": "ZIP",
+          "button": "Download ZIP v1.29.0 44.42 GB ZIP",
+          "verified": true,
+          "status": 200,
+          "bytes": null,
+          "size": "44.42 GB"
+        }
+      ],
+      "size_candidates": [
+        {
+          "text": "Download APK v1.29.0 14.66 MB · Full APK",
+          "size": "14.66 MB"
+        },
+        {
+          "text": "Download ZIP v1.29.0 44.42 GB ZIP",
+          "size": "44.42 GB"
+        }
+      ],
+      "download_size": "14.66 MB",
+      "obb_expected": false,
+      "emu_link": "https://dl.apkvision.org/mortal-kombat-1/Mortal-Kombat-1-v1.29.0-full-apkvision.apk",
+      "direct_apk": "https://dl.apkvision.org/mortal-kombat-1/Mortal-Kombat-1-v1.29.0-full-apkvision.apk",
+      "obb_link": null,
+      "data_links": [
+        {
+          "type": "ZIP",
+          "role": "data",
+          "size": "44.42 GB",
+          "bytes": 47694095906,
+          "url": "https://dl.apkvision.net/mortal-kombat-1/MortalKombat1-apkvision.zip",
+          "mirror": "https://dl2.apkvision.net/mortal-kombat-1/MortalKombat1-apkvision.zip",
+          "verified": true,
+          "label": "Download ZIP · APKVision Server 1 44.42 GB · ZIP"
+        },
+        {
+          "type": "ZIP",
+          "role": "data",
+          "size": "44.42 GB",
+          "bytes": null,
+          "url": "https://gofile.io/d/0ZDIJwNH",
+          "mirror": null,
+          "verified": true,
+          "label": "Download ZIP · Mirror 1 44.42 GB · ZIP"
+        }
+      ],
+      "has_data_files": true,
+      "obb_missing": false,
+      "steam_appid": 1971870,
+      "shots_ok": true,
+      "links_ok": true,
+      "new_game_status": true
+    },
+    {
+      "thumbnail": "https://apkvision.org/wp-content/uploads/2026/12/previewfile_2031143435-140x140.jpg",
+      "id": 136229,
+      "title": "DOOM Eternal",
+      "url": "https://apkvision.org/games/doom-eternal-136229/",
+      "genre": null,
+      "edition": "Full",
+      "version": "v0.1.1",
+      "description": "DOOM Eternal is a fast-paced first-person shooter developed by id Software, set in a world devastated by a demonic invasion. Players take on the role of",
+      "short_description": "DOOM Eternal is a fast-paced first-person shooter developed by id Software, set in a world devastated by a demonic invasion. Players take on the role of",
+      "rating": {
+        "value": 4.24,
+        "votes": 49,
+        "scale": 5
+      },
+      "works_percent": {
+        "votes": 77,
+        "percent": 68
+      },
+      "developer": "id Software",
+      "min_config": {
+        "os_version": "Android 12",
+        "other_requirements": [
+          "arm64-v8a"
+        ]
+      },
+      "images": [
+        "https://img.apkvision.org/doom-eternal/doom-eternal-1.webp",
+        "https://img.apkvision.org/doom-eternal/doom-eternal-2.webp",
+        "https://img.apkvision.org/doom-eternal/doom-eternal-3.webp",
+        "https://img.apkvision.org/doom-eternal/doom-eternal-4.webp"
+      ],
+      "download_links": [
+        {
+          "label": "Download APK · APKVision Server 1 14.04 MB · Full · APK",
+          "url": "https://dl.apkvision.org/doom-eternal/DOOM-Eternal-Mobile-v0.1.1-full-apkvision.apk",
+          "type": "apk",
+          "file": "APK",
+          "button": "Download APK v0.1.1 14.04 MB · Full APK",
+          "verified": true,
+          "status": 200,
+          "bytes": 14721652,
+          "size": "14.04 MB"
+        },
+        {
+          "label": "Download ZIP · APKVision Server 1 28.73 GB · ZIP",
+          "url": "https://dl.apkvision.net/doom-eternal/DOOM-Eternal-Mobile-apkvision.zip",
+          "type": "zip",
+          "file": "ZIP",
+          "button": "Download ZIP v0.1.1 28.73 GB ZIP",
+          "verified": true,
+          "status": 200,
+          "bytes": 30853615561,
+          "size": "28.73 GB"
+        },
+        {
+          "label": "Download ZIP · APKVision Server 2 28.73 GB · ZIP",
+          "url": "https://dl2.apkvision.net/doom-eternal/DOOM-Eternal-Mobile-apkvision.zip",
+          "type": "zip",
+          "file": "ZIP",
+          "button": "Download ZIP v0.1.1 28.73 GB ZIP",
+          "verified": true,
+          "status": 200,
+          "bytes": 30853615561,
+          "size": "28.73 GB"
+        }
+      ],
+      "size_candidates": [
+        {
+          "text": "Download APK v0.1.1 14.04 MB · Full APK",
+          "size": "14.04 MB"
+        },
+        {
+          "text": "Download ZIP v0.1.1 28.73 GB ZIP",
+          "size": "28.73 GB"
+        }
+      ],
+      "download_size": "14.04 MB",
+      "obb_expected": false,
+      "emu_link": "https://dl.apkvision.org/doom-eternal/DOOM-Eternal-Mobile-v0.1.1-full-apkvision.apk",
+      "direct_apk": "https://dl.apkvision.org/doom-eternal/DOOM-Eternal-Mobile-v0.1.1-full-apkvision.apk",
+      "obb_link": null,
+      "data_links": [
+        {
+          "type": "ZIP",
+          "role": "data",
+          "size": "28.73 GB",
+          "bytes": 30853615561,
+          "url": "https://dl.apkvision.net/doom-eternal/DOOM-Eternal-Mobile-apkvision.zip",
+          "mirror": "https://dl2.apkvision.net/doom-eternal/DOOM-Eternal-Mobile-apkvision.zip",
+          "verified": true,
+          "label": "Download ZIP · APKVision Server 1 28.73 GB · ZIP"
+        }
+      ],
+      "has_data_files": true,
+      "obb_missing": false,
+      "shots_ok": true,
+      "links_ok": true,
+      "new_game_status": true
+    },
+    {
+      "thumbnail": "https://apkvision.org/wp-content/uploads/2026/12/product-burnout-paradise-remastered-1752663859648-140x140.webp",
+      "id": 136397,
+      "title": "Burnout Paradise Remastered",
+      "url": "https://apkvision.org/games/racing/burnout-paradise-remastered-136397/",
+      "genre": "racing",
+      "edition": "Full",
+      "version": "v2.0.1",
+      "description": "Burnout Paradise Remastered is an open-world arcade racing game that puts players behind the wheel in the sprawling city of Paradise City, where speed,",
+      "short_description": "Burnout Paradise Remastered is an open-world arcade racing game that puts players behind the wheel in the sprawling city of Paradise City, where speed,",
+      "rating": {
+        "value": 4.49,
+        "votes": 86,
+        "scale": 5
+      },
+      "works_percent": {
+        "votes": 3,
+        "percent": 67
+      },
+      "developer": "Stellar Entertainment",
+      "min_config": {
+        "os_version": "Android 10",
+        "other_requirements": []
+      },
+      "images": [
+        "https://img.apkvision.org/burnout-paradise-remastered/burnout-paradise-remastered-1.webp",
+        "https://img.apkvision.org/burnout-paradise-remastered/burnout-paradise-remastered-2.webp",
+        "https://img.apkvision.org/burnout-paradise-remastered/burnout-paradise-remastered-3.webp",
+        "https://img.apkvision.org/burnout-paradise-remastered/burnout-paradise-remastered-4.webp"
+      ],
+      "download_links": [
+        {
+          "label": "Download APK · APKVision Server 1 35.82 MB · Full · APK",
+          "url": "https://dl.apkvision.org/burnout-paradise-remastered/Burnout-Paradise-v2.0.2-full-apkvision.apk?v=6a81e275f5eeee91",
+          "type": "apk",
+          "file": "APK",
+          "button": "Download APK v2.0.2 35.82 MB · Full APK",
+          "verified": true,
+          "status": 200,
+          "bytes": 37556686,
+          "size": "35.82 MB"
+        },
+        {
+          "label": "Download OBB / Cache · APKVision Server 1 3.55 GB · ZIP",
+          "url": "https://dl.apkvision.net/burnout-paradise-remastered/BPR-apkvision.zip",
+          "type": "obb",
+          "file": "ZIP",
+          "button": "Download OBB/Cache v2.0.2 3.55 GB OBB",
+          "verified": true,
+          "status": 200,
+          "bytes": 3809993271,
+          "size": "3.55 GB"
+        },
+        {
+          "label": "Download OBB / Cache · APKVision Server 2 3.55 GB · ZIP",
+          "url": "https://dl2.apkvision.net/burnout-paradise-remastered/BPR-apkvision.zip",
+          "type": "obb",
+          "file": "ZIP",
+          "button": "Download OBB/Cache v2.0.2 3.55 GB OBB",
+          "verified": true,
+          "status": 200,
+          "bytes": 3809993271,
+          "size": "3.55 GB"
+        }
+      ],
+      "size_candidates": [
+        {
+          "text": "Download APK v2.0.2 35.82 MB · Full APK",
+          "size": "35.82 MB"
+        },
+        {
+          "text-obb": "Download OBB/Cache v2.0.2 3.55 GB OBB",
+          "size-obb": "3.55 GB"
+        }
+      ],
+      "download_size": "35.82 MB",
+      "obb_expected": true,
+      "emu_link": "https://dl.apkvision.org/burnout-paradise-remastered/Burnout-Paradise-v2.0.2-full-apkvision.apk?v=6a81e275f5eeee91",
+      "direct_apk": "https://dl.apkvision.org/burnout-paradise-remastered/Burnout-Paradise-v2.0.2-full-apkvision.apk?v=6a81e275f5eeee91",
+      "obb_link": "https://dl.apkvision.net/burnout-paradise-remastered/BPR-apkvision.zip",
+      "data_links": [
+        {
+          "type": "ZIP",
+          "role": "obb",
+          "size": "3.55 GB",
+          "bytes": 3809993271,
+          "url": "https://dl.apkvision.net/burnout-paradise-remastered/BPR-apkvision.zip",
+          "mirror": "https://dl2.apkvision.net/burnout-paradise-remastered/BPR-apkvision.zip",
+          "verified": true,
+          "label": "Download OBB / Cache · APKVision Server 1 3.55 GB · ZIP"
+        }
+      ],
+      "has_data_files": true,
+      "obb_missing": false,
+      "shots_ok": true,
+      "links_ok": true,
+      "new_game_status": true
+    },
+    {
+      "thumbnail": "https://apkvision.org/wp-content/uploads/2026/12/mouthwashing-140x140.png",
+      "id": 136394,
+      "title": "Mouthwashing",
+      "url": "https://apkvision.org/games/action/mouthwashing-136394/",
+      "genre": "action",
+      "edition": "Full",
+      "version": "v1.0",
+      "description": "Mouthwashing is a first-person psychological horror game set aboard the Tulpar, a stranded cargo spaceship drifting through deep space. After a mysterious",
+      "short_description": "Mouthwashing is a first-person psychological horror game set aboard the Tulpar, a stranded cargo spaceship drifting through deep space. After a mysterious",
+      "rating": {
+        "value": 4.05,
+        "votes": 56,
+        "scale": 5
+      },
+      "works_percent": {
+        "votes": 70,
+        "percent": 59
+      },
+      "developer": "Wrong Organ",
+      "min_config": {
+        "os_version": "Android 5.0",
+        "other_requirements": [
+          "arm64-v8a"
+        ]
+      },
+      "images": [
+        "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2475490/ss_d582f6e384652c1a05fb6e928ab6557b0abba1b3.1920x1080.jpg?t=1794832023",
+        "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2475490/ss_ec922c5769acb9986aa009e41b71ecdcd51e484f.1920x1080.jpg?t=1794832023",
+        "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2475490/ss_bf9f8aeca93daffa7a4493d9af8ffc4524cada74.1920x1080.jpg?t=1794832023",
+        "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2475490/ss_fc1d15989f3d8ef8c6493881bb68dd284defa0cb.1920x1080.jpg?t=1794832023"
+      ],
+      "download_links": [
+        {
+          "label": "Download APK · APKVision Server 1 125.54 MB · Full · APK",
+          "url": "https://dl.apkvision.org/mouthwashing/Mouthwashing-v1.0-APKVISION.apk",
+          "type": "apk",
+          "file": "APK",
+          "button": "Download APK v1.0 125.54 MB · Full APK",
+          "verified": true,
+          "status": 200,
+          "bytes": 131640154,
+          "size": "125.54 MB"
+        }
+      ],
+      "size_candidates": [
+        {
+          "text": "Download APK v1.0 125.54 MB · Full APK",
+          "size": "125.54 MB"
+        }
+      ],
+      "download_size": "125.54 MB",
+      "obb_expected": false,
+      "emu_link": "https://dl.apkvision.org/mouthwashing/Mouthwashing-v1.0-APKVISION.apk",
+      "direct_apk": "https://dl.apkvision.org/mouthwashing/Mouthwashing-v1.0-APKVISION.apk",
+      "obb_link": null,
+      "data_links": [],
+      "has_data_files": false,
+      "obb_missing": false,
+      "steam_appid": 2475490,
+      "shots_ok": true,
+      "links_ok": true,
+      "new_game_status": true
+    },
     {
       "thumbnail": "https://apkvision.org/wp-content/uploads/2026/12/bomb_rush_cyberfunk-square_1-140x140.jpg",
       "id": 136392,
@@ -101,7 +1434,7 @@
       "steam_appid": 1353230,
       "shots_ok": true,
       "links_ok": true,
-      "new_game_status": true
+      "new_game_status": false
     },
     {
       "thumbnail": "https://apkvision.org/wp-content/uploads/2026/12/orig-5-140x140.webp",
@@ -202,7 +1535,7 @@
       "steam_appid": 899440,
       "shots_ok": true,
       "links_ok": true,
-      "new_game_status": true
+      "new_game_status": false
     },
     {
       "thumbnail": "https://apkvision.org/wp-content/uploads/2026/12/persona-3-fes-140x140.jpg",
@@ -289,7 +1622,7 @@
       "obb_missing": false,
       "shots_ok": true,
       "links_ok": true,
-      "new_game_status": true
+      "new_game_status": false
     },
     {
       "thumbnail": "https://apkvision.org/wp-content/uploads/2026/12/bruisers-2d-boxing-140x140.jpg",
@@ -353,7 +1686,7 @@
       "obb_missing": false,
       "shots_ok": true,
       "links_ok": true,
-      "new_game_status": true
+      "new_game_status": false
     },
     {
       "thumbnail": "https://apkvision.org/wp-content/uploads/2026/12/amazing_spider-man_2012-square-140x140.jpg",
@@ -16501,23 +17834,23 @@
       "links_ok": true
     },
     {
-      "thumbnail": "https://apkvision.org/wp-content/uploads/2026/08/your-only-move-is-hustle-140x140.png",
+      "thumbnail": "https://apkvision.org/wp-content/uploads/2026/08/your_only_move_is_hustle-square_-140x140.png",
       "id": 134190,
       "title": "Your Only Move Is HUSTLE",
       "url": "https://apkvision.org/games/action/your-only-move-is-hustle-134190/",
       "genre": "action",
       "edition": "Full",
-      "version": "v1.11.1",
+      "version": "v1.10.0",
       "description": "Your Only Move Is HUSTLE is a unique turn-based fighting game that transforms fast-paced anime-style battles into a tactical experience where every move",
       "short_description": "Your Only Move Is HUSTLE is a unique turn-based fighting game that transforms fast-paced anime-style battles into a tactical experience where every move",
       "rating": {
-        "value": 4.28,
-        "votes": 165,
+        "value": 4.29,
+        "votes": 188,
         "scale": 5
       },
       "works_percent": {
-        "votes": 39,
-        "percent": 85
+        "votes": 49,
+        "percent": 80
       },
       "developer": "Ivy Sly",
       "min_config": {
