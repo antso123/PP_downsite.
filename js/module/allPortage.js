@@ -108,6 +108,7 @@ async function getName() {
 
   const btnAll = document.querySelector(".all");
   btnAll.addEventListener("click", () => {
+    jeuxActu = allGames
     afficheAll(allGames);
     allbtn.forEach((el) => {
       el.classList.remove("active");

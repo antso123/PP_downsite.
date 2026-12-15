@@ -13,6 +13,46 @@ body{
     position: relative;
     background-color: var(--creme);
 }
+html{
+    scroll-behavior: smooth;
+}
 a{
     text-decoration: none;
+    color: inherit;
+}
+.control-top.active{
+    opacity: 1;
+    position: fixed;
+    z-index: 888;
+    top: 80%;
+    right: 300px;
+    font-family: gta-med;
+    background: var(--bordeaux);
+    color: var(--creme);
+    padding: 16px 12px;
+    border-radius: 999px;
+}
+.control-top{
+    cursor: pointer;
+    opacity: 0;
+    transition: opacity .4s ease-in;
+}
+@media screen and (max-width: 767px) {
+    .control-top.active{
+    opacity: 1;
+    position: fixed;
+    z-index: 888;
+    top: 80%;
+    right: 0;
+    font-family: gta-med;
+    background: var(--bordeaux);
+    color: var(--creme);
+    padding: 16px 12px;
+    border-radius: 999px;
+}
+.control-top{
+    cursor: pointer;
+    opacity: 0;
+    transition: opacity .4s ease-in;
+}
 }

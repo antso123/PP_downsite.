@@ -510,6 +510,25 @@
 }
 
 @media screen and (max-width: 767px) {
+       .hidden-box {
+    position: fixed;
+    transform: translateX(3000px);
+    border-radius: 7px;
+    padding: 25px 26px;
+    gap: 25px;
+    display: flex;
+    flex-direction: column;
+    margin: 0 auto;
+    align-items: center;
+    background: var(--vert-olive);
+    width: fit-content;
+    z-index: 999;
+    transition: transform .5s ease-in-out, opacity .4s ease, visibility 0s;
+}
+.hidden-box.active {
+    transform: translateX(1000);
+    transition: transform .5s ease-in-out;
+}
     .xmas-title{
         display: none!important;
     }

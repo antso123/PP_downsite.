@@ -14,6 +14,7 @@ async function getDetail() {
   // background-repeat: no-repeat;
   // background-size: contain;
   // height: 300px;
+  document.title = jeu.title
 
   const box1 = document.querySelector(".box-img-1");
   // const img1 = jeu.images[0]
@@ -198,7 +199,7 @@ async function getDetail() {
       linksRar[0]?.url;
   });
   downEmu.addEventListener("click", () => {
-    window.location.href = linksApks?.url;
+    window.location.href = "../api/downapk?url=" + encodeURIComponent(linksApks?.url);
   });
   downDll.addEventListener("click", () => {
     window.location.href = linksDll[0].url;
@@ -231,3 +232,15 @@ const revealElSpect = document.querySelectorAll('[class*="reveal-"], .reveal');
 revealElSpect.forEach((el) => {
   observer.observe(el);
 });
+
+const btnTop = document.querySelector(".control-top")
+window.addEventListener("scroll" , asignTop)
+
+
+function asignTop() {
+ if ( window.scrollY > 300) {
+  btnTop.classList.add("active")
+ }else{
+  btnTop.classList.remove("active")
+ }
+}

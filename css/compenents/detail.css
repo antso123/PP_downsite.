@@ -14,6 +14,22 @@
     transform: translateY(0);
     transition: 1.6s cubic-bezier(0.16, 1, 0.3, 1);
 }
+.control-top.active{
+    opacity: 1;
+    position: fixed;
+    top: 80%;
+    right: 300px;
+    font-family: gta-med;
+    background: var(--bordeaux);
+    color: var(--creme);
+    padding: 16px 12px;
+    border-radius: 999px;
+}
+.control-top{
+    cursor: pointer;
+    opacity: 0;
+    transition: opacity .4s ease-in;
+}
 
 .hidden-box{
     position: fixed;
@@ -913,10 +929,10 @@ p.d-detail:hover::before {
     height: 40px;
 }
 .screenshots{
-    margin: 40px auto 200px auto;
+    margin: 40px 150px 200px auto;
     display: grid;
     grid-template-columns: repeat(4,auto);
-    background: var(--txt-title);
+    background: transparent;
     height: 180px!important;
     /* max-height: auto; */
 }
@@ -937,6 +953,16 @@ p.d-detail:hover::before {
     height: 300px; */
 
 /* } */
+.box-img-1:hover,.box-img-2:hover,.box-img-3:hover,.box-img-4:hover{
+   transform: scale(1.1);
+   margin:  0 30px;
+   transition: transform .35s ease-in-out ,  margin .35s ease-in-out;
+}
+.box-img-1,.box-img-2,.box-img-3,.box-img-4{
+    cursor: pointer;
+   margin:0;
+   transition: transform .35s ease-in-out ,  margin .35s ease-in-out;
+}
 
 
 .download-obb button {
@@ -1151,15 +1177,39 @@ p.d-detail:hover::before {
 }
 
 @media screen and (max-width: 767px) {
+       .hidden-box {
+    position: fixed;
+    transform: translateX(3000px);
+    border-radius: 7px;
+    padding: 25px 26px;
+    gap: 25px;
+    display: flex;
+    flex-direction: column;
+    margin: 0 auto;
+    align-items: center;
+    background: var(--vert-olive);
+    width: fit-content;
+    z-index: 999;
+    transition: transform .5s ease-in-out, opacity .4s ease, visibility 0s;
+}
+.hidden-box.active {
+    transform: translateX(1000);
+    transition: transform .5s ease-in-out;
+}
      .box{
     height: 180px;
 
+}
+.box-img-1:hover,.box-img-2:hover,.box-img-3:hover,.box-img-4:hover{
+   transform: scale(1.1);
+   margin: 30px 0;
+   transition: transform .35s ease-in-out ,  margin .35s ease-in-out;
 }
     .screenshots{
     margin: 40px auto ;
     display: grid;
     grid-template-columns: repeat(1,auto);
-    background: var(--txt-title);
+    background: transparent;
     height: 70px!important;
     /* max-height: auto; */
 }
