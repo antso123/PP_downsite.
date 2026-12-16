@@ -1,191 +1,7 @@
 {
   "source": "https://apkvision.org/ports/",
-  "total_games": 414,
+  "total_games": 412,
   "games": [
-    {
-      "thumbnail": "https://apkvision.org/wp-content/uploads/2026/12/ufc-undisputed-3-140x140.webp",
-      "id": 136449,
-      "title": "UFC Undisputed 3",
-      "url": "https://apkvision.org/games/sports/ufc-undisputed-3-136449/",
-      "genre": "sports",
-      "edition": "Full",
-      "version": "v2.1.0",
-      "description": "UFC Undisputed 3 is a realistic mixed martial arts fighting game featuring legendary UFC fighters and intense battles inside the Octagon. Choose from a",
-      "short_description": "UFC Undisputed 3 is a realistic mixed martial arts fighting game featuring legendary UFC fighters and intense battles inside the Octagon. Choose from a",
-      "rating": {
-        "value": 4.17,
-        "votes": 77,
-        "scale": 5
-      },
-      "works_percent": {
-        "votes": 79,
-        "percent": 72
-      },
-      "developer": "THQ Nordic",
-      "min_config": {
-        "os_version": "Android 5.0",
-        "other_requirements": [
-          "arm64-v8a",
-          "armeabi-v7a"
-        ]
-      },
-      "images": [
-        "https://apkvision.org/wp-content/uploads/2026/12/ufc-undisputed-3.webp"
-      ],
-      "download_links": [
-        {
-          "label": "Download APK · APKVision Server 1 73.57 MB · Full · APK",
-          "url": "https://dl.apkvision.org/ufc-undisputed-3/UFC-Undisputed-3-v2.1.0-APKVISION.apk?v=5e7535212974b38d",
-          "type": "apk",
-          "file": "APK",
-          "button": "Download APK v2.1.0 73.57 MB · Full APK",
-          "verified": true,
-          "status": 200,
-          "bytes": 77143779,
-          "size": "73.57 MB"
-        },
-        {
-          "label": "Download OBB / Cache · APKVision Server 1 4.89 GB · 7Z",
-          "url": "https://dl.apkvision.net/ufc-undisputed-3/UFC_Undisputed_3-apkvision.7z",
-          "type": "obb",
-          "file": "7Z",
-          "button": "Download OBB/Cache v2.1.0 4.89 GB OBB",
-          "verified": true,
-          "status": 200,
-          "bytes": 5249136763,
-          "size": "4.89 GB"
-        },
-        {
-          "label": "Download OBB / Cache · APKVision Server 2 4.89 GB · 7Z",
-          "url": "https://dl2.apkvision.net/ufc-undisputed-3/UFC_Undisputed_3-apkvision.7z",
-          "type": "obb",
-          "file": "7Z",
-          "button": "Download OBB/Cache v2.1.0 4.89 GB OBB",
-          "verified": true,
-          "status": 200,
-          "bytes": 5249136763,
-          "size": "4.89 GB"
-        },
-        {
-          "label": "Download OBB / Cache · Mirror 1 4.89 GB · 7Z",
-          "url": "https://mega.nz/file/gAUFSDbB#LpOTwBY8lQBpJlFIPoMJXU60Bmq3VtZw4scOJLTOVHk",
-          "type": "obb",
-          "file": "7Z",
-          "button": "Download OBB/Cache v2.1.0 4.89 GB OBB",
-          "verified": true,
-          "status": "erreur",
-          "bytes": null,
-          "size": "4.89 GB"
-        }
-      ],
-      "size_candidates": [
-        {
-          "text": "Download APK v2.1.0 73.57 MB · Full APK",
-          "size": "73.57 MB"
-        },
-        {
-          "text-obb": "Download OBB/Cache v2.1.0 4.89 GB OBB",
-          "size-obb": "4.89 GB"
-        }
-      ],
-      "download_size": "73.57 MB",
-      "obb_expected": true,
-      "emu_link": "https://dl.apkvision.org/ufc-undisputed-3/UFC-Undisputed-3-v2.1.0-APKVISION.apk?v=5e7535212974b38d",
-      "direct_apk": "https://dl.apkvision.org/ufc-undisputed-3/UFC-Undisputed-3-v2.1.0-APKVISION.apk?v=5e7535212974b38d",
-      "obb_link": "https://dl.apkvision.net/ufc-undisputed-3/UFC_Undisputed_3-apkvision.7z",
-      "data_links": [
-        {
-          "type": "7Z",
-          "role": "obb",
-          "size": "4.89 GB",
-          "bytes": 5249136763,
-          "url": "https://dl.apkvision.net/ufc-undisputed-3/UFC_Undisputed_3-apkvision.7z",
-          "mirror": "https://dl2.apkvision.net/ufc-undisputed-3/UFC_Undisputed_3-apkvision.7z",
-          "verified": true,
-          "label": "Download OBB / Cache · APKVision Server 1 4.89 GB · 7Z"
-        },
-        {
-          "type": "7Z",
-          "role": "obb",
-          "size": "4.89 GB",
-          "bytes": null,
-          "url": "https://mega.nz/file/gAUFSDbB#LpOTwBY8lQBpJlFIPoMJXU60Bmq3VtZw4scOJLTOVHk",
-          "mirror": null,
-          "verified": true,
-          "label": "Download OBB / Cache · Mirror 1 4.89 GB · 7Z"
-        }
-      ],
-      "has_data_files": true,
-      "obb_missing": false,
-      "steam_appid": null,
-      "shots_ok": false,
-      "links_ok": true,
-      "new_game_status": true
-    },
-    {
-      "thumbnail": "https://apkvision.org/wp-content/uploads/2026/12/cast-n-chill-140x140.jpg",
-      "id": 136452,
-      "title": "Cast n Chill",
-      "url": "https://apkvision.org/games/simulation/cast-n-chill-136452/",
-      "genre": "simulation",
-      "edition": "Full",
-      "version": "v1.0",
-      "description": "Cast n Chill is a relaxing pixel-art fishing simulator where players can escape into peaceful natural environments and enjoy fishing at their own pace.",
-      "short_description": "Cast n Chill is a relaxing pixel-art fishing simulator where players can escape into peaceful natural environments and enjoy fishing at their own pace.",
-      "rating": {
-        "value": 4.26,
-        "votes": 35,
-        "scale": 5
-      },
-      "works_percent": {
-        "votes": 35,
-        "percent": 71
-      },
-      "developer": "Wombat Brawler",
-      "min_config": {
-        "os_version": "Android 5.0",
-        "other_requirements": [
-          "arm64-v8a"
-        ]
-      },
-      "images": [
-        "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3483740/4b30a8cd1d2ff31bc61c3961cd4a146f8e410034/ss_4b30a8cd1d2ff31bc61c3961cd4a146f8e410034.1920x1080.jpg?t=1794601440",
-        "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3483740/85b7cce2701886954bb348bcff6abd94c0c6469d/ss_85b7cce2701886954bb348bcff6abd94c0c6469d.1920x1080.jpg?t=1794601440",
-        "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3483740/5ad3f1fa2033c66e7c3fdbf542bc31881fa0d5f3/ss_5ad3f1fa2033c66e7c3fdbf542bc31881fa0d5f3.1920x1080.jpg?t=1794601440",
-        "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3483740/acda5f40b3321c06b41b2c03f748d2910cae8709/ss_acda5f40b3321c06b41b2c03f748d2910cae8709.1920x1080.jpg?t=1794601440"
-      ],
-      "download_links": [
-        {
-          "label": "Download APK · APKVision Server 1 125.55 MB · Full · APK",
-          "url": "https://dl.apkvision.org/cast-n-chill/Cast-n-Chill-v1.0-APKVISION.apk",
-          "type": "apk",
-          "file": "APK",
-          "button": "Download APK v1.0 125.55 MB · Full APK",
-          "verified": true,
-          "status": 200,
-          "bytes": 131652570,
-          "size": "125.55 MB"
-        }
-      ],
-      "size_candidates": [
-        {
-          "text": "Download APK v1.0 125.55 MB · Full APK",
-          "size": "125.55 MB"
-        }
-      ],
-      "download_size": "125.55 MB",
-      "obb_expected": false,
-      "emu_link": "https://dl.apkvision.org/cast-n-chill/Cast-n-Chill-v1.0-APKVISION.apk",
-      "direct_apk": "https://dl.apkvision.org/cast-n-chill/Cast-n-Chill-v1.0-APKVISION.apk",
-      "obb_link": null,
-      "data_links": [],
-      "has_data_files": false,
-      "obb_missing": false,
-      "steam_appid": 3483740,
-      "shots_ok": true,
-      "links_ok": true,
-      "new_game_status": true
-    },
     {
       "thumbnail": "https://apkvision.org/wp-content/uploads/2026/12/risen-140x140.png",
       "id": 136435,
@@ -284,7 +100,7 @@
       "obb_missing": false,
       "shots_ok": true,
       "links_ok": true,
-      "new_game_status": false
+      "new_game_status": true
     },
     {
       "thumbnail": "https://apkvision.org/wp-content/uploads/2026/12/NFS-The-Run-140x140.png",
@@ -384,7 +200,7 @@
       "obb_missing": false,
       "shots_ok": true,
       "links_ok": true,
-      "new_game_status": false
+      "new_game_status": true
     },
     {
       "thumbnail": "https://apkvision.org/wp-content/uploads/2026/12/haiku-the-robot-140x140.jpg",
@@ -447,7 +263,7 @@
       "obb_missing": false,
       "shots_ok": true,
       "links_ok": true,
-      "new_game_status": false
+      "new_game_status": true
     },
     {
       "thumbnail": "https://apkvision.org/wp-content/uploads/2026/12/tokyo-xanadu-ex-140x140.jpg",
@@ -567,7 +383,7 @@
       "obb_missing": false,
       "shots_ok": true,
       "links_ok": true,
-      "new_game_status": false
+      "new_game_status": true
     },
     {
       "thumbnail": "https://apkvision.org/wp-content/uploads/2026/12/flatout_2-square-140x140.png",
@@ -689,7 +505,7 @@
       "steam_appid": 2990,
       "shots_ok": true,
       "links_ok": true,
-      "new_game_status": false
+      "new_game_status": true
     },
     {
       "thumbnail": "https://apkvision.org/wp-content/uploads/2026/12/pukey-goddess-shot-trick-140x140.jpg",
@@ -752,7 +568,7 @@
       "obb_missing": false,
       "shots_ok": true,
       "links_ok": true,
-      "new_game_status": false
+      "new_game_status": true
     },
     {
       "thumbnail": "https://apkvision.org/wp-content/uploads/2026/12/fight-night-champion-140x140.jpg",
@@ -761,17 +577,17 @@
       "url": "https://apkvision.org/games/sports/fight-night-champion-136409/",
       "genre": "sports",
       "edition": "Full",
-      "version": "v4.1.0 apex",
+      "version": "v3.1.0",
       "description": "Fight Night Champion is a realistic boxing simulator developed by EA Sports, featuring intense fights, detailed fighter animations, and authentic boxing",
       "short_description": "Fight Night Champion is a realistic boxing simulator developed by EA Sports, featuring intense fights, detailed fighter animations, and authentic boxing",
       "rating": {
-        "value": 3.85,
-        "votes": 180,
+        "value": 3.75,
+        "votes": 153,
         "scale": 5
       },
       "works_percent": {
-        "votes": 77,
-        "percent": 71
+        "votes": 23,
+        "percent": 48
       },
       "developer": "ELECTRONIC ARTS",
       "min_config": {
@@ -786,22 +602,22 @@
       ],
       "download_links": [
         {
-          "label": "Download APK · APKVision Server 1 65.65 MB · Full · APK",
-          "url": "https://dl.apkvision.org/fight-night-champion/Fight-Night-Champion-v4.1.0-apex-APKVISION.apk?v=49f91f7a7ca8e4ad",
+          "label": "Download APK · APKVision Server 1 79.27 MB · Full · APK",
+          "url": "https://dl.apkvision.org/fight-night-champion/Fight-Night-Champion-v3.2.0-APKVISION.apk?v=8b508ea350e031b5",
           "type": "apk",
           "file": "APK",
-          "button": "Download APK v4.1.0 apex 65.65 MB · Full APK",
+          "button": "Download APK v3.2.0 79.27 MB · Full APK",
           "verified": true,
           "status": 200,
-          "bytes": 68837292,
-          "size": "65.65 MB"
+          "bytes": 83122599,
+          "size": "79.27 MB"
         },
         {
           "label": "Download OBB / Cache · APKVision Server 1 5.37 GB · ZIP",
           "url": "https://dl.apkvision.net/fight-night-champion/Fight-Night-Champion-apkvision.zip",
           "type": "obb",
           "file": "ZIP",
-          "button": "Download OBB/Cache v4.1.0 apex 5.37 GB OBB",
+          "button": "Download OBB/Cache v3.2.0 5.37 GB OBB",
           "verified": true,
           "status": 200,
           "bytes": 5765730966,
@@ -812,7 +628,7 @@
           "url": "https://dl2.apkvision.net/fight-night-champion/Fight-Night-Champion-apkvision.zip",
           "type": "obb",
           "file": "ZIP",
-          "button": "Download OBB/Cache v4.1.0 apex 5.37 GB OBB",
+          "button": "Download OBB/Cache v3.2.0 5.37 GB OBB",
           "verified": true,
           "status": 200,
           "bytes": 5765730966,
@@ -821,18 +637,18 @@
       ],
       "size_candidates": [
         {
-          "text": "Download APK v4.1.0 apex 65.65 MB · Full APK",
-          "size": "65.65 MB"
+          "text": "Download APK v3.2.0 79.27 MB · Full APK",
+          "size": "79.27 MB"
         },
         {
-          "text-obb": "Download OBB/Cache v4.1.0 apex 5.37 GB OBB",
+          "text-obb": "Download OBB/Cache v3.2.0 5.37 GB OBB",
           "size-obb": "5.37 GB"
         }
       ],
-      "download_size": "65.65 MB",
+      "download_size": "79.27 MB",
       "obb_expected": true,
-      "emu_link": "https://dl.apkvision.org/fight-night-champion/Fight-Night-Champion-v4.1.0-apex-APKVISION.apk?v=49f91f7a7ca8e4ad",
-      "direct_apk": "https://dl.apkvision.org/fight-night-champion/Fight-Night-Champion-v4.1.0-apex-APKVISION.apk?v=49f91f7a7ca8e4ad",
+      "emu_link": "https://dl.apkvision.org/fight-night-champion/Fight-Night-Champion-v3.2.0-APKVISION.apk?v=8b508ea350e031b5",
+      "direct_apk": "https://dl.apkvision.org/fight-night-champion/Fight-Night-Champion-v3.2.0-APKVISION.apk?v=8b508ea350e031b5",
       "obb_link": "https://dl.apkvision.net/fight-night-champion/Fight-Night-Champion-apkvision.zip",
       "data_links": [
         {
@@ -851,7 +667,7 @@
       "steam_appid": null,
       "shots_ok": false,
       "links_ok": true,
-      "new_game_status": false
+      "new_game_status": true
     },
     {
       "thumbnail": "https://apkvision.org/wp-content/uploads/2026/12/need_for_speed_hot_pursuit-square_1-140x140.jpg",
@@ -860,17 +676,17 @@
       "url": "https://apkvision.org/games/racing/need-for-speed-hot-pursuit-remastered-136407/",
       "genre": "racing",
       "edition": "Full",
-      "version": "v2.1.2",
+      "version": "v2.1.1",
       "description": "Need for Speed Hot Pursuit Remastered is a high-speed arcade racing game that puts players behind the wheels of some of the world's most powerful",
       "short_description": "Need for Speed Hot Pursuit Remastered is a high-speed arcade racing game that puts players behind the wheels of some of the world's most powerful",
       "rating": {
-        "value": 4.43,
-        "votes": 84,
+        "value": 4.4,
+        "votes": 80,
         "scale": 5
       },
       "works_percent": {
-        "votes": 42,
-        "percent": 81
+        "votes": 14,
+        "percent": 79
       },
       "developer": "Stellar Entertainment",
       "min_config": {
@@ -972,7 +788,7 @@
       "obb_missing": false,
       "shots_ok": true,
       "links_ok": true,
-      "new_game_status": false
+      "new_game_status": true
     },
     {
       "thumbnail": "https://apkvision.org/wp-content/uploads/2026/12/coffee-talk-episode-2-hibiscus-butterfly-140x140.avif",
@@ -1035,7 +851,7 @@
       "obb_missing": false,
       "shots_ok": true,
       "links_ok": true,
-      "new_game_status": false
+      "new_game_status": true
     },
     {
       "thumbnail": "https://apkvision.org/wp-content/uploads/2026/12/drakengard-3-140x140.jpg",
@@ -1044,17 +860,17 @@
       "url": "https://apkvision.org/games/drakengard-3-136403/",
       "genre": null,
       "edition": "Full",
-      "version": "v0.7.1",
+      "version": "v0.7.0",
       "description": "Drakengard 3 is a dark fantasy action RPG that follows Zero, a mysterious warrior determined to eliminate her five sisters, powerful beings known as",
       "short_description": "Drakengard 3 is a dark fantasy action RPG that follows Zero, a mysterious warrior determined to eliminate her five sisters, powerful beings known as",
       "rating": {
-        "value": 3.78,
-        "votes": 45,
+        "value": 3.72,
+        "votes": 43,
         "scale": 5
       },
       "works_percent": {
-        "votes": 6,
-        "percent": 83
+        "votes": 0,
+        "percent": 0
       },
       "developer": "SQUARE ENIX",
       "min_config": {
@@ -1133,7 +949,7 @@
       "steam_appid": null,
       "shots_ok": false,
       "links_ok": true,
-      "new_game_status": false
+      "new_game_status": true
     },
     {
       "thumbnail": "https://apkvision.org/wp-content/uploads/2026/12/mortal_kombat_1-square-140x140.jpg",
@@ -1255,7 +1071,7 @@
       "steam_appid": 1971870,
       "shots_ok": true,
       "links_ok": true,
-      "new_game_status": false
+      "new_game_status": true
     },
     {
       "thumbnail": "https://apkvision.org/wp-content/uploads/2026/12/previewfile_2031143435-140x140.jpg",
@@ -1355,7 +1171,7 @@
       "obb_missing": false,
       "shots_ok": true,
       "links_ok": true,
-      "new_game_status": false
+      "new_game_status": true
     },
     {
       "thumbnail": "https://apkvision.org/wp-content/uploads/2026/12/product-burnout-paradise-remastered-1752663859648-140x140.webp",
@@ -1364,16 +1180,16 @@
       "url": "https://apkvision.org/games/racing/burnout-paradise-remastered-136397/",
       "genre": "racing",
       "edition": "Full",
-      "version": "v2.0.2",
+      "version": "v2.0.1",
       "description": "Burnout Paradise Remastered is an open-world arcade racing game that puts players behind the wheel in the sprawling city of Paradise City, where speed,",
       "short_description": "Burnout Paradise Remastered is an open-world arcade racing game that puts players behind the wheel in the sprawling city of Paradise City, where speed,",
       "rating": {
-        "value": 4.45,
-        "votes": 87,
+        "value": 4.49,
+        "votes": 86,
         "scale": 5
       },
       "works_percent": {
-        "votes": 18,
+        "votes": 3,
         "percent": 67
       },
       "developer": "Stellar Entertainment",
@@ -1453,7 +1269,7 @@
       "obb_missing": false,
       "shots_ok": true,
       "links_ok": true,
-      "new_game_status": false
+      "new_game_status": true
     },
     {
       "thumbnail": "https://apkvision.org/wp-content/uploads/2026/12/mouthwashing-140x140.png",
@@ -1517,7 +1333,7 @@
       "steam_appid": 2475490,
       "shots_ok": true,
       "links_ok": true,
-      "new_game_status": false
+      "new_game_status": true
     },
     {
       "thumbnail": "https://apkvision.org/wp-content/uploads/2026/12/bomb_rush_cyberfunk-square_1-140x140.jpg",

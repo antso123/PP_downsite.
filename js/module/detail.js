@@ -14,7 +14,7 @@ async function getDetail() {
   // background-repeat: no-repeat;
   // background-size: contain;
   // height: 300px;
-  document.title = jeu.title
+  document.title = jeu.title;
 
   const box1 = document.querySelector(".box-img-1");
   // const img1 = jeu.images[0]
@@ -22,35 +22,34 @@ async function getDetail() {
   box1.style.backgroundRepeat = "no-repeat";
   box1.style.backgroundSize = "100%";
   box1.onclick = () => {
-    window.location.href = `${jeu.images[0]}`
-  }
+    window.location.href = `${jeu.images[0]}`;
+  };
 
   const box2 = document.querySelector(".box-img-2");
   box2.style.backgroundImage = `url("${jeu.images[1]}")`;
   box2.style.backgroundRepeat = "no-repeat";
   box2.style.backgroundSize = "100%";
-   box2.onclick = () => {
-    window.location.href = `${jeu.images[1]}`
-  }
+  box2.onclick = () => {
+    window.location.href = `${jeu.images[1]}`;
+  };
 
   const box3 = document.querySelector(".box-img-3");
   box3.style.backgroundImage = `url("${jeu.images[2]}")`;
   box3.style.backgroundRepeat = "no-repeat";
   box3.style.backgroundSize = "100%";
-   box3.onclick = () => {
-    window.location.href = `${jeu.images[2]}`
-  }
+  box3.onclick = () => {
+    window.location.href = `${jeu.images[2]}`;
+  };
 
   const box4 = document.querySelector(".box-img-4");
   box4.style.backgroundImage = `url("${jeu.images[3]}")`;
   box4.style.backgroundRepeat = "no-repeat";
   box4.style.backgroundSize = "100%";
-   box4.onclick = () => {
-    window.location.href = `${jeu.images[3]}`
-  }
+  box4.onclick = () => {
+    window.location.href = `${jeu.images[3]}`;
+  };
   console.log(box1);
   console.log(jeu.images[0]);
-
 
   document.querySelector("#d-img").style.backgroundImage =
     `url("${jeu.thumbnail}")`;
@@ -198,8 +197,10 @@ async function getDetail() {
       linksIso[0]?.url ||
       linksRar[0]?.url;
   });
+  // Seulement sur vercel pas sur localhost
   downEmu.addEventListener("click", () => {
-    window.location.href = "../api/downapk?url=" + encodeURIComponent(linksApks?.url);
+    window.location.href =
+      "../api/downapk?url=" + encodeURIComponent(linksApks?.url);
   });
   downDll.addEventListener("click", () => {
     window.location.href = linksDll[0].url;
@@ -233,14 +234,21 @@ revealElSpect.forEach((el) => {
   observer.observe(el);
 });
 
-const btnTop = document.querySelector(".control-top")
-window.addEventListener("scroll" , asignTop)
-
+const btnTop = document.querySelector(".control-top");
+window.addEventListener("scroll", asignTop);
+btnTop.addEventListener("click", scrollToTop);
 
 function asignTop() {
- if ( window.scrollY > 300) {
-  btnTop.classList.add("active")
- }else{
-  btnTop.classList.remove("active")
- }
+  if (window.scrollY > 300) {
+    btnTop.classList.add("active");
+  } else {
+    btnTop.classList.remove("active");
+  }
 }
+function scrollToTop(e) {
+  e.preventDefault();
+  window.scrollTo({
+    top: 0,
+    behavior: "smooth",
+  });
+};
