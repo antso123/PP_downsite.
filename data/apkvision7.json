@@ -1,7 +1,69 @@
 {
   "source": "https://apkvision.org/ports/",
-  "total_games": 414,
+  "total_games": 415,
   "games": [
+    {
+      "thumbnail": "https://apkvision.org/wp-content/uploads/2026/11/need-for-speed-hot-pursuit-2-140x140.jpg",
+      "id": 136465,
+      "title": "Need for Speed: Hot Pursuit 2",
+      "url": "https://apkvision.org/games/racing/need-for-speed-hot-pursuit-2-136465/",
+      "genre": "racing",
+      "edition": "Full",
+      "version": "v1.03",
+      "description": "Need for Speed: Hot Pursuit 2 is a classic arcade racing game that combines high-speed competition with thrilling police chases. Get behind the wheel of",
+      "short_description": "Need for Speed: Hot Pursuit 2 is a classic arcade racing game that combines high-speed competition with thrilling police chases. Get behind the wheel of",
+      "rating": {
+        "value": 3.5,
+        "votes": 2,
+        "scale": 5
+      },
+      "works_percent": {
+        "votes": 0,
+        "percent": 0
+      },
+      "developer": "ELECTRONIC ARTS",
+      "min_config": {
+        "os_version": "Android 5.0",
+        "other_requirements": [
+          "arm64-v8a"
+        ]
+      },
+      "images": [
+        "https://img.apkvision.org/need-for-speed-hot-pursuit-2/need-for-speed-hot-pursuit-2-1.webp",
+        "https://img.apkvision.org/need-for-speed-hot-pursuit-2/need-for-speed-hot-pursuit-2-2.webp",
+        "https://img.apkvision.org/need-for-speed-hot-pursuit-2/need-for-speed-hot-pursuit-2-3.webp"
+      ],
+      "download_links": [
+        {
+          "label": "Download APK · APKVision Server 1 352.12 MB · Full · APK",
+          "url": "https://dl.apkvision.org/need-for-speed-hot-pursuit-2/NFS-Hot-Pursuit-2-v1.03-APKVISION.apk",
+          "type": "apk",
+          "file": "APK",
+          "button": "Download APK v1.03 352.12 MB · Full APK",
+          "verified": true,
+          "status": 200,
+          "bytes": 369224541,
+          "size": "352.12 MB"
+        }
+      ],
+      "size_candidates": [
+        {
+          "text": "Download APK v1.03 352.12 MB · Full APK",
+          "size": "352.12 MB"
+        }
+      ],
+      "download_size": "352.12 MB",
+      "obb_expected": false,
+      "emu_link": "https://dl.apkvision.org/need-for-speed-hot-pursuit-2/NFS-Hot-Pursuit-2-v1.03-APKVISION.apk",
+      "direct_apk": "https://dl.apkvision.org/need-for-speed-hot-pursuit-2/NFS-Hot-Pursuit-2-v1.03-APKVISION.apk",
+      "obb_link": null,
+      "data_links": [],
+      "has_data_files": false,
+      "obb_missing": false,
+      "shots_ok": true,
+      "links_ok": true,
+      "new_game_status": true
+    },
     {
       "thumbnail": "https://apkvision.org/wp-content/uploads/2026/12/ufc-undisputed-3-140x140.webp",
       "id": 136449,
@@ -120,7 +182,7 @@
       "steam_appid": null,
       "shots_ok": false,
       "links_ok": true,
-      "new_game_status": true
+      "new_game_status": false
     },
     {
       "thumbnail": "https://apkvision.org/wp-content/uploads/2026/12/cast-n-chill-140x140.jpg",
@@ -184,7 +246,7 @@
       "steam_appid": 3483740,
       "shots_ok": true,
       "links_ok": true,
-      "new_game_status": true
+      "new_game_status": false
     },
     {
       "thumbnail": "https://apkvision.org/wp-content/uploads/2026/12/risen-140x140.png",
