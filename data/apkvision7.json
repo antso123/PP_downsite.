@@ -1,7 +1,210 @@
 {
   "source": "https://apkvision.org/ports/",
-  "total_games": 422,
+  "total_games": 424,
   "games": [
+    {
+      "thumbnail": "https://apkvision.org/wp-content/uploads/2026/12/silent-hill-downpour-140x140.jpg",
+      "id": 136498,
+      "title": "Silent Hill: Downpour",
+      "url": "https://apkvision.org/games/adventure/silent-hill-downpour-136498/",
+      "genre": "adventure",
+      "edition": "Full",
+      "version": "v1.0.1",
+      "description": "Silent Hill: Downpour follows Murphy Pendleton after a prison transport crash leaves him stranded near Silent Hill. Explore the fogbound town, piece",
+      "short_description": "Silent Hill: Downpour follows Murphy Pendleton after a prison transport crash leaves him stranded near Silent Hill. Explore the fogbound town, piece",
+      "rating": {
+        "value": 4.32,
+        "votes": 44,
+        "scale": 5
+      },
+      "works_percent": {
+        "votes": 80,
+        "percent": 78
+      },
+      "developer": "Vatra Games",
+      "min_config": {
+        "os_version": "Android 11",
+        "other_requirements": [
+          "arm64-v8a"
+        ]
+      },
+      "images": [
+        "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2947440/93e420a6665b42229735a3495b86bd35b7cb8c53/ss_93e420a6665b42229735a3495b86bd35b7cb8c53.1920x1080.jpg?t=1770169624",
+        "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2947440/fdfc1171e15f271eb16750cd0e5575e5e312a6af/ss_fdfc1171e15f271eb16750cd0e5575e5e312a6af.1920x1080.jpg?t=1770169624",
+        "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2947440/212938a6419ccb6f2d2b6bdfe9c09a2600b7d846/ss_212938a6419ccb6f2d2b6bdfe9c09a2600b7d846.1920x1080.jpg?t=1770169624",
+        "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2947440/596675f3269d51ef397a7db04a08199fe1987ff1/ss_596675f3269d51ef397a7db04a08199fe1987ff1.1920x1080.jpg?t=1770169624"
+      ],
+      "download_links": [
+        {
+          "label": "Download APK · APKVision Server 1 71.89 MB · Full · APK",
+          "url": "https://dl.apkvision.org/silent-hill-downpour/Silent-Hill-Downpour-v1.0.1-APKVISION.apk",
+          "type": "apk",
+          "file": "APK",
+          "button": "Download APK v1.0.1 71.89 MB · Full APK",
+          "verified": true,
+          "status": 200,
+          "bytes": 75387078,
+          "size": "71.89 MB"
+        },
+        {
+          "label": "Download OBB / Cache · APKVision Server 1 4.46 GB · ZIP",
+          "url": "https://dl.apkvision.net/silent-hill-downpour/silent-hill-downpour-apkvision.zip",
+          "type": "obb",
+          "file": "ZIP",
+          "button": "Download OBB/Cache v1.0.1 4.46 GB OBB",
+          "verified": true,
+          "status": 200,
+          "bytes": 4792274189,
+          "size": "4.46 GB"
+        },
+        {
+          "label": "Download OBB / Cache · APKVision Server 2 4.46 GB · ZIP",
+          "url": "https://dl2.apkvision.net/silent-hill-downpour/silent-hill-downpour-apkvision.zip",
+          "type": "obb",
+          "file": "ZIP",
+          "button": "Download OBB/Cache v1.0.1 4.46 GB OBB",
+          "verified": true,
+          "status": 200,
+          "bytes": 4792274189,
+          "size": "4.46 GB"
+        }
+      ],
+      "size_candidates": [
+        {
+          "text": "Download APK v1.0.1 71.89 MB · Full APK",
+          "size": "71.89 MB"
+        },
+        {
+          "text-obb": "Download OBB/Cache v1.0.1 4.46 GB OBB",
+          "size-obb": "4.46 GB"
+        }
+      ],
+      "download_size": "71.89 MB",
+      "obb_expected": true,
+      "emu_link": "https://dl.apkvision.org/silent-hill-downpour/Silent-Hill-Downpour-v1.0.1-APKVISION.apk",
+      "direct_apk": "https://dl.apkvision.org/silent-hill-downpour/Silent-Hill-Downpour-v1.0.1-APKVISION.apk",
+      "obb_link": "https://dl.apkvision.net/silent-hill-downpour/silent-hill-downpour-apkvision.zip",
+      "data_links": [
+        {
+          "type": "ZIP",
+          "role": "obb",
+          "size": "4.46 GB",
+          "bytes": 4792274189,
+          "url": "https://dl.apkvision.net/silent-hill-downpour/silent-hill-downpour-apkvision.zip",
+          "mirror": "https://dl2.apkvision.net/silent-hill-downpour/silent-hill-downpour-apkvision.zip",
+          "verified": true,
+          "label": "Download OBB / Cache · APKVision Server 1 4.46 GB · ZIP"
+        }
+      ],
+      "has_data_files": true,
+      "obb_missing": false,
+      "steam_appid": 2947440,
+      "shots_ok": true,
+      "links_ok": true,
+      "new_game_status": true
+    },
+    {
+      "thumbnail": "https://apkvision.org/wp-content/uploads/2026/12/assassins-creed-brotherhood-140x140.webp",
+      "id": 136497,
+      "title": "Assassin’s Creed: Brotherhood",
+      "url": "https://apkvision.org/games/action/assassins-creed-brotherhood-136497/",
+      "genre": "action",
+      "edition": "Full",
+      "version": "1.0.0",
+      "description": "Assassin's Creed: Brotherhood is an open-world action-adventure game set in Renaissance Italy. Continue the story of Ezio Auditore as he travels to Rome",
+      "short_description": "Assassin's Creed: Brotherhood is an open-world action-adventure game set in Renaissance Italy. Continue the story of Ezio Auditore as he travels to Rome",
+      "rating": {
+        "value": 4.36,
+        "votes": 84,
+        "scale": 5
+      },
+      "works_percent": {
+        "votes": 43,
+        "percent": 60
+      },
+      "developer": "Ubisoft Montreal",
+      "min_config": {
+        "os_version": "Android 10+",
+        "other_requirements": [
+          "arm64-v8a",
+          "armeabi-v7a"
+        ]
+      },
+      "images": [
+        "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/48190/ss_412a6e71dcafa32ba9165d329cbd97e8669e0df4.1920x1080.jpg?t=1794343868",
+        "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/48190/ss_b5fd8f198c7fdaa80e064039abc5b38238a5cef0.1920x1080.jpg?t=1794343868",
+        "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/48190/ss_69a80289cc74d51d1edd016c1fbf9766ea63126b.1920x1080.jpg?t=1794343868",
+        "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/48190/ss_a1ab5dde9d3b5f790f176b591bd43a13c5b18fc6.1920x1080.jpg?t=1794343868"
+      ],
+      "download_links": [
+        {
+          "label": "Download APK · APKVision Server 1 120.53 MB · Full · APK",
+          "url": "https://dl.apkvision.org/assassins-creed-brotherhood/Assassins-Creed-Brotherhood-v2.1.0-fix-APKVISION.apk?v=435b87dbedc1a770",
+          "type": "apk",
+          "file": "APK",
+          "button": "Download APK v2.1.0 fix 120.53 MB · Full APK",
+          "verified": true,
+          "status": 200,
+          "bytes": 126384818,
+          "size": "120.53 MB"
+        },
+        {
+          "label": "Download OBB / Cache · APKVision Server 1 7.11 GB · 7Z",
+          "url": "https://dl.apkvision.net/assassins-creed-brotherhood/Assassins-Creed-Brotherhood-apkvision.7z",
+          "type": "obb",
+          "file": "7Z",
+          "button": "Download OBB/Cache v2.1.0 fix 7.11 GB OBB",
+          "verified": true,
+          "status": 200,
+          "bytes": 7634365415,
+          "size": "7.11 GB"
+        },
+        {
+          "label": "Download OBB / Cache · APKVision Server 2 7.11 GB · 7Z",
+          "url": "https://dl2.apkvision.net/assassins-creed-brotherhood/Assassins-Creed-Brotherhood-apkvision.7z",
+          "type": "obb",
+          "file": "7Z",
+          "button": "Download OBB/Cache v2.1.0 fix 7.11 GB OBB",
+          "verified": true,
+          "status": 200,
+          "bytes": 7634365415,
+          "size": "7.11 GB"
+        }
+      ],
+      "size_candidates": [
+        {
+          "text": "Download APK v2.1.0 fix 120.53 MB · Full APK",
+          "size": "120.53 MB"
+        },
+        {
+          "text-obb": "Download OBB/Cache v2.1.0 fix 7.11 GB OBB",
+          "size-obb": "7.11 GB"
+        }
+      ],
+      "download_size": "120.53 MB",
+      "obb_expected": true,
+      "emu_link": "https://dl.apkvision.org/assassins-creed-brotherhood/Assassins-Creed-Brotherhood-v2.1.0-fix-APKVISION.apk?v=435b87dbedc1a770",
+      "direct_apk": "https://dl.apkvision.org/assassins-creed-brotherhood/Assassins-Creed-Brotherhood-v2.1.0-fix-APKVISION.apk?v=435b87dbedc1a770",
+      "obb_link": "https://dl.apkvision.net/assassins-creed-brotherhood/Assassins-Creed-Brotherhood-apkvision.7z",
+      "data_links": [
+        {
+          "type": "7Z",
+          "role": "obb",
+          "size": "7.11 GB",
+          "bytes": 7634365415,
+          "url": "https://dl.apkvision.net/assassins-creed-brotherhood/Assassins-Creed-Brotherhood-apkvision.7z",
+          "mirror": "https://dl2.apkvision.net/assassins-creed-brotherhood/Assassins-Creed-Brotherhood-apkvision.7z",
+          "verified": true,
+          "label": "Download OBB / Cache · APKVision Server 1 7.11 GB · 7Z"
+        }
+      ],
+      "has_data_files": true,
+      "obb_missing": false,
+      "steam_appid": 48190,
+      "shots_ok": true,
+      "links_ok": true,
+      "new_game_status": true
+    },
     {
       "thumbnail": "https://apkvision.org/wp-content/uploads/2026/12/2048x2048bb-1-140x140.png",
       "id": 136495,
@@ -63,7 +266,7 @@
       "obb_missing": false,
       "shots_ok": true,
       "links_ok": true,
-      "new_game_status": true
+      "new_game_status": false
     },
     {
       "thumbnail": "https://apkvision.org/wp-content/uploads/2026/12/batman-arkham-origins-port-140x140.png",
@@ -72,21 +275,21 @@
       "url": "https://apkvision.org/games/action/batman-arkham-origins-port-136490/",
       "genre": "action",
       "edition": "Full",
-      "version": "v0.1.2",
+      "version": "v0.1.3",
       "description": "Batman: Arkham Origins is an open-world action-adventure game that follows a younger Bruce Wayne during his early years as Batman. Set in Gotham City on",
       "short_description": "Batman: Arkham Origins is an open-world action-adventure game that follows a younger Bruce Wayne during his early years as Batman. Set in Gotham City on",
       "rating": {
-        "value": 4.35,
-        "votes": 65,
+        "value": 4.29,
+        "votes": 87,
         "scale": 5
       },
       "works_percent": {
-        "votes": 169,
-        "percent": 56
+        "votes": 88,
+        "percent": 58
       },
       "developer": "WB Games Montréal",
       "min_config": {
-        "os_version": "Android 5.0",
+        "os_version": "Android 11",
         "other_requirements": [
           "arm64-v8a"
         ]
@@ -100,34 +303,70 @@
       "download_links": [
         {
           "label": "Download APK · APKVision Server 1 67.07 MB · Full · APK",
-          "url": "https://dl.apkvision.org/batman-arkham-origins-port/Batman-Arkham-Origins-v0.1.2-APKVISION.apk?v=19599e90af670b33",
+          "url": "https://dl.apkvision.org/batman-arkham-origins-port/Batman-Arkham-Origins-v0.1.3-APKVISION.apk?v=e8d5d23aeb4089ea",
           "type": "apk",
           "file": "APK",
-          "button": "Download APK v0.1.2 67.07 MB · Full APK",
+          "button": "Download APK v0.1.3 67.07 MB · Full APK",
           "verified": true,
           "status": 200,
           "bytes": 70332124,
           "size": "67.07 MB"
+        },
+        {
+          "label": "Download OBB / Cache · APKVision Server 1 9.18 GB · 7Z",
+          "url": "https://dl.apkvision.net/batman-arkham-origins-port/ArkhamOrigins-apkvision.7z",
+          "type": "obb",
+          "file": "7Z",
+          "button": "Download OBB/Cache v0.1.3 9.18 GB OBB",
+          "verified": true,
+          "status": 200,
+          "bytes": 9862101514,
+          "size": "9.18 GB"
+        },
+        {
+          "label": "Download OBB / Cache · APKVision Server 2 9.18 GB · 7Z",
+          "url": "https://dl2.apkvision.net/batman-arkham-origins-port/ArkhamOrigins-apkvision.7z",
+          "type": "obb",
+          "file": "7Z",
+          "button": "Download OBB/Cache v0.1.3 9.18 GB OBB",
+          "verified": true,
+          "status": 200,
+          "bytes": 9862101514,
+          "size": "9.18 GB"
         }
       ],
       "size_candidates": [
         {
-          "text": "Download APK v0.1.2 67.07 MB · Full APK",
+          "text": "Download APK v0.1.3 67.07 MB · Full APK",
           "size": "67.07 MB"
+        },
+        {
+          "text-obb": "Download OBB/Cache v0.1.3 9.18 GB OBB",
+          "size-obb": "9.18 GB"
         }
       ],
       "download_size": "67.07 MB",
-      "obb_expected": false,
-      "emu_link": "https://dl.apkvision.org/batman-arkham-origins-port/Batman-Arkham-Origins-v0.1.2-APKVISION.apk?v=19599e90af670b33",
-      "direct_apk": "https://dl.apkvision.org/batman-arkham-origins-port/Batman-Arkham-Origins-v0.1.2-APKVISION.apk?v=19599e90af670b33",
-      "obb_link": null,
-      "data_links": [],
-      "has_data_files": false,
+      "obb_expected": true,
+      "emu_link": "https://dl.apkvision.org/batman-arkham-origins-port/Batman-Arkham-Origins-v0.1.3-APKVISION.apk?v=e8d5d23aeb4089ea",
+      "direct_apk": "https://dl.apkvision.org/batman-arkham-origins-port/Batman-Arkham-Origins-v0.1.3-APKVISION.apk?v=e8d5d23aeb4089ea",
+      "obb_link": "https://dl.apkvision.net/batman-arkham-origins-port/ArkhamOrigins-apkvision.7z",
+      "data_links": [
+        {
+          "type": "7Z",
+          "role": "obb",
+          "size": "9.18 GB",
+          "bytes": 9862101514,
+          "url": "https://dl.apkvision.net/batman-arkham-origins-port/ArkhamOrigins-apkvision.7z",
+          "mirror": "https://dl2.apkvision.net/batman-arkham-origins-port/ArkhamOrigins-apkvision.7z",
+          "verified": true,
+          "label": "Download OBB / Cache · APKVision Server 1 9.18 GB · 7Z"
+        }
+      ],
+      "has_data_files": true,
       "obb_missing": false,
-      "steam_appid": 209000,
       "shots_ok": true,
       "links_ok": true,
-      "new_game_status": true
+      "new_game_status": false
     },
     {
       "thumbnail": "https://apkvision.org/wp-content/uploads/2026/12/shadow_of_the_tomb_raider-square-140x140.png",
@@ -248,7 +487,7 @@
       "obb_missing": false,
       "shots_ok": true,
       "links_ok": true,
-      "new_game_status": true
+      "new_game_status": false
     },
     {
       "thumbnail": "https://apkvision.org/wp-content/uploads/2026/12/1200x630bb-140x140.png",
@@ -348,7 +587,7 @@
       "obb_missing": false,
       "shots_ok": true,
       "links_ok": true,
-      "new_game_status": true
+      "new_game_status": false
     },
     {
       "thumbnail": "https://apkvision.org/wp-content/uploads/2026/12/dishonored-square_1-140x140.jpg",
@@ -470,7 +709,7 @@
       "steam_appid": 205100,
       "shots_ok": true,
       "links_ok": true,
-      "new_game_status": true
+      "new_game_status": false
     },
     {
       "thumbnail": "https://apkvision.org/wp-content/uploads/2026/12/2048x2048bb-140x140.png",
@@ -533,7 +772,7 @@
       "obb_missing": false,
       "shots_ok": true,
       "links_ok": true,
-      "new_game_status": true
+      "new_game_status": false
     },
     {
       "thumbnail": "https://apkvision.org/wp-content/uploads/2026/12/ori_and_the_blind_forest_definitive_edition-square-140x140.jpg",
@@ -634,7 +873,7 @@
       "steam_appid": 387290,
       "shots_ok": true,
       "links_ok": true,
-      "new_game_status": true
+      "new_game_status": false
     },
     {
       "thumbnail": "https://apkvision.org/wp-content/uploads/2026/11/need-for-speed-hot-pursuit-2-140x140.jpg",
