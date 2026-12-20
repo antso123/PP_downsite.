@@ -1,7 +1,802 @@
 {
   "source": "https://apkvision.org/ports/",
-  "total_games": 424,
+  "total_games": 433,
   "games": [
+    {
+      "thumbnail": "https://apkvision.org/wp-content/uploads/2026/12/batman-arkham-asylum-140x140.webp",
+      "id": 136526,
+      "title": "Batman: Arkham Asylum",
+      "url": "https://apkvision.org/games/action/batman-arkham-asylum-136526/",
+      "genre": "action",
+      "edition": "Full",
+      "version": "v0.1.0",
+      "description": "Batman: Arkham Asylum is a third-person action-adventure game that follows the Dark Knight as he faces a dangerous uprising inside Gotham City's infamous",
+      "short_description": "Batman: Arkham Asylum is a third-person action-adventure game that follows the Dark Knight as he faces a dangerous uprising inside Gotham City's infamous",
+      "rating": {
+        "value": 4.39,
+        "votes": 77,
+        "scale": 5
+      },
+      "works_percent": {
+        "votes": 81,
+        "percent": 78
+      },
+      "developer": "Rocksteady Studios",
+      "min_config": {
+        "os_version": "Android 11",
+        "other_requirements": [
+          "arm64-v8a"
+        ]
+      },
+      "images": [
+        "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/35140/ss_7c61451755b28ffd5254a22aa9a43003d9896b89.1920x1080.jpg?t=1794604349",
+        "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/35140/ss_312e1fccf930e7aad2a531727c4280f05a22c73c.1920x1080.jpg?t=1794604349",
+        "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/35140/ss_ff136f39374639b8e407724be1566fbfb9506113.1920x1080.jpg?t=1794604349",
+        "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/35140/ss_5e7c44cb994f2de4acdddd558441b172188d6034.1920x1080.jpg?t=1794604349"
+      ],
+      "download_links": [
+        {
+          "label": "Download APK · APKVision Server 1 79.76 MB · Full · APK",
+          "url": "https://dl.apkvision.org/batman-arkham-asylum/Batman-Arkham-Asylum-v0.1.0-APKVISION.apk",
+          "type": "apk",
+          "file": "APK",
+          "button": "Download APK v0.1.0 79.76 MB · Full APK",
+          "verified": true,
+          "status": 200,
+          "bytes": 83635881,
+          "size": "79.76 MB"
+        },
+        {
+          "label": "Download OBB / Cache · APKVision Server 1 6.23 GB · 7Z",
+          "url": "https://dl.apkvision.net/batman-arkham-asylum/arkhamasylum-apkvision.7z",
+          "type": "obb",
+          "file": "7Z",
+          "button": "Download OBB/Cache v0.1.0 6.23 GB OBB",
+          "verified": true,
+          "status": 200,
+          "bytes": 6684789442,
+          "size": "6.23 GB"
+        },
+        {
+          "label": "Download OBB / Cache · APKVision Server 2 6.23 GB · 7Z",
+          "url": "https://dl2.apkvision.net/batman-arkham-asylum/arkhamasylum-apkvision.7z",
+          "type": "obb",
+          "file": "7Z",
+          "button": "Download OBB/Cache v0.1.0 6.23 GB OBB",
+          "verified": true,
+          "status": 200,
+          "bytes": 6684789442,
+          "size": "6.23 GB"
+        }
+      ],
+      "size_candidates": [
+        {
+          "text": "Download APK v0.1.0 79.76 MB · Full APK",
+          "size": "79.76 MB"
+        },
+        {
+          "text-obb": "Download OBB/Cache v0.1.0 6.23 GB OBB",
+          "size-obb": "6.23 GB"
+        }
+      ],
+      "download_size": "79.76 MB",
+      "obb_expected": true,
+      "emu_link": "https://dl.apkvision.org/batman-arkham-asylum/Batman-Arkham-Asylum-v0.1.0-APKVISION.apk",
+      "direct_apk": "https://dl.apkvision.org/batman-arkham-asylum/Batman-Arkham-Asylum-v0.1.0-APKVISION.apk",
+      "obb_link": "https://dl.apkvision.net/batman-arkham-asylum/arkhamasylum-apkvision.7z",
+      "data_links": [
+        {
+          "type": "7Z",
+          "role": "obb",
+          "size": "6.23 GB",
+          "bytes": 6684789442,
+          "url": "https://dl.apkvision.net/batman-arkham-asylum/arkhamasylum-apkvision.7z",
+          "mirror": "https://dl2.apkvision.net/batman-arkham-asylum/arkhamasylum-apkvision.7z",
+          "verified": true,
+          "label": "Download OBB / Cache · APKVision Server 1 6.23 GB · 7Z"
+        }
+      ],
+      "has_data_files": true,
+      "obb_missing": false,
+      "steam_appid": 35140,
+      "shots_ok": true,
+      "links_ok": true,
+      "new_game_status": true
+    },
+    {
+      "thumbnail": "https://apkvision.org/wp-content/uploads/2026/12/dying-light-platinum-edition-140x140.jpg",
+      "id": 136524,
+      "title": "Dying LIGHT: Platinum Edition",
+      "url": "https://apkvision.org/games/action/dying-light-platinum-edition-136524/",
+      "genre": "action",
+      "edition": "Full",
+      "version": "v1.0.0 rebuild",
+      "description": "Dying Light: Platinum Edition is an open-world survival horror game set in the zombie-infested city of Harran. Play as Kyle Crane, an undercover operative",
+      "short_description": "Dying Light: Platinum Edition is an open-world survival horror game set in the zombie-infested city of Harran. Play as Kyle Crane, an undercover operative",
+      "rating": {
+        "value": 4.07,
+        "votes": 100,
+        "scale": 5
+      },
+      "works_percent": {
+        "votes": 64,
+        "percent": 70
+      },
+      "developer": "Techland",
+      "min_config": {
+        "os_version": "Android 5.0",
+        "other_requirements": [
+          "arm64-v8a",
+          "armeabi-v7a"
+        ]
+      },
+      "images": [
+        "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/239140/ss_1f0dc94f46fa1a953827188188887f6a12911ec2.1920x1080.jpg?t=1793627304",
+        "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/239140/ss_e31d8536ca5c947c8cbf6486473f50c3c27ee255.1920x1080.jpg?t=1793627304",
+        "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/239140/ss_37f8192f3bf85359ddee0b5c2e9a58eaaf6c4026.1920x1080.jpg?t=1793627304",
+        "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/239140/ss_488226f013287012e0feaed2fb7799dbe038fd00.1920x1080.jpg?t=1793627304"
+      ],
+      "download_links": [
+        {
+          "label": "Download APK · APKVision Server 1 77.27 MB · Full · APK",
+          "url": "https://dl.apkvision.org/dying-light-platinum-edition/Dying-Light-Platinum-v1.0.0-rebuild-APKVISION.apk?v=2af3a030f3e8383e",
+          "type": "apk",
+          "file": "APK",
+          "button": "Download APK v1.0.0 rebuild 77.27 MB · Full APK",
+          "verified": true,
+          "status": 200,
+          "bytes": 81028442,
+          "size": "77.27 MB"
+        },
+        {
+          "label": "Download OBB / Cache · APKVision Server 1 16.39 GB · ZIP",
+          "url": "https://dl.apkvision.net/dying-light-platinum-edition/DyingLight-Platinum-apkvision.zip",
+          "type": "obb",
+          "file": "ZIP",
+          "button": "Download OBB/Cache v1.0.0 rebuild 16.39 GB OBB",
+          "verified": true,
+          "status": 200,
+          "bytes": 17598022152,
+          "size": "16.39 GB"
+        },
+        {
+          "label": "Download OBB / Cache · APKVision Server 2 16.39 GB · ZIP",
+          "url": "https://dl2.apkvision.net/dying-light-platinum-edition/DyingLight-Platinum-apkvision.zip",
+          "type": "obb",
+          "file": "ZIP",
+          "button": "Download OBB/Cache v1.0.0 rebuild 16.39 GB OBB",
+          "verified": true,
+          "status": 200,
+          "bytes": 17598022152,
+          "size": "16.39 GB"
+        }
+      ],
+      "size_candidates": [
+        {
+          "text": "Download APK v1.0.0 rebuild 77.27 MB · Full APK",
+          "size": "77.27 MB"
+        },
+        {
+          "text-obb": "Download OBB/Cache v1.0.0 rebuild 16.39 GB OBB",
+          "size-obb": "16.39 GB"
+        }
+      ],
+      "download_size": "77.27 MB",
+      "obb_expected": true,
+      "emu_link": "https://dl.apkvision.org/dying-light-platinum-edition/Dying-Light-Platinum-v1.0.0-rebuild-APKVISION.apk?v=2af3a030f3e8383e",
+      "direct_apk": "https://dl.apkvision.org/dying-light-platinum-edition/Dying-Light-Platinum-v1.0.0-rebuild-APKVISION.apk?v=2af3a030f3e8383e",
+      "obb_link": "https://dl.apkvision.net/dying-light-platinum-edition/DyingLight-Platinum-apkvision.zip",
+      "data_links": [
+        {
+          "type": "ZIP",
+          "role": "obb",
+          "size": "16.39 GB",
+          "bytes": 17598022152,
+          "url": "https://dl.apkvision.net/dying-light-platinum-edition/DyingLight-Platinum-apkvision.zip",
+          "mirror": "https://dl2.apkvision.net/dying-light-platinum-edition/DyingLight-Platinum-apkvision.zip",
+          "verified": true,
+          "label": "Download OBB / Cache · APKVision Server 1 16.39 GB · ZIP"
+        }
+      ],
+      "has_data_files": true,
+      "obb_missing": false,
+      "steam_appid": 239140,
+      "shots_ok": true,
+      "links_ok": true,
+      "new_game_status": true
+    },
+    {
+      "thumbnail": "https://apkvision.org/wp-content/uploads/2026/12/sonic_generations-square-140x140.png",
+      "id": 136518,
+      "title": "Sonic Generations",
+      "url": "https://apkvision.org/games/action/sonic-generations-136518/",
+      "genre": "action",
+      "edition": "Full",
+      "version": "v0.2.13",
+      "description": "Sonic Generations is a fast-paced 3D platformer that celebrates the 20th anniversary of the Sonic the Hedgehog franchise, bringing together two",
+      "short_description": "Sonic Generations is a fast-paced 3D platformer that celebrates the 20th anniversary of the Sonic the Hedgehog franchise, bringing together two",
+      "rating": {
+        "value": 4.2,
+        "votes": 50,
+        "scale": 5
+      },
+      "works_percent": {
+        "votes": 154,
+        "percent": 85
+      },
+      "developer": "SEGA",
+      "min_config": {
+        "os_version": "Android 10",
+        "other_requirements": [
+          "arm64-v8a"
+        ]
+      },
+      "images": [
+        "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/71340/ss_58eb813f7b9c847372420a98d3aed7ed731fb9e2.1920x1080.jpg?t=1762752644",
+        "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/71340/ss_a9c40b56c70350a9c5c0374ad56adcd493fa3461.1920x1080.jpg?t=1762752644",
+        "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/71340/ss_1df5f7201972506e607c84b371a1cc5b3f7ad8a8.1920x1080.jpg?t=1762752644",
+        "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/71340/ss_ddeb53d017933cd4d044f1d25384252fd741f69a.1920x1080.jpg?t=1762752644"
+      ],
+      "download_links": [
+        {
+          "label": "Download APK · APKVision Server 1 77.84 MB · Full · APK",
+          "url": "https://dl.apkvision.org/sonic-generations/Sonic-Generations-v0.2.13-full-apkvision.apk",
+          "type": "apk",
+          "file": "APK",
+          "button": "Download APK v0.2.13 77.84 MB · Full APK",
+          "verified": true,
+          "status": 200,
+          "bytes": 81624713,
+          "size": "77.84 MB"
+        }
+      ],
+      "size_candidates": [
+        {
+          "text": "Download APK v0.2.13 77.84 MB · Full APK",
+          "size": "77.84 MB"
+        }
+      ],
+      "download_size": "77.84 MB",
+      "obb_expected": false,
+      "emu_link": "https://dl.apkvision.org/sonic-generations/Sonic-Generations-v0.2.13-full-apkvision.apk",
+      "direct_apk": "https://dl.apkvision.org/sonic-generations/Sonic-Generations-v0.2.13-full-apkvision.apk",
+      "obb_link": null,
+      "data_links": [],
+      "has_data_files": false,
+      "obb_missing": false,
+      "steam_appid": 71340,
+      "shots_ok": true,
+      "links_ok": true,
+      "new_game_status": true
+    },
+    {
+      "thumbnail": "https://apkvision.org/wp-content/uploads/2026/12/castlevania_lords_of_shadow-square-140x140.png",
+      "id": 136516,
+      "title": "Castlevania: Lords of Shadow – Ultimate Edition",
+      "url": "https://apkvision.org/games/action/castlevania-lords-of-shadow-ultimate-edition-136516/",
+      "genre": "action",
+      "edition": "Full",
+      "version": "vBETA 1.0",
+      "description": "Castlevania: Lords of Shadow – Ultimate Edition is a dark fantasy action-adventure game that reimagines the legendary Castlevania universe with an epic",
+      "short_description": "Castlevania: Lords of Shadow – Ultimate Edition is a dark fantasy action-adventure game that reimagines the legendary Castlevania universe with an epic",
+      "rating": {
+        "value": 4.64,
+        "votes": 67,
+        "scale": 5
+      },
+      "works_percent": {
+        "votes": 214,
+        "percent": 81
+      },
+      "developer": "KONAMI",
+      "min_config": {
+        "os_version": "Android 10",
+        "other_requirements": [
+          "arm64-v8a"
+        ]
+      },
+      "images": [
+        "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/234080/ss_78f2b597d2f76143c4ec263db846208796d0f88c.1920x1080.jpg?t=1737486989",
+        "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/234080/ss_6f393ec09d4d20b9fa8db0575303740156f2d7d4.1920x1080.jpg?t=1737486989",
+        "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/234080/ss_39b05e9277ed44395ebca30778151496a76e31c3.1920x1080.jpg?t=1737486989",
+        "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/234080/ss_696c8249667e454baf02cef0c8048e4d0965d703.1920x1080.jpg?t=1737486989"
+      ],
+      "download_links": [
+        {
+          "label": "Download APK · APKVision Server 1 78.94 MB · Full · APK",
+          "url": "https://dl.apkvision.org/castlevania-lords-of-shadow-ultimate-edition/CastlevaniaLoS-English-Direct-APKVISION.apk",
+          "type": "apk",
+          "file": "APK",
+          "button": "Download APK vBETA 1.0 78.94 MB · Full APK",
+          "verified": true,
+          "status": 200,
+          "bytes": 82771022,
+          "size": "78.94 MB"
+        }
+      ],
+      "size_candidates": [
+        {
+          "text": "Download APK vBETA 1.0 78.94 MB · Full APK",
+          "size": "78.94 MB"
+        }
+      ],
+      "download_size": "78.94 MB",
+      "obb_expected": false,
+      "emu_link": "https://dl.apkvision.org/castlevania-lords-of-shadow-ultimate-edition/CastlevaniaLoS-English-Direct-APKVISION.apk",
+      "direct_apk": "https://dl.apkvision.org/castlevania-lords-of-shadow-ultimate-edition/CastlevaniaLoS-English-Direct-APKVISION.apk",
+      "obb_link": null,
+      "data_links": [],
+      "has_data_files": false,
+      "obb_missing": false,
+      "steam_appid": 234080,
+      "shots_ok": true,
+      "links_ok": true,
+      "new_game_status": true
+    },
+    {
+      "thumbnail": "https://apkvision.org/wp-content/uploads/2026/12/d096cfc0a18811ed82b1bcaec5e06d8f_b5fb5b6553b511ef82c0bcaec5e06d8f-140x140.jpg",
+      "id": 136511,
+      "title": "Blur",
+      "url": "https://apkvision.org/games/racing/blur-136511/",
+      "genre": "racing",
+      "edition": "Full",
+      "version": "v1.3",
+      "description": "Blur is an action-packed arcade racing game that combines realistic licensed cars and environments with the chaotic gameplay of combat racing. Featuring",
+      "short_description": "Blur is an action-packed arcade racing game that combines realistic licensed cars and environments with the chaotic gameplay of combat racing. Featuring",
+      "rating": {
+        "value": 4.36,
+        "votes": 142,
+        "scale": 5
+      },
+      "works_percent": {
+        "votes": 940,
+        "percent": 88
+      },
+      "developer": "Bizarre Creations",
+      "min_config": {
+        "os_version": "Android 10",
+        "other_requirements": [
+          "arm64-v8a"
+        ]
+      },
+      "images": [
+        "https://img.apkvision.org/blur/blur-1.webp",
+        "https://img.apkvision.org/blur/blur-2.webp",
+        "https://img.apkvision.org/blur/blur-3.webp",
+        "https://img.apkvision.org/blur/blur-4.webp"
+      ],
+      "download_links": [
+        {
+          "label": "Download APK · APKVision Server 1 86.74 MB · Full · APK",
+          "url": "https://dl.apkvision.org/blur/Blur-v1.3-full-apkvision.apk",
+          "type": "apk",
+          "file": "APK",
+          "button": "Download APK v1.3 86.74 MB · Full APK",
+          "verified": true,
+          "status": 200,
+          "bytes": 90958719,
+          "size": "86.74 MB"
+        },
+        {
+          "label": "Download 7Z · APKVision Server 1 4.26 GB · 7Z",
+          "url": "https://dl.apkvision.net/blur/BLUR-apkvision.7z",
+          "type": "7z",
+          "file": "7Z",
+          "button": "Download 7Z v1.3 4.26 GB 7Z",
+          "verified": true,
+          "status": 200,
+          "bytes": 4572547338,
+          "size": "4.26 GB"
+        },
+        {
+          "label": "Download 7Z · APKVision Server 2 4.26 GB · 7Z",
+          "url": "https://dl2.apkvision.net/blur/BLUR-apkvision.7z",
+          "type": "7z",
+          "file": "7Z",
+          "button": "Download 7Z v1.3 4.26 GB 7Z",
+          "verified": true,
+          "status": 200,
+          "bytes": 4572547338,
+          "size": "4.26 GB"
+        }
+      ],
+      "size_candidates": [
+        {
+          "text": "Download APK v1.3 86.74 MB · Full APK",
+          "size": "86.74 MB"
+        },
+        {
+          "text": "Download 7Z v1.3 4.26 GB 7Z",
+          "size": "4.26 GB"
+        }
+      ],
+      "download_size": "86.74 MB",
+      "obb_expected": false,
+      "emu_link": "https://dl.apkvision.org/blur/Blur-v1.3-full-apkvision.apk",
+      "direct_apk": "https://dl.apkvision.org/blur/Blur-v1.3-full-apkvision.apk",
+      "obb_link": null,
+      "data_links": [
+        {
+          "type": "7Z",
+          "role": "data",
+          "size": "4.26 GB",
+          "bytes": 4572547338,
+          "url": "https://dl.apkvision.net/blur/BLUR-apkvision.7z",
+          "mirror": "https://dl2.apkvision.net/blur/BLUR-apkvision.7z",
+          "verified": true,
+          "label": "Download 7Z · APKVision Server 1 4.26 GB · 7Z"
+        }
+      ],
+      "has_data_files": true,
+      "obb_missing": false,
+      "shots_ok": true,
+      "links_ok": true,
+      "new_game_status": true
+    },
+    {
+      "thumbnail": "https://apkvision.org/wp-content/uploads/2026/12/dmc-square-140x140.png",
+      "id": 136505,
+      "title": "DmC: Devil May Cry",
+      "url": "https://apkvision.org/games/action/dmc-devil-may-cry-136505/",
+      "genre": "action",
+      "edition": "Full",
+      "version": "v0.7.11",
+      "description": "DmC: Devil May Cry is a stylish third-person action hack-and-slash game that reimagines the origins of the legendary demon hunter Dante in a darker,",
+      "short_description": "DmC: Devil May Cry is a stylish third-person action hack-and-slash game that reimagines the origins of the legendary demon hunter Dante in a darker,",
+      "rating": {
+        "value": 4.17,
+        "votes": 96,
+        "scale": 5
+      },
+      "works_percent": {
+        "votes": 268,
+        "percent": 31
+      },
+      "developer": "CAPCOM CO.",
+      "min_config": {
+        "os_version": "Android 10",
+        "other_requirements": [
+          "arm64-v8a"
+        ]
+      },
+      "images": [
+        "https://img.apkvision.org/dmc-devil-may-cry/dmc-devil-may-cry-1.webp",
+        "https://img.apkvision.org/dmc-devil-may-cry/dmc-devil-may-cry-2.webp",
+        "https://img.apkvision.org/dmc-devil-may-cry/dmc-devil-may-cry-3.webp",
+        "https://img.apkvision.org/dmc-devil-may-cry/dmc-devil-may-cry-4.webp"
+      ],
+      "download_links": [
+        {
+          "label": "Download APK · APKVision Server 1 100 MB · Full · APK",
+          "url": "https://dl.apkvision.org/dmc-devil-may-cry/DmC-Recomp-v0.7.11-full-apkvision.apk",
+          "type": "apk",
+          "file": "APK",
+          "button": "Download APK v0.7.11 100 MB · Full APK",
+          "verified": true,
+          "status": 200,
+          "bytes": 104859759,
+          "size": "100 MB"
+        },
+        {
+          "label": "Download 7Z · APKVision Server 1 9.15 GB · 7Z",
+          "url": "https://dl.apkvision.net/dmc-devil-may-cry/DmC-Devil-May-Cry-apkvision.7z",
+          "type": "7z",
+          "file": "7Z",
+          "button": "Download 7Z v0.7.11 9.15 GB 7Z",
+          "verified": true,
+          "status": 200,
+          "bytes": 9827353284,
+          "size": "9.15 GB"
+        },
+        {
+          "label": "Download 7Z · APKVision Server 2 9.15 GB · 7Z",
+          "url": "https://dl2.apkvision.net/dmc-devil-may-cry/DmC-Devil-May-Cry-apkvision.7z",
+          "type": "7z",
+          "file": "7Z",
+          "button": "Download 7Z v0.7.11 9.15 GB 7Z",
+          "verified": true,
+          "status": 200,
+          "bytes": 9827353284,
+          "size": "9.15 GB"
+        }
+      ],
+      "size_candidates": [
+        {
+          "text": "Download APK v0.7.11 100 MB · Full APK",
+          "size": "100 MB"
+        },
+        {
+          "text": "Download 7Z v0.7.11 9.15 GB 7Z",
+          "size": "9.15 GB"
+        }
+      ],
+      "download_size": "100 MB",
+      "obb_expected": false,
+      "emu_link": "https://dl.apkvision.org/dmc-devil-may-cry/DmC-Recomp-v0.7.11-full-apkvision.apk",
+      "direct_apk": "https://dl.apkvision.org/dmc-devil-may-cry/DmC-Recomp-v0.7.11-full-apkvision.apk",
+      "obb_link": null,
+      "data_links": [
+        {
+          "type": "7Z",
+          "role": "data",
+          "size": "9.15 GB",
+          "bytes": 9827353284,
+          "url": "https://dl.apkvision.net/dmc-devil-may-cry/DmC-Devil-May-Cry-apkvision.7z",
+          "mirror": "https://dl2.apkvision.net/dmc-devil-may-cry/DmC-Devil-May-Cry-apkvision.7z",
+          "verified": true,
+          "label": "Download 7Z · APKVision Server 1 9.15 GB · 7Z"
+        }
+      ],
+      "has_data_files": true,
+      "obb_missing": false,
+      "shots_ok": true,
+      "links_ok": true,
+      "new_game_status": true
+    },
+    {
+      "thumbnail": "https://apkvision.org/wp-content/uploads/2026/12/fifa_17-square_1-140x140.jpg",
+      "id": 136503,
+      "title": "FIFA 17",
+      "url": "https://apkvision.org/games/sports/fifa-17-136503/",
+      "genre": "sports",
+      "edition": "Full",
+      "version": "v1.0-17.12.1020",
+      "description": "FIFA 17 is a football simulation game developed by EA Sports, introducing a range of gameplay improvements, new features, and a more immersive",
+      "short_description": "FIFA 17 is a football simulation game developed by EA Sports, introducing a range of gameplay improvements, new features, and a more immersive",
+      "rating": {
+        "value": 4.28,
+        "votes": 116,
+        "scale": 5
+      },
+      "works_percent": {
+        "votes": 481,
+        "percent": 87
+      },
+      "developer": "ELECTRONIC ARTS",
+      "min_config": {
+        "os_version": "Android 9",
+        "other_requirements": [
+          "arm64-v8a"
+        ]
+      },
+      "images": [
+        "https://img.apkvision.org/fifa-17/fifa-17-1.webp",
+        "https://img.apkvision.org/fifa-17/fifa-17-2.webp",
+        "https://img.apkvision.org/fifa-17/fifa-17-3.webp",
+        "https://img.apkvision.org/fifa-17/fifa-17-4.webp"
+      ],
+      "download_links": [
+        {
+          "label": "Download APK · APKVision Server 1 70.59 MB · Full · APK",
+          "url": "https://dl.apkvision.org/fifa-17/FIFA17-v1.0-17.12.1020-APKVISION.apk",
+          "type": "apk",
+          "file": "APK",
+          "button": "Download APK v1.0-17.12.1020 70.59 MB · Full APK",
+          "verified": true,
+          "status": 200,
+          "bytes": 74014625,
+          "size": "70.59 MB"
+        },
+        {
+          "label": "Download 7Z · APKVision Server 1 6.04 GB · 7Z",
+          "url": "https://dl.apkvision.net/fifa-17/FIFA-17-X360-apkvision.7z",
+          "type": "7z",
+          "file": "7Z",
+          "button": "Download 7Z v1.0-17.12.1020 6.04 GB 7Z",
+          "verified": true,
+          "status": 200,
+          "bytes": 6483605012,
+          "size": "6.04 GB"
+        },
+        {
+          "label": "Download 7Z · APKVision Server 2 6.04 GB · 7Z",
+          "url": "https://dl2.apkvision.net/fifa-17/FIFA-17-X360-apkvision.7z",
+          "type": "7z",
+          "file": "7Z",
+          "button": "Download 7Z v1.0-17.12.1020 6.04 GB 7Z",
+          "verified": true,
+          "status": 200,
+          "bytes": 6483605012,
+          "size": "6.04 GB"
+        }
+      ],
+      "size_candidates": [
+        {
+          "text": "Download APK v1.0-17.12.1020 70.59 MB · Full APK",
+          "size": "70.59 MB"
+        },
+        {
+          "text": "Download 7Z v1.0-17.12.1020 6.04 GB 7Z",
+          "size": "6.04 GB"
+        }
+      ],
+      "download_size": "70.59 MB",
+      "obb_expected": false,
+      "emu_link": "https://dl.apkvision.org/fifa-17/FIFA17-v1.0-17.12.1020-APKVISION.apk",
+      "direct_apk": "https://dl.apkvision.org/fifa-17/FIFA17-v1.0-17.12.1020-APKVISION.apk",
+      "obb_link": null,
+      "data_links": [
+        {
+          "type": "7Z",
+          "role": "data",
+          "size": "6.04 GB",
+          "bytes": 6483605012,
+          "url": "https://dl.apkvision.net/fifa-17/FIFA-17-X360-apkvision.7z",
+          "mirror": "https://dl2.apkvision.net/fifa-17/FIFA-17-X360-apkvision.7z",
+          "verified": true,
+          "label": "Download 7Z · APKVision Server 1 6.04 GB · 7Z"
+        }
+      ],
+      "has_data_files": true,
+      "obb_missing": false,
+      "shots_ok": true,
+      "links_ok": true,
+      "new_game_status": true
+    },
+    {
+      "thumbnail": "https://apkvision.org/wp-content/uploads/2026/12/fifa_street_2-square-140x140.jpg",
+      "id": 136501,
+      "title": "FIFA Street 2",
+      "url": "https://apkvision.org/games/sports/fifa-street-2-136501/",
+      "genre": "sports",
+      "edition": "Full",
+      "version": "v0.2.7",
+      "description": "FIFA Street 2 is an arcade-style street football game that takes the beautiful game away from traditional stadiums and into urban playgrounds, featuring",
+      "short_description": "FIFA Street 2 is an arcade-style street football game that takes the beautiful game away from traditional stadiums and into urban playgrounds, featuring",
+      "rating": {
+        "value": 4.64,
+        "votes": 44,
+        "scale": 5
+      },
+      "works_percent": {
+        "votes": 100,
+        "percent": 84
+      },
+      "developer": "EA Canada",
+      "min_config": {
+        "os_version": "Android 10",
+        "other_requirements": [
+          "arm64-v8a"
+        ]
+      },
+      "images": [
+        "https://img.apkvision.org/fifa-street-2/fifa-street-2-1.webp",
+        "https://img.apkvision.org/fifa-street-2/fifa-street-2-2.webp",
+        "https://img.apkvision.org/fifa-street-2/fifa-street-2-3.webp",
+        "https://img.apkvision.org/fifa-street-2/fifa-street-2-4.webp"
+      ],
+      "download_links": [
+        {
+          "label": "Download APK · APKVision Server 1 35.27 MB · Full · APK",
+          "url": "https://dl.apkvision.org/fifa-street-2/FIFA-Street-2-v0.2.7-full-apkvision.apk",
+          "type": "apk",
+          "file": "APK",
+          "button": "Download APK v0.2.7 35.27 MB · Full APK",
+          "verified": true,
+          "status": 200,
+          "bytes": 36986093,
+          "size": "35.27 MB"
+        },
+        {
+          "label": "Download ISO · APKVision Server 1 1.87 GB · ISO",
+          "url": "https://dl.apkvision.net/fifa-street-2/FS2-Android-apkvision.iso",
+          "type": "iso",
+          "file": "ISO",
+          "button": "Download ISO v0.2.7 1.87 GB ISO",
+          "verified": true,
+          "status": 200,
+          "bytes": 2013003776,
+          "size": "1.87 GB"
+        },
+        {
+          "label": "Download ISO · APKVision Server 2 1.87 GB · ISO",
+          "url": "https://dl2.apkvision.net/fifa-street-2/FS2-Android-apkvision.iso",
+          "type": "iso",
+          "file": "ISO",
+          "button": "Download ISO v0.2.7 1.87 GB ISO",
+          "verified": true,
+          "status": 200,
+          "bytes": 2013003776,
+          "size": "1.87 GB"
+        }
+      ],
+      "size_candidates": [
+        {
+          "text": "Download APK v0.2.7 35.27 MB · Full APK",
+          "size": "35.27 MB"
+        },
+        {
+          "text": "Download ISO v0.2.7 1.87 GB ISO",
+          "size": "1.87 GB"
+        }
+      ],
+      "download_size": "35.27 MB",
+      "obb_expected": false,
+      "emu_link": "https://dl.apkvision.org/fifa-street-2/FIFA-Street-2-v0.2.7-full-apkvision.apk",
+      "direct_apk": "https://dl.apkvision.org/fifa-street-2/FIFA-Street-2-v0.2.7-full-apkvision.apk",
+      "obb_link": null,
+      "data_links": [
+        {
+          "type": "ISO",
+          "role": "data",
+          "size": "1.87 GB",
+          "bytes": 2013003776,
+          "url": "https://dl.apkvision.net/fifa-street-2/FS2-Android-apkvision.iso",
+          "mirror": "https://dl2.apkvision.net/fifa-street-2/FS2-Android-apkvision.iso",
+          "verified": true,
+          "label": "Download ISO · APKVision Server 1 1.87 GB · ISO"
+        }
+      ],
+      "has_data_files": true,
+      "obb_missing": false,
+      "shots_ok": true,
+      "links_ok": true,
+      "new_game_status": true
+    },
+    {
+      "thumbnail": "https://apkvision.org/wp-content/uploads/2017/09/return-to-castle-wolfenstein-140x140.png",
+      "id": 8496,
+      "title": "Return To Castle Wolfenstein",
+      "url": "https://apkvision.org/games/action/return-to-castle-wolfenstein-apk-8496/",
+      "genre": "action",
+      "edition": "Full",
+      "version": "v1.0",
+      "description": "Return To Castle Wolfenstein – a port to the mobile platforms of the famous first-person shooter in the scenery of the alternative development of the",
+      "short_description": "Return To Castle Wolfenstein – a port to the mobile platforms of the famous first-person shooter in the scenery of the alternative development of the",
+      "rating": {
+        "value": 4.21,
+        "votes": 87,
+        "scale": 5
+      },
+      "works_percent": {
+        "votes": 53,
+        "percent": 89
+      },
+      "developer": null,
+      "min_config": {
+        "os_version": "Android",
+        "other_requirements": [
+          "arm64-v8a"
+        ]
+      },
+      "images": [
+        "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/9010/0000002404.1920x1080.jpg?t=1786459095",
+        "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/9010/0000002405.1920x1080.jpg?t=1786459095",
+        "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/9010/0000002407.1920x1080.jpg?t=1786459095",
+        "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/9010/0000002408.1920x1080.jpg?t=1786459095"
+      ],
+      "download_links": [
+        {
+          "label": "Download APK · APKVision Server 1 136.23 MB · Full · APK",
+          "url": "https://dl.apkvision.org/return-to-castle-wolfenstein/Return-to-Castle-Wolfenstein-v1.0-APKVISION.apk",
+          "type": "apk",
+          "file": "APK",
+          "button": "Download APK v1.0 136.23 MB · Full APK",
+          "verified": true,
+          "status": 200,
+          "bytes": 142850477,
+          "size": "136.23 MB"
+        }
+      ],
+      "size_candidates": [
+        {
+          "text": "Download APK v1.0 136.23 MB · Full APK",
+          "size": "136.23 MB"
+        }
+      ],
+      "download_size": "136.23 MB",
+      "obb_expected": false,
+      "emu_link": "https://dl.apkvision.org/return-to-castle-wolfenstein/Return-to-Castle-Wolfenstein-v1.0-APKVISION.apk",
+      "direct_apk": "https://dl.apkvision.org/return-to-castle-wolfenstein/Return-to-Castle-Wolfenstein-v1.0-APKVISION.apk",
+      "obb_link": null,
+      "data_links": [],
+      "has_data_files": false,
+      "obb_missing": false,
+      "steam_appid": 9010,
+      "shots_ok": true,
+      "links_ok": true,
+      "new_game_status": true
+    },
     {
       "thumbnail": "https://apkvision.org/wp-content/uploads/2026/12/silent-hill-downpour-140x140.jpg",
       "id": 136498,
@@ -101,7 +896,7 @@
       "steam_appid": 2947440,
       "shots_ok": true,
       "links_ok": true,
-      "new_game_status": true
+      "new_game_status": false
     },
     {
       "thumbnail": "https://apkvision.org/wp-content/uploads/2026/12/assassins-creed-brotherhood-140x140.webp",
@@ -110,17 +905,17 @@
       "url": "https://apkvision.org/games/action/assassins-creed-brotherhood-136497/",
       "genre": "action",
       "edition": "Full",
-      "version": "1.0.0",
+      "version": "v2.1.0 fix",
       "description": "Assassin's Creed: Brotherhood is an open-world action-adventure game set in Renaissance Italy. Continue the story of Ezio Auditore as he travels to Rome",
       "short_description": "Assassin's Creed: Brotherhood is an open-world action-adventure game set in Renaissance Italy. Continue the story of Ezio Auditore as he travels to Rome",
       "rating": {
-        "value": 4.36,
-        "votes": 84,
+        "value": 4.37,
+        "votes": 111,
         "scale": 5
       },
       "works_percent": {
-        "votes": 43,
-        "percent": 60
+        "votes": 266,
+        "percent": 70
       },
       "developer": "Ubisoft Montreal",
       "min_config": {
@@ -200,10 +995,9 @@
       ],
       "has_data_files": true,
       "obb_missing": false,
-      "steam_appid": 48190,
       "shots_ok": true,
       "links_ok": true,
-      "new_game_status": true
+      "new_game_status": false
     },
     {
       "thumbnail": "https://apkvision.org/wp-content/uploads/2026/12/2048x2048bb-1-140x140.png",
