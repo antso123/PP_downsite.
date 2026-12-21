@@ -1,7 +1,232 @@
 {
   "source": "https://apkvision.org/ports/",
-  "total_games": 433,
+  "total_games": 436,
   "games": [
+    {
+      "thumbnail": "https://apkvision.org/wp-content/uploads/2026/12/resident_evil_revelations-square-140x140.png",
+      "id": 136541,
+      "title": "Resident Evil Revelations",
+      "url": "https://apkvision.org/games/action/resident-evil-revelations-136541/",
+      "genre": "action",
+      "edition": "Full",
+      "version": "v1.0",
+      "description": "Resident Evil Revelations is a survival horror action game developed by Capcom, set between the events of Resident Evil 4 and Resident Evil 5. The story",
+      "short_description": "Resident Evil Revelations is a survival horror action game developed by Capcom, set between the events of Resident Evil 4 and Resident Evil 5. The story",
+      "rating": {
+        "value": 4.34,
+        "votes": 64,
+        "scale": 5
+      },
+      "works_percent": {
+        "votes": 122,
+        "percent": 75
+      },
+      "developer": "CAPCOM CO.",
+      "min_config": {
+        "os_version": "Android 10",
+        "other_requirements": [
+          "arm64-v8a"
+        ]
+      },
+      "images": [
+        "https://img.apkvision.org/resident-evil-revelations/resident-evil-revelations-1.webp",
+        "https://img.apkvision.org/resident-evil-revelations/resident-evil-revelations-2.webp",
+        "https://img.apkvision.org/resident-evil-revelations/resident-evil-revelations-3.webp"
+      ],
+      "download_links": [
+        {
+          "label": "Download APK · APKVision Server 1 25.38 MB · Full · APK",
+          "url": "https://dl.apkvision.org/resident-evil-revelations/Resident-Evil-Revelations-Port-v1.0-full-apkvision.apk",
+          "type": "apk",
+          "file": "APK",
+          "button": "Download APK v1.0 25.38 MB · Full APK",
+          "verified": true,
+          "status": 200,
+          "bytes": 26609463,
+          "size": "25.38 MB"
+        },
+        {
+          "label": "Download ZIP · APKVision Server 1 12.43 GB · ZIP",
+          "url": "https://dl.apkvision.net/resident-evil-revelations/RERevelations-apkvision.zip",
+          "type": "zip",
+          "file": "ZIP",
+          "button": "Download ZIP v1.0 12.43 GB ZIP",
+          "verified": true,
+          "status": 200,
+          "bytes": 13345177988,
+          "size": "12.43 GB"
+        },
+        {
+          "label": "Download ZIP · APKVision Server 2 12.43 GB · ZIP",
+          "url": "https://dl2.apkvision.net/resident-evil-revelations/RERevelations-apkvision.zip",
+          "type": "zip",
+          "file": "ZIP",
+          "button": "Download ZIP v1.0 12.43 GB ZIP",
+          "verified": true,
+          "status": 200,
+          "bytes": 13345177988,
+          "size": "12.43 GB"
+        }
+      ],
+      "size_candidates": [
+        {
+          "text": "Download APK v1.0 25.38 MB · Full APK",
+          "size": "25.38 MB"
+        },
+        {
+          "text": "Download ZIP v1.0 12.43 GB ZIP",
+          "size": "12.43 GB"
+        }
+      ],
+      "download_size": "25.38 MB",
+      "obb_expected": false,
+      "emu_link": "https://dl.apkvision.org/resident-evil-revelations/Resident-Evil-Revelations-Port-v1.0-full-apkvision.apk",
+      "direct_apk": "https://dl.apkvision.org/resident-evil-revelations/Resident-Evil-Revelations-Port-v1.0-full-apkvision.apk",
+      "obb_link": null,
+      "data_links": [
+        {
+          "type": "ZIP",
+          "role": "data",
+          "size": "12.43 GB",
+          "bytes": 13345177988,
+          "url": "https://dl.apkvision.net/resident-evil-revelations/RERevelations-apkvision.zip",
+          "mirror": "https://dl2.apkvision.net/resident-evil-revelations/RERevelations-apkvision.zip",
+          "verified": true,
+          "label": "Download ZIP · APKVision Server 1 12.43 GB · ZIP"
+        }
+      ],
+      "has_data_files": true,
+      "obb_missing": false,
+      "shots_ok": true,
+      "links_ok": true,
+      "new_game_status": true
+    },
+    {
+      "thumbnail": "https://apkvision.org/wp-content/uploads/2026/12/The-Survivalists-Icon-140x140.png",
+      "id": 136548,
+      "title": "The Survivalists",
+      "url": "https://apkvision.org/games/adventure/the-survivalists-136548/",
+      "genre": "adventure",
+      "edition": "Full",
+      "version": "v1.0.8.1",
+      "description": "The Survivalists is a charming survival adventure that drops you onto a mysterious, procedurally generated island full of hidden treasures, ancient",
+      "short_description": "The Survivalists is a charming survival adventure that drops you onto a mysterious, procedurally generated island full of hidden treasures, ancient",
+      "rating": {
+        "value": 4.03,
+        "votes": 31,
+        "scale": 5
+      },
+      "works_percent": {
+        "votes": 17,
+        "percent": 82
+      },
+      "developer": "Team 17 Digital Limited",
+      "min_config": {
+        "os_version": "Android 8",
+        "other_requirements": [
+          "arm64-v8a"
+        ]
+      },
+      "images": [
+        "https://img.apkvision.org/the-survivalists/the-survivalists-1.webp",
+        "https://img.apkvision.org/the-survivalists/the-survivalists-2.webp",
+        "https://img.apkvision.org/the-survivalists/the-survivalists-3.webp",
+        "https://img.apkvision.org/the-survivalists/the-survivalists-4.webp"
+      ],
+      "download_links": [
+        {
+          "label": "Download APK · APKVision Server 1 859.5 MB · Full · APK",
+          "url": "https://dl.apkvision.org/the-survivalists/The-Survivalists-v1.0.8.1-full-apkvision.apk",
+          "type": "apk",
+          "file": "APK",
+          "button": "Download APK v1.0.8.1 859.5 MB · Full APK",
+          "verified": true,
+          "status": 200,
+          "bytes": 901251345,
+          "size": "859.5 MB"
+        }
+      ],
+      "size_candidates": [
+        {
+          "text": "Download APK v1.0.8.1 859.5 MB · Full APK",
+          "size": "859.5 MB"
+        }
+      ],
+      "download_size": "859.5 MB",
+      "obb_expected": false,
+      "emu_link": "https://dl.apkvision.org/the-survivalists/The-Survivalists-v1.0.8.1-full-apkvision.apk",
+      "direct_apk": "https://dl.apkvision.org/the-survivalists/The-Survivalists-v1.0.8.1-full-apkvision.apk",
+      "obb_link": null,
+      "data_links": [],
+      "has_data_files": false,
+      "obb_missing": false,
+      "shots_ok": true,
+      "links_ok": true,
+      "new_game_status": true
+    },
+    {
+      "thumbnail": "https://apkvision.org/wp-content/uploads/2026/12/OVERCHESS-Board-Mix-140x140.png",
+      "id": 136550,
+      "title": "OVERCHESS",
+      "url": "https://apkvision.org/games/adventure/overchess-136550/",
+      "genre": "adventure",
+      "edition": "Full",
+      "version": "v6.8.0",
+      "description": "OVERCHESS is a bizarre, psychedelic adventure that throws you into an endless, twisted chess world where you're nothing more than a humble pawn with a",
+      "short_description": "OVERCHESS is a bizarre, psychedelic adventure that throws you into an endless, twisted chess world where you're nothing more than a humble pawn with a",
+      "rating": {
+        "value": 3.97,
+        "votes": 31,
+        "scale": 5
+      },
+      "works_percent": {
+        "votes": 25,
+        "percent": 68
+      },
+      "developer": "ktotakops",
+      "min_config": {
+        "os_version": "Android 7",
+        "other_requirements": [
+          "arm64-v8a"
+        ]
+      },
+      "images": [
+        "https://img.apkvision.org/overchess/overchess-1.webp",
+        "https://img.apkvision.org/overchess/overchess-2.webp",
+        "https://img.apkvision.org/overchess/overchess-3.webp",
+        "https://img.apkvision.org/overchess/overchess-4.webp"
+      ],
+      "download_links": [
+        {
+          "label": "Download APK · APKVision Server 1 1.46 GB · Full · APK",
+          "url": "https://dl.apkvision.org/overchess/OVERCHESS-v6.8.0-full-apkvision.apk",
+          "type": "apk",
+          "file": "APK",
+          "button": "Download APK v6.8.0 1.46 GB · Full APK",
+          "verified": true,
+          "status": 200,
+          "bytes": 1566691984,
+          "size": "1.46 GB"
+        }
+      ],
+      "size_candidates": [
+        {
+          "text": "Download APK v6.8.0 1.46 GB · Full APK",
+          "size": "1.46 GB"
+        }
+      ],
+      "download_size": "1.46 GB",
+      "obb_expected": false,
+      "emu_link": "https://dl.apkvision.org/overchess/OVERCHESS-v6.8.0-full-apkvision.apk",
+      "direct_apk": "https://dl.apkvision.org/overchess/OVERCHESS-v6.8.0-full-apkvision.apk",
+      "obb_link": null,
+      "data_links": [],
+      "has_data_files": false,
+      "obb_missing": false,
+      "shots_ok": true,
+      "links_ok": true,
+      "new_game_status": true
+    },
     {
       "thumbnail": "https://apkvision.org/wp-content/uploads/2026/12/batman-arkham-asylum-140x140.webp",
       "id": 136526,
@@ -101,7 +326,7 @@
       "steam_appid": 35140,
       "shots_ok": true,
       "links_ok": true,
-      "new_game_status": true
+      "new_game_status": false
     },
     {
       "thumbnail": "https://apkvision.org/wp-content/uploads/2026/12/dying-light-platinum-edition-140x140.jpg",
@@ -203,7 +428,7 @@
       "steam_appid": 239140,
       "shots_ok": true,
       "links_ok": true,
-      "new_game_status": true
+      "new_game_status": false
     },
     {
       "thumbnail": "https://apkvision.org/wp-content/uploads/2026/12/sonic_generations-square-140x140.png",
@@ -267,7 +492,7 @@
       "steam_appid": 71340,
       "shots_ok": true,
       "links_ok": true,
-      "new_game_status": true
+      "new_game_status": false
     },
     {
       "thumbnail": "https://apkvision.org/wp-content/uploads/2026/12/castlevania_lords_of_shadow-square-140x140.png",
@@ -331,7 +556,7 @@
       "steam_appid": 234080,
       "shots_ok": true,
       "links_ok": true,
-      "new_game_status": true
+      "new_game_status": false
     },
     {
       "thumbnail": "https://apkvision.org/wp-content/uploads/2026/12/d096cfc0a18811ed82b1bcaec5e06d8f_b5fb5b6553b511ef82c0bcaec5e06d8f-140x140.jpg",
@@ -340,17 +565,17 @@
       "url": "https://apkvision.org/games/racing/blur-136511/",
       "genre": "racing",
       "edition": "Full",
-      "version": "v1.3",
+      "version": "v1.9",
       "description": "Blur is an action-packed arcade racing game that combines realistic licensed cars and environments with the chaotic gameplay of combat racing. Featuring",
       "short_description": "Blur is an action-packed arcade racing game that combines realistic licensed cars and environments with the chaotic gameplay of combat racing. Featuring",
       "rating": {
         "value": 4.36,
-        "votes": 142,
+        "votes": 172,
         "scale": 5
       },
       "works_percent": {
-        "votes": 940,
-        "percent": 88
+        "votes": 222,
+        "percent": 82
       },
       "developer": "Bizarre Creations",
       "min_config": {
@@ -367,22 +592,22 @@
       ],
       "download_links": [
         {
-          "label": "Download APK · APKVision Server 1 86.74 MB · Full · APK",
-          "url": "https://dl.apkvision.org/blur/Blur-v1.3-full-apkvision.apk",
+          "label": "Download APK · APKVision Server 1 104.2 MB · Full · APK",
+          "url": "https://dl.apkvision.org/blur/Blur-v1.9-full-apkvision.apk",
           "type": "apk",
           "file": "APK",
-          "button": "Download APK v1.3 86.74 MB · Full APK",
+          "button": "Download APK v1.9 104.2 MB · Full APK",
           "verified": true,
           "status": 200,
-          "bytes": 90958719,
-          "size": "86.74 MB"
+          "bytes": 109263809,
+          "size": "104.2 MB"
         },
         {
           "label": "Download 7Z · APKVision Server 1 4.26 GB · 7Z",
           "url": "https://dl.apkvision.net/blur/BLUR-apkvision.7z",
           "type": "7z",
           "file": "7Z",
-          "button": "Download 7Z v1.3 4.26 GB 7Z",
+          "button": "Download 7Z v1.9 4.26 GB 7Z",
           "verified": true,
           "status": 200,
           "bytes": 4572547338,
@@ -393,7 +618,7 @@
           "url": "https://dl2.apkvision.net/blur/BLUR-apkvision.7z",
           "type": "7z",
           "file": "7Z",
-          "button": "Download 7Z v1.3 4.26 GB 7Z",
+          "button": "Download 7Z v1.9 4.26 GB 7Z",
           "verified": true,
           "status": 200,
           "bytes": 4572547338,
@@ -402,18 +627,18 @@
       ],
       "size_candidates": [
         {
-          "text": "Download APK v1.3 86.74 MB · Full APK",
-          "size": "86.74 MB"
+          "text": "Download APK v1.9 104.2 MB · Full APK",
+          "size": "104.2 MB"
         },
         {
-          "text": "Download 7Z v1.3 4.26 GB 7Z",
+          "text": "Download 7Z v1.9 4.26 GB 7Z",
           "size": "4.26 GB"
         }
       ],
-      "download_size": "86.74 MB",
+      "download_size": "104.2 MB",
       "obb_expected": false,
-      "emu_link": "https://dl.apkvision.org/blur/Blur-v1.3-full-apkvision.apk",
-      "direct_apk": "https://dl.apkvision.org/blur/Blur-v1.3-full-apkvision.apk",
+      "emu_link": "https://dl.apkvision.org/blur/Blur-v1.9-full-apkvision.apk",
+      "direct_apk": "https://dl.apkvision.org/blur/Blur-v1.9-full-apkvision.apk",
       "obb_link": null,
       "data_links": [
         {
@@ -431,7 +656,7 @@
       "obb_missing": false,
       "shots_ok": true,
       "links_ok": true,
-      "new_game_status": true
+      "new_game_status": false
     },
     {
       "thumbnail": "https://apkvision.org/wp-content/uploads/2026/12/dmc-square-140x140.png",
@@ -531,7 +756,7 @@
       "obb_missing": false,
       "shots_ok": true,
       "links_ok": true,
-      "new_game_status": true
+      "new_game_status": false
     },
     {
       "thumbnail": "https://apkvision.org/wp-content/uploads/2026/12/fifa_17-square_1-140x140.jpg",
@@ -631,7 +856,7 @@
       "obb_missing": false,
       "shots_ok": true,
       "links_ok": true,
-      "new_game_status": true
+      "new_game_status": false
     },
     {
       "thumbnail": "https://apkvision.org/wp-content/uploads/2026/12/fifa_street_2-square-140x140.jpg",
@@ -731,7 +956,7 @@
       "obb_missing": false,
       "shots_ok": true,
       "links_ok": true,
-      "new_game_status": true
+      "new_game_status": false
     },
     {
       "thumbnail": "https://apkvision.org/wp-content/uploads/2017/09/return-to-castle-wolfenstein-140x140.png",
@@ -795,7 +1020,7 @@
       "steam_appid": 9010,
       "shots_ok": true,
       "links_ok": true,
-      "new_game_status": true
+      "new_game_status": false
     },
     {
       "thumbnail": "https://apkvision.org/wp-content/uploads/2026/12/silent-hill-downpour-140x140.jpg",
@@ -13091,30 +13316,30 @@
       ],
       "download_links": [
         {
-          "label": "Download APK · APKVision Server 1 45.64 MB · Full · APK",
-          "url": "https://dl.apkvision.org/lost-odyssey/Lost-Odyssey-Recomp-v1.2.0-apkvision.apk",
+          "label": "Download APK · APKVision Server 1 45.66 MB · Full · APK",
+          "url": "https://dl.apkvision.org/lost-odyssey/Lost-Odyssey-Recomp-v1.2.3-apkvision.apk",
           "type": "apk",
           "file": "APK",
-          "button": "Download APK v1.2.0 45.64 MB · Full APK",
+          "button": "Download APK v1.2.3 45.66 MB · Full APK",
           "verified": true,
           "status": 200,
-          "bytes": 47861134,
-          "size": "45.64 MB"
+          "bytes": 47873422,
+          "size": "45.66 MB"
         },
         {
           "label": "Download OBB / Cache · Google Drive 17 Gb · OBB",
           "url": "https://drive.google.com/file/d/1CyrGQ9epsPNGzn1OkqIQS3y8NUg9BBBm/view",
           "type": "obb",
           "file": "OBB",
-          "button": "Download OBB/Cache v1.2.0 17 Gb OBB",
+          "button": "Download OBB/Cache v1.2.3 17 Gb OBB",
           "verified": false,
           "status": 404,
           "bytes": null,
           "size": "17 Gb"
         }
       ],
-      "emu_link": "https://dl.apkvision.org/lost-odyssey/Lost-Odyssey-Recomp-v1.2.0-apkvision.apk",
-      "direct_apk": "https://dl.apkvision.org/lost-odyssey/Lost-Odyssey-Recomp-v1.2.0-apkvision.apk",
+      "emu_link": "https://dl.apkvision.org/lost-odyssey/Lost-Odyssey-Recomp-v1.2.3-apkvision.apk",
+      "direct_apk": "https://dl.apkvision.org/lost-odyssey/Lost-Odyssey-Recomp-v1.2.3-apkvision.apk",
       "obb_link": null,
       "data_links": [
         {
@@ -13130,15 +13355,15 @@
       ],
       "size_candidates": [
         {
-          "text": "Download APK v1.2.0 45.64 MB · Full APK",
-          "size": "45.64 MB"
+          "text": "Download APK v1.2.3 45.66 MB · Full APK",
+          "size": "45.66 MB"
         },
         {
-          "text-obb": "Download OBB/Cache v1.2.0 17 Gb OBB",
+          "text-obb": "Download OBB/Cache v1.2.3 17 Gb OBB",
           "size-obb": "17 Gb"
         }
       ],
-      "download_size": "45.64 MB",
+      "download_size": "45.66 MB",
       "obb_expected": true,
       "obb_missing": true,
       "has_data_files": true,
@@ -34955,39 +35180,62 @@
       "title": "Assassin’s Creed Mirage",
       "url": "https://apkvision.org/games/action/assassins-creed-mirage-135525/",
       "genre": "action",
-      "edition": null,
-      "version": null,
-      "images": [
-        "https://img.apkvision.org/assassins-creed-mirage/assassins-creed-mirage-6.webp",
-        "https://img.apkvision.org/assassins-creed-mirage/assassins-creed-mirage-1.webp",
-        "https://img.apkvision.org/assassins-creed-mirage/assassins-creed-mirage-2.webp",
-        "https://img.apkvision.org/assassins-creed-mirage/assassins-creed-mirage-3.webp"
-      ],
+      "edition": "Full",
+      "version": "v0.1",
       "description": "Assassin’s Creed Mirage is an action-adventure game that takes players to ninth-century Baghdad during the height of the Islamic Golden Age. You step into",
       "short_description": "Assassin’s Creed Mirage is an action-adventure game that takes players to ninth-century Baghdad during the height of the Islamic Golden Age. You step into",
       "rating": {
-        "value": 4.51,
-        "votes": 141,
+        "value": 4.38,
+        "votes": 326,
         "scale": 5
       },
-      "works_percent": null,
+      "works_percent": {
+        "votes": 308,
+        "percent": 54
+      },
       "developer": "Ubisoft Entertainment",
       "min_config": {
-        "os_version": "Android 5.0",
-        "other_requirements": null
+        "os_version": "Android 10",
+        "other_requirements": [
+          "arm64-v8a"
+        ]
       },
-      "download_size": null,
-      "size_candidates": [],
-      "download_links": [],
-      "emu_link": null,
-      "direct_apk": null,
-      "obb_link": null,
+      "images": [
+        "https://img.apkvision.org/assassins-creed-mirage/assassins-creed-mirage-1.webp",
+        "https://img.apkvision.org/assassins-creed-mirage/assassins-creed-mirage-2.webp",
+        "https://img.apkvision.org/assassins-creed-mirage/assassins-creed-mirage-3.webp",
+        "https://img.apkvision.org/assassins-creed-mirage/assassins-creed-mirage-4.webp"
+      ],
+      "download_links": [
+        {
+          "label": "Download APK · APKVision Server 1 3.45 GB · Full · APK",
+          "url": "https://dl.apkvision.org/assassins-creed-mirage/AC-Mirage-v0.1-full-apkvision.apk",
+          "type": "apk",
+          "file": "APK",
+          "button": "Download APK v0.1 3.45 GB · Full APK",
+          "verified": true,
+          "status": 200,
+          "bytes": 3708637011,
+          "size": "3.45 GB"
+        }
+      ],
+      "size_candidates": [
+        {
+          "text": "Download APK v0.1 3.45 GB · Full APK",
+          "size": "3.45 GB"
+        }
+      ],
+      "download_size": "3.45 GB",
       "obb_expected": false,
-      "obb_missing": false,
+      "emu_link": "https://dl.apkvision.org/assassins-creed-mirage/AC-Mirage-v0.1-full-apkvision.apk",
+      "direct_apk": "https://dl.apkvision.org/assassins-creed-mirage/AC-Mirage-v0.1-full-apkvision.apk",
+      "obb_link": null,
       "data_links": [],
       "has_data_files": false,
+      "obb_missing": false,
       "shots_ok": true,
-      "links_ok": false
+      "links_ok": true,
+      "new_game_status": false
     },
     {
       "thumbnail": "https://apkvision.org/wp-content/uploads/2026/10/assassins_creed_2-square-140x140.png",
