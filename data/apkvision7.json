@@ -1,7 +1,171 @@
 {
   "source": "https://apkvision.org/ports/",
-  "total_games": 441,
+  "total_games": 443,
   "games": [
+    {
+      "thumbnail": "https://apkvision.org/wp-content/uploads/2026/12/metal_gear_solid_3_snake_eater-square_2-140x140.png",
+      "id": 136585,
+      "title": "Metal Gear Solid 3: Snake Eater",
+      "url": "https://apkvision.org/games/action/metal-gear-solid-3-snake-eater-136585/",
+      "genre": "action",
+      "edition": "Full",
+      "version": "v19.19.726.GM",
+      "description": "Metal Gear Solid 3: Snake Eater is a cinematic stealth-action adventure that takes you deep into the heart of the Soviet jungle during the height of the",
+      "short_description": "Metal Gear Solid 3: Snake Eater is a cinematic stealth-action adventure that takes you deep into the heart of the Soviet jungle during the height of the",
+      "rating": {
+        "value": 4.48,
+        "votes": 50,
+        "scale": 5
+      },
+      "works_percent": {
+        "votes": 71,
+        "percent": 87
+      },
+      "developer": "KONAMI",
+      "min_config": {
+        "os_version": "Android 7",
+        "other_requirements": [
+          "arm64-v8a"
+        ]
+      },
+      "images": [
+        "https://img.apkvision.org/metal-gear-solid-3-snake-eater/metal-gear-solid-3-snake-eater-1.webp",
+        "https://img.apkvision.org/metal-gear-solid-3-snake-eater/metal-gear-solid-3-snake-eater-2.webp",
+        "https://img.apkvision.org/metal-gear-solid-3-snake-eater/metal-gear-solid-3-snake-eater-3.webp",
+        "https://img.apkvision.org/metal-gear-solid-3-snake-eater/metal-gear-solid-3-snake-eater-4.webp"
+      ],
+      "download_links": [
+        {
+          "label": "Download APK · APKVision Server 1 55.95 MB · Full · APK",
+          "url": "https://dl.apkvision.org/metal-gear-solid-3-snake-eater/Metal-Gear-Solid-3-Snake-Eater-v19.19.726.GM-full-apkvision.apk",
+          "type": "apk",
+          "file": "APK",
+          "button": "Download APK v19.19.726.GM 55.95 MB · Full APK",
+          "verified": true,
+          "status": 200,
+          "bytes": 58663450,
+          "size": "55.95 MB"
+        },
+        {
+          "label": "Download ZIP · APKVision Server 1 3.98 GB · ZIP",
+          "url": "https://dl.apkvision.net/metal-gear-solid-3-snake-eater/Metal-Gear-Solid-3-Snake-Eater-apkvision.zip",
+          "type": "zip",
+          "file": "ZIP",
+          "button": "Download ZIP v19.19.726.GM 3.98 GB ZIP",
+          "verified": true,
+          "status": 200,
+          "bytes": 4276094660,
+          "size": "3.98 GB"
+        },
+        {
+          "label": "Download ZIP · APKVision Server 2 3.98 GB · ZIP",
+          "url": "https://dl2.apkvision.net/metal-gear-solid-3-snake-eater/Metal-Gear-Solid-3-Snake-Eater-apkvision.zip",
+          "type": "zip",
+          "file": "ZIP",
+          "button": "Download ZIP v19.19.726.GM 3.98 GB ZIP",
+          "verified": true,
+          "status": 200,
+          "bytes": 4276094660,
+          "size": "3.98 GB"
+        }
+      ],
+      "size_candidates": [
+        {
+          "text": "Download APK v19.19.726.GM 55.95 MB · Full APK",
+          "size": "55.95 MB"
+        },
+        {
+          "text": "Download ZIP v19.19.726.GM 3.98 GB ZIP",
+          "size": "3.98 GB"
+        }
+      ],
+      "download_size": "55.95 MB",
+      "obb_expected": false,
+      "emu_link": "https://dl.apkvision.org/metal-gear-solid-3-snake-eater/Metal-Gear-Solid-3-Snake-Eater-v19.19.726.GM-full-apkvision.apk",
+      "direct_apk": "https://dl.apkvision.org/metal-gear-solid-3-snake-eater/Metal-Gear-Solid-3-Snake-Eater-v19.19.726.GM-full-apkvision.apk",
+      "obb_link": null,
+      "data_links": [
+        {
+          "type": "ZIP",
+          "role": "data",
+          "size": "3.98 GB",
+          "bytes": 4276094660,
+          "url": "https://dl.apkvision.net/metal-gear-solid-3-snake-eater/Metal-Gear-Solid-3-Snake-Eater-apkvision.zip",
+          "mirror": "https://dl2.apkvision.net/metal-gear-solid-3-snake-eater/Metal-Gear-Solid-3-Snake-Eater-apkvision.zip",
+          "verified": true,
+          "label": "Download ZIP · APKVision Server 1 3.98 GB · ZIP"
+        }
+      ],
+      "has_data_files": true,
+      "obb_missing": false,
+      "shots_ok": true,
+      "links_ok": true,
+      "new_game_status": true
+    },
+    {
+      "thumbnail": "https://apkvision.org/wp-content/uploads/2026/12/driver-parallel-lines-140x140.jpg",
+      "id": 136583,
+      "title": "Driver: Parallel Lines",
+      "url": "https://apkvision.org/games/racing/driver-parallel-lines-136583/",
+      "genre": "racing",
+      "edition": "Full",
+      "version": "v1.0",
+      "description": "Driver: Parallel Lines is an open-world action-adventure game that combines high-speed car chases, intense shootouts, and a gripping crime storyline. Play",
+      "short_description": "Driver: Parallel Lines is an open-world action-adventure game that combines high-speed car chases, intense shootouts, and a gripping crime storyline. Play",
+      "rating": {
+        "value": 4.14,
+        "votes": 29,
+        "scale": 5
+      },
+      "works_percent": {
+        "votes": 44,
+        "percent": 89
+      },
+      "developer": "Ubisoft",
+      "min_config": {
+        "os_version": "Android 5.0",
+        "other_requirements": [
+          "arm64-v8a"
+        ]
+      },
+      "images": [
+        "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/21780/0000007093.1920x1080.jpg?t=1777995683",
+        "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/21780/0000007094.1920x1080.jpg?t=1777995683",
+        "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/21780/0000007095.1920x1080.jpg?t=1777995683",
+        "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/21780/0000007096.1920x1080.jpg?t=1777995683"
+      ],
+      "download_links": [
+        {
+          "label": "Download APK · APKVision Server 1 126.7 MB · Full · APK",
+          "url": "https://dl.apkvision.org/driver-parallel-lines/Driver-Parallel-Lines-v1.0-APKVISION-r2.apk",
+          "type": "apk",
+          "file": "APK",
+          "button": "Download APK v1.0 126.7 MB · Full APK",
+          "verified": true,
+          "status": 200,
+          "bytes": 132856238,
+          "size": "126.7 MB"
+        }
+      ],
+      "size_candidates": [
+        {
+          "text": "Download APK v1.0 126.7 MB · Full APK",
+          "size": "126.7 MB"
+        }
+      ],
+      "download_size": "126.7 MB",
+      "obb_expected": false,
+      "emu_link": "https://dl.apkvision.org/driver-parallel-lines/Driver-Parallel-Lines-v1.0-APKVISION-r2.apk",
+      "direct_apk": "https://dl.apkvision.org/driver-parallel-lines/Driver-Parallel-Lines-v1.0-APKVISION-r2.apk",
+      "obb_link": null,
+      "data_links": [],
+      "has_data_files": false,
+      "obb_missing": false,
+      "steam_appid": 21780,
+      "shots_ok": true,
+      "links_ok": true,
+      "new_game_status": true
+    },
     {
       "thumbnail": "https://apkvision.org/wp-content/uploads/2026/12/spider-man_web_of_shadows-square-140x140.jpg",
       "id": 136573,
@@ -100,7 +264,7 @@
       "obb_missing": false,
       "shots_ok": true,
       "links_ok": true,
-      "new_game_status": true
+      "new_game_status": false
     },
     {
       "thumbnail": "https://apkvision.org/wp-content/uploads/2026/12/sniper-elite-140x140.webp",
@@ -164,7 +328,7 @@
       "steam_appid": 3700,
       "shots_ok": true,
       "links_ok": true,
-      "new_game_status": true
+      "new_game_status": false
     },
     {
       "thumbnail": "https://apkvision.org/wp-content/uploads/2026/12/witcher_3_wild_hunt-square_1-140x140.png",
@@ -534,17 +698,17 @@
       "url": "https://apkvision.org/games/adventure/the-survivalists-136548/",
       "genre": "adventure",
       "edition": "Full",
-      "version": "v1.0.8.1",
+      "version": "v1.0.8.2",
       "description": "The Survivalists is a charming survival adventure that drops you onto a mysterious, procedurally generated island full of hidden treasures, ancient",
       "short_description": "The Survivalists is a charming survival adventure that drops you onto a mysterious, procedurally generated island full of hidden treasures, ancient",
       "rating": {
-        "value": 4.03,
-        "votes": 31,
+        "value": 4.09,
+        "votes": 53,
         "scale": 5
       },
       "works_percent": {
-        "votes": 17,
-        "percent": 82
+        "votes": 18,
+        "percent": 94
       },
       "developer": "Team 17 Digital Limited",
       "min_config": {
@@ -561,27 +725,27 @@
       ],
       "download_links": [
         {
-          "label": "Download APK · APKVision Server 1 859.5 MB · Full · APK",
-          "url": "https://dl.apkvision.org/the-survivalists/The-Survivalists-v1.0.8.1-full-apkvision.apk",
+          "label": "Download APK · APKVision Server 1 863.21 MB · Full · APK",
+          "url": "https://dl.apkvision.org/the-survivalists/The-Survivalists-v1.0.8.2-full-apkvision.apk",
           "type": "apk",
           "file": "APK",
-          "button": "Download APK v1.0.8.1 859.5 MB · Full APK",
+          "button": "Download APK v1.0.8.2 863.21 MB · Full APK",
           "verified": true,
           "status": 200,
-          "bytes": 901251345,
-          "size": "859.5 MB"
+          "bytes": 905140541,
+          "size": "863.21 MB"
         }
       ],
       "size_candidates": [
         {
-          "text": "Download APK v1.0.8.1 859.5 MB · Full APK",
-          "size": "859.5 MB"
+          "text": "Download APK v1.0.8.2 863.21 MB · Full APK",
+          "size": "863.21 MB"
         }
       ],
-      "download_size": "859.5 MB",
+      "download_size": "863.21 MB",
       "obb_expected": false,
-      "emu_link": "https://dl.apkvision.org/the-survivalists/The-Survivalists-v1.0.8.1-full-apkvision.apk",
-      "direct_apk": "https://dl.apkvision.org/the-survivalists/The-Survivalists-v1.0.8.1-full-apkvision.apk",
+      "emu_link": "https://dl.apkvision.org/the-survivalists/The-Survivalists-v1.0.8.2-full-apkvision.apk",
+      "direct_apk": "https://dl.apkvision.org/the-survivalists/The-Survivalists-v1.0.8.2-full-apkvision.apk",
       "obb_link": null,
       "data_links": [],
       "has_data_files": false,
@@ -660,17 +824,17 @@
       "url": "https://apkvision.org/games/action/batman-arkham-asylum-136526/",
       "genre": "action",
       "edition": "Full",
-      "version": "v0.1.0",
+      "version": "v0.2.0",
       "description": "Batman: Arkham Asylum is a third-person action-adventure game that follows the Dark Knight as he faces a dangerous uprising inside Gotham City's infamous",
       "short_description": "Batman: Arkham Asylum is a third-person action-adventure game that follows the Dark Knight as he faces a dangerous uprising inside Gotham City's infamous",
       "rating": {
-        "value": 4.39,
-        "votes": 77,
+        "value": 4.4,
+        "votes": 126,
         "scale": 5
       },
       "works_percent": {
-        "votes": 81,
-        "percent": 78
+        "votes": 14,
+        "percent": 79
       },
       "developer": "Rocksteady Studios",
       "min_config": {
@@ -687,22 +851,22 @@
       ],
       "download_links": [
         {
-          "label": "Download APK · APKVision Server 1 79.76 MB · Full · APK",
-          "url": "https://dl.apkvision.org/batman-arkham-asylum/Batman-Arkham-Asylum-v0.1.0-APKVISION.apk",
+          "label": "Download APK · APKVision Server 1 79.78 MB · Full · APK",
+          "url": "https://dl.apkvision.org/batman-arkham-asylum/Batman-Arkham-Asylum-v0.2.0-APKVISION.apk?v=70b44a5c90fb9c29",
           "type": "apk",
           "file": "APK",
-          "button": "Download APK v0.1.0 79.76 MB · Full APK",
+          "button": "Download APK v0.2.0 79.78 MB · Full APK",
           "verified": true,
           "status": 200,
-          "bytes": 83635881,
-          "size": "79.76 MB"
+          "bytes": 83660339,
+          "size": "79.78 MB"
         },
         {
           "label": "Download OBB / Cache · APKVision Server 1 6.23 GB · 7Z",
           "url": "https://dl.apkvision.net/batman-arkham-asylum/arkhamasylum-apkvision.7z",
           "type": "obb",
           "file": "7Z",
-          "button": "Download OBB/Cache v0.1.0 6.23 GB OBB",
+          "button": "Download OBB/Cache v0.2.0 6.23 GB OBB",
           "verified": true,
           "status": 200,
           "bytes": 6684789442,
@@ -713,7 +877,7 @@
           "url": "https://dl2.apkvision.net/batman-arkham-asylum/arkhamasylum-apkvision.7z",
           "type": "obb",
           "file": "7Z",
-          "button": "Download OBB/Cache v0.1.0 6.23 GB OBB",
+          "button": "Download OBB/Cache v0.2.0 6.23 GB OBB",
           "verified": true,
           "status": 200,
           "bytes": 6684789442,
@@ -722,18 +886,18 @@
       ],
       "size_candidates": [
         {
-          "text": "Download APK v0.1.0 79.76 MB · Full APK",
-          "size": "79.76 MB"
+          "text": "Download APK v0.2.0 79.78 MB · Full APK",
+          "size": "79.78 MB"
         },
         {
-          "text-obb": "Download OBB/Cache v0.1.0 6.23 GB OBB",
+          "text-obb": "Download OBB/Cache v0.2.0 6.23 GB OBB",
           "size-obb": "6.23 GB"
         }
       ],
-      "download_size": "79.76 MB",
+      "download_size": "79.78 MB",
       "obb_expected": true,
-      "emu_link": "https://dl.apkvision.org/batman-arkham-asylum/Batman-Arkham-Asylum-v0.1.0-APKVISION.apk",
-      "direct_apk": "https://dl.apkvision.org/batman-arkham-asylum/Batman-Arkham-Asylum-v0.1.0-APKVISION.apk",
+      "emu_link": "https://dl.apkvision.org/batman-arkham-asylum/Batman-Arkham-Asylum-v0.2.0-APKVISION.apk?v=70b44a5c90fb9c29",
+      "direct_apk": "https://dl.apkvision.org/batman-arkham-asylum/Batman-Arkham-Asylum-v0.2.0-APKVISION.apk?v=70b44a5c90fb9c29",
       "obb_link": "https://dl.apkvision.net/batman-arkham-asylum/arkhamasylum-apkvision.7z",
       "data_links": [
         {
@@ -749,7 +913,6 @@
       ],
       "has_data_files": true,
       "obb_missing": false,
-      "steam_appid": 35140,
       "shots_ok": true,
       "links_ok": true,
       "new_game_status": false
@@ -6979,42 +7142,42 @@
       ],
       "download_links": [
         {
-          "label": "Download APK · APKVision Server 1 192.89 MB · Full · APK",
-          "url": "https://dl.apkvision.org/gunsaw/Gunsaw-Mobile-v3.1.4-APKVISION.apk?v=7b52c363b52dd886",
+          "label": "Download APK · APKVision Server 1 192.96 MB · Full · APK",
+          "url": "https://dl.apkvision.org/gunsaw/Gunsaw-Mobile-v3.2.0-APKVISION.apk?v=4a5554d3a07951cc",
           "type": "apk",
           "file": "APK",
-          "button": "Download APK v3.1.4 192.89 MB · Full APK",
+          "button": "Download APK v3.2.0 192.96 MB · Full APK",
           "verified": true,
           "status": 200,
-          "bytes": 202255517,
-          "size": "192.89 MB"
+          "bytes": 202337437,
+          "size": "192.96 MB"
         },
         {
-          "label": "Download APK · APKVision Server 1 191.60 MB · APK",
-          "url": "https://dl.apkvision.org/gunsaw/Gunsaw-Mobile-v3.1.4-APKVISION-apk2.apk?v=6d5c8fe2c0d6682e",
+          "label": "Download APK · APKVision Server 1 191.68 MB · APK",
+          "url": "https://dl.apkvision.org/gunsaw/Gunsaw-Mobile-v3.2.0-APKVISION-apk2.apk?v=6b426c9329dc9334",
           "type": "apk",
           "file": "APK",
-          "button": "Download ARMv7 v3.1.4 191.60 MB ARMv7",
+          "button": "Download ARMv7 v3.2.0 191.68 MB ARMv7",
           "verified": true,
           "status": 200,
-          "bytes": 200903843,
-          "size": "191.60 MB"
+          "bytes": 200989859,
+          "size": "191.68 MB"
         }
       ],
       "size_candidates": [
         {
-          "text": "Download APK v3.1.4 192.89 MB · Full APK",
-          "size": "192.89 MB"
+          "text": "Download APK v3.2.0 192.96 MB · Full APK",
+          "size": "192.96 MB"
         },
         {
-          "text": "Download ARMv7 v3.1.4 191.60 MB ARMv7",
-          "size": "191.60 MB"
+          "text": "Download ARMv7 v3.2.0 191.68 MB ARMv7",
+          "size": "191.68 MB"
         }
       ],
-      "download_size": "192.89 MB",
+      "download_size": "192.96 MB",
       "obb_expected": false,
-      "emu_link": "https://dl.apkvision.org/gunsaw/Gunsaw-Mobile-v3.1.4-APKVISION.apk?v=7b52c363b52dd886",
-      "direct_apk": "https://dl.apkvision.org/gunsaw/Gunsaw-Mobile-v3.1.4-APKVISION.apk?v=7b52c363b52dd886",
+      "emu_link": "https://dl.apkvision.org/gunsaw/Gunsaw-Mobile-v3.2.0-APKVISION.apk?v=4a5554d3a07951cc",
+      "direct_apk": "https://dl.apkvision.org/gunsaw/Gunsaw-Mobile-v3.2.0-APKVISION.apk?v=4a5554d3a07951cc",
       "obb_link": null,
       "data_links": [],
       "has_data_files": false,
