@@ -1,7 +1,642 @@
 {
   "source": "https://apkvision.org/ports/",
-  "total_games": 443,
+  "total_games": 451,
   "games": [
+    {
+      "thumbnail": "https://apkvision.org/wp-content/uploads/2026/12/17333-1666081380-140x140.jpg",
+      "id": 136616,
+      "title": "Battlefield 2142: Deluxe Edition",
+      "url": "https://apkvision.org/games/action/battlefield-2142-deluxe-edition-136616/",
+      "genre": "action",
+      "edition": "Full",
+      "version": "v20261223",
+      "description": "Battlefield 2142: Deluxe Edition is a futuristic first-person shooter that throws you into a desperate war for humanity's survival in a world devastated",
+      "short_description": "Battlefield 2142: Deluxe Edition is a futuristic first-person shooter that throws you into a desperate war for humanity's survival in a world devastated",
+      "rating": {
+        "value": 4.27,
+        "votes": 33,
+        "scale": 5
+      },
+      "works_percent": {
+        "votes": 34,
+        "percent": 85
+      },
+      "developer": "ELECTRONIC ARTS",
+      "min_config": {
+        "os_version": "Android 9",
+        "other_requirements": [
+          "arm64-v8a"
+        ]
+      },
+      "images": [
+        "https://img.apkvision.org/battlefield-2142-deluxe-edition/battlefield-2142-deluxe-edition-1.webp",
+        "https://img.apkvision.org/battlefield-2142-deluxe-edition/battlefield-2142-deluxe-edition-2.webp",
+        "https://img.apkvision.org/battlefield-2142-deluxe-edition/battlefield-2142-deluxe-edition-3.webp",
+        "https://img.apkvision.org/battlefield-2142-deluxe-edition/battlefield-2142-deluxe-edition-4.webp"
+      ],
+      "download_links": [
+        {
+          "label": "Download APK · APKVision Server 1 15.82 MB · Full · APK",
+          "url": "https://dl.apkvision.org/battlefield-2142-deluxe-edition/OpenBF2142-v20261223-full-apkvision.apk",
+          "type": "apk",
+          "file": "APK",
+          "button": "Download APK v20261223 15.82 MB · Full APK",
+          "verified": true,
+          "status": 200,
+          "bytes": 16586739,
+          "size": "15.82 MB"
+        },
+        {
+          "label": "Download ZIP · APKVision Server 1 2.62 GB · ZIP",
+          "url": "https://dl.apkvision.net/battlefield-2142-deluxe-edition/Battlefield-2142-Deluxe-Edition-apkvision.zip",
+          "type": "zip",
+          "file": "ZIP",
+          "button": "Download ZIP v20261223 2.62 GB ZIP",
+          "verified": true,
+          "status": 200,
+          "bytes": 2812388138,
+          "size": "2.62 GB"
+        },
+        {
+          "label": "Download ZIP · APKVision Server 2 2.62 GB · ZIP",
+          "url": "https://dl2.apkvision.net/battlefield-2142-deluxe-edition/Battlefield-2142-Deluxe-Edition-apkvision.zip",
+          "type": "zip",
+          "file": "ZIP",
+          "button": "Download ZIP v20261223 2.62 GB ZIP",
+          "verified": true,
+          "status": 200,
+          "bytes": 2812388138,
+          "size": "2.62 GB"
+        }
+      ],
+      "size_candidates": [
+        {
+          "text": "Download APK v20261223 15.82 MB · Full APK",
+          "size": "15.82 MB"
+        },
+        {
+          "text": "Download ZIP v20261223 2.62 GB ZIP",
+          "size": "2.62 GB"
+        }
+      ],
+      "download_size": "15.82 MB",
+      "obb_expected": false,
+      "emu_link": "https://dl.apkvision.org/battlefield-2142-deluxe-edition/OpenBF2142-v20261223-full-apkvision.apk",
+      "direct_apk": "https://dl.apkvision.org/battlefield-2142-deluxe-edition/OpenBF2142-v20261223-full-apkvision.apk",
+      "obb_link": null,
+      "data_links": [
+        {
+          "type": "ZIP",
+          "role": "data",
+          "size": "2.62 GB",
+          "bytes": 2812388138,
+          "url": "https://dl.apkvision.net/battlefield-2142-deluxe-edition/Battlefield-2142-Deluxe-Edition-apkvision.zip",
+          "mirror": "https://dl2.apkvision.net/battlefield-2142-deluxe-edition/Battlefield-2142-Deluxe-Edition-apkvision.zip",
+          "verified": true,
+          "label": "Download ZIP · APKVision Server 1 2.62 GB · ZIP"
+        }
+      ],
+      "has_data_files": true,
+      "obb_missing": false,
+      "shots_ok": true,
+      "links_ok": true,
+      "new_game_status": true
+    },
+    {
+      "thumbnail": "https://apkvision.org/wp-content/uploads/2026/12/684a0r4yw2ib1-140x140.jpg",
+      "id": 136614,
+      "title": "Saint Seiya: Soldiers’ Soul",
+      "url": "https://apkvision.org/games/action/saint-seiya-soldiers-soul-136614/",
+      "genre": "action",
+      "edition": "Full",
+      "version": "vBETA 1.2",
+      "description": "Saint Seiya: Soldiers' Soul is an action-packed fighting game that brings the legendary world of Saint Seiya to life, letting you step into the armor of",
+      "short_description": "Saint Seiya: Soldiers' Soul is an action-packed fighting game that brings the legendary world of Saint Seiya to life, letting you step into the armor of",
+      "rating": {
+        "value": 4.04,
+        "votes": 28,
+        "scale": 5
+      },
+      "works_percent": {
+        "votes": 51,
+        "percent": 86
+      },
+      "developer": "BANDAI NAMCO Entertainment Inc.",
+      "min_config": {
+        "os_version": "Android 10",
+        "other_requirements": [
+          "arm64-v8a"
+        ]
+      },
+      "images": [
+        "https://apkvision.org/wp-content/uploads/2026/12/684a0r4yw2ib1.jpg"
+      ],
+      "download_links": [
+        {
+          "label": "Download APK · APKVision Server 1 88.75 MB · Full · APK",
+          "url": "https://dl.apkvision.org/saint-seiya-soldiers-soul/Saint-Seiya-Soldiers-Soul-vBETA-1.2-full-apkvision.apk",
+          "type": "apk",
+          "file": "APK",
+          "button": "Download APK vBETA 1.2 88.75 MB · Full APK",
+          "verified": true,
+          "status": 200,
+          "bytes": 93061133,
+          "size": "88.75 MB"
+        }
+      ],
+      "size_candidates": [
+        {
+          "text": "Download APK vBETA 1.2 88.75 MB · Full APK",
+          "size": "88.75 MB"
+        }
+      ],
+      "download_size": "88.75 MB",
+      "obb_expected": false,
+      "emu_link": "https://dl.apkvision.org/saint-seiya-soldiers-soul/Saint-Seiya-Soldiers-Soul-vBETA-1.2-full-apkvision.apk",
+      "direct_apk": "https://dl.apkvision.org/saint-seiya-soldiers-soul/Saint-Seiya-Soldiers-Soul-vBETA-1.2-full-apkvision.apk",
+      "obb_link": null,
+      "data_links": [],
+      "has_data_files": false,
+      "obb_missing": false,
+      "steam_appid": null,
+      "shots_ok": false,
+      "links_ok": true,
+      "new_game_status": true
+    },
+    {
+      "thumbnail": "https://apkvision.org/wp-content/uploads/2026/12/postal-brain-damaged-140x140.jpg",
+      "id": 136599,
+      "title": "POSTAL: Brain Damaged",
+      "url": "https://apkvision.org/games/action/postal-brain-damaged-136599/",
+      "genre": "action",
+      "edition": "Full",
+      "version": "v1.0",
+      "description": "POSTAL: Brain Damaged is a fast-paced first-person shooter that combines old-school action with outrageous humor and surreal environments. Step into the",
+      "short_description": "POSTAL: Brain Damaged is a fast-paced first-person shooter that combines old-school action with outrageous humor and surreal environments. Step into the",
+      "rating": {
+        "value": 4.22,
+        "votes": 27,
+        "scale": 5
+      },
+      "works_percent": {
+        "votes": 32,
+        "percent": 75
+      },
+      "developer": "Hyperstrange",
+      "min_config": {
+        "os_version": "Android 5.0",
+        "other_requirements": [
+          "arm64-v8a"
+        ]
+      },
+      "images": [
+        "https://img.apkvision.org/postal-brain-damaged/postal-brain-damaged-1.webp",
+        "https://img.apkvision.org/postal-brain-damaged/postal-brain-damaged-2.webp",
+        "https://img.apkvision.org/postal-brain-damaged/postal-brain-damaged-3.webp",
+        "https://img.apkvision.org/postal-brain-damaged/postal-brain-damaged-4.webp"
+      ],
+      "download_links": [
+        {
+          "label": "Download APK · APKVision Server 1 2.46 GB · Full · APK",
+          "url": "https://dl.apkvision.org/postal-brain-damaged/POSTAL-BD-v1.0-APKVISION.apk",
+          "type": "apk",
+          "file": "APK",
+          "button": "Download APK v1.0 2.46 GB · Full APK",
+          "verified": true,
+          "status": 200,
+          "bytes": 2644583251,
+          "size": "2.46 GB"
+        }
+      ],
+      "size_candidates": [
+        {
+          "text": "Download APK v1.0 2.46 GB · Full APK",
+          "size": "2.46 GB"
+        }
+      ],
+      "download_size": "2.46 GB",
+      "obb_expected": false,
+      "emu_link": "https://dl.apkvision.org/postal-brain-damaged/POSTAL-BD-v1.0-APKVISION.apk",
+      "direct_apk": "https://dl.apkvision.org/postal-brain-damaged/POSTAL-BD-v1.0-APKVISION.apk",
+      "obb_link": null,
+      "data_links": [],
+      "has_data_files": false,
+      "obb_missing": false,
+      "shots_ok": true,
+      "links_ok": true,
+      "new_game_status": true
+    },
+    {
+      "thumbnail": "https://apkvision.org/wp-content/uploads/2026/12/travellers-rest-140x140.jpg",
+      "id": 136604,
+      "title": "Travellers Rest",
+      "url": "https://apkvision.org/games/adventure/travellers-rest-136604/",
+      "genre": "adventure",
+      "edition": "Full",
+      "version": "v0.84-native-offline-ui",
+      "description": "Travellers Rest is a cozy pixel-art management simulator where you run your own medieval tavern. Brew beer, prepare delicious meals, grow crops, and serve",
+      "short_description": "Travellers Rest is a cozy pixel-art management simulator where you run your own medieval tavern. Brew beer, prepare delicious meals, grow crops, and serve",
+      "rating": {
+        "value": 3.81,
+        "votes": 36,
+        "scale": 5
+      },
+      "works_percent": {
+        "votes": 32,
+        "percent": 50
+      },
+      "developer": "Isolated Games",
+      "min_config": {
+        "os_version": "Android 5.0",
+        "other_requirements": [
+          "arm64-v8a"
+        ]
+      },
+      "images": [
+        "https://img.apkvision.org/travellers-rest/travellers-rest-1.webp",
+        "https://img.apkvision.org/travellers-rest/travellers-rest-2.webp",
+        "https://img.apkvision.org/travellers-rest/travellers-rest-3.webp",
+        "https://img.apkvision.org/travellers-rest/travellers-rest-4.webp"
+      ],
+      "download_links": [
+        {
+          "label": "Download APK · APKVision Server 1 669.27 MB · Full · APK",
+          "url": "https://dl.apkvision.org/travellers-rest/Travellers-Rest-v0.84-APKVISION.apk",
+          "type": "apk",
+          "file": "APK",
+          "button": "Download APK v0.84-native-offline-ui 669.27 MB · Full APK",
+          "verified": true,
+          "status": 200,
+          "bytes": 701785127,
+          "size": "669.27 MB"
+        }
+      ],
+      "size_candidates": [
+        {
+          "text": "Download APK v0.84-native-offline-ui 669.27 MB · Full APK",
+          "size": "669.27 MB"
+        }
+      ],
+      "download_size": "669.27 MB",
+      "obb_expected": false,
+      "emu_link": "https://dl.apkvision.org/travellers-rest/Travellers-Rest-v0.84-APKVISION.apk",
+      "direct_apk": "https://dl.apkvision.org/travellers-rest/Travellers-Rest-v0.84-APKVISION.apk",
+      "obb_link": null,
+      "data_links": [],
+      "has_data_files": false,
+      "obb_missing": false,
+      "shots_ok": true,
+      "links_ok": true,
+      "new_game_status": true
+    },
+    {
+      "thumbnail": "https://apkvision.org/wp-content/uploads/2026/12/resident-evil-3-140x140.webp",
+      "id": 136594,
+      "title": "Resident Evil 3",
+      "url": "https://apkvision.org/games/action/resident-evil-3-136594/",
+      "genre": "action",
+      "edition": "Full",
+      "version": "v0.1.0",
+      "description": "Resident Evil 3 is a survival horror action game that follows Jill Valentine as she struggles to escape Raccoon City during a deadly zombie outbreak.",
+      "short_description": "Resident Evil 3 is a survival horror action game that follows Jill Valentine as she struggles to escape Raccoon City during a deadly zombie outbreak.",
+      "rating": {
+        "value": 4.44,
+        "votes": 25,
+        "scale": 5
+      },
+      "works_percent": {
+        "votes": 38,
+        "percent": 74
+      },
+      "developer": "CAPCOM",
+      "min_config": {
+        "os_version": "Android 5.0",
+        "other_requirements": [
+          "arm64-v8a"
+        ]
+      },
+      "images": [
+        "https://img.apkvision.org/resident-evil-3/resident-evil-3-1.webp",
+        "https://img.apkvision.org/resident-evil-3/resident-evil-3-2.webp",
+        "https://img.apkvision.org/resident-evil-3/resident-evil-3-3.webp",
+        "https://img.apkvision.org/resident-evil-3/resident-evil-3-4.webp"
+      ],
+      "download_links": [
+        {
+          "label": "Download APK · APKVision Server 1 286.7 MB · Full · APK",
+          "url": "https://dl.apkvision.org/resident-evil-3/Project-Nemesis-v0.1.0-APKVISION.apk",
+          "type": "apk",
+          "file": "APK",
+          "button": "Download APK v0.1.0 286.7 MB · Full APK",
+          "verified": true,
+          "status": 200,
+          "bytes": 300628827,
+          "size": "286.7 MB"
+        },
+        {
+          "label": "Download",
+          "url": "https://dl.apkvision.net/resident-evil-3/resident-evil-3-dlc-apkvision.7z",
+          "type": "7z",
+          "file": "7Z",
+          "button": "Download APK v0.1.0 286.7 MB · Full APK",
+          "verified": true,
+          "status": 200,
+          "bytes": 479933563,
+          "size": "286.7 MB"
+        },
+        {
+          "label": "Download OBB / Cache · APKVision Server 1 19.03 GB · 7Z",
+          "url": "https://dl.apkvision.net/resident-evil-3/Project-Nemesis-apkvision.7z",
+          "type": "obb",
+          "file": "7Z",
+          "button": "Download OBB/Cache v0.1.0 19.03 GB OBB",
+          "verified": true,
+          "status": 200,
+          "bytes": 20434692967,
+          "size": "19.03 GB"
+        },
+        {
+          "label": "Download OBB / Cache · APKVision Server 2 19.03 GB · 7Z",
+          "url": "https://dl2.apkvision.net/resident-evil-3/Project-Nemesis-apkvision.7z",
+          "type": "obb",
+          "file": "7Z",
+          "button": "Download OBB/Cache v0.1.0 19.03 GB OBB",
+          "verified": true,
+          "status": 200,
+          "bytes": 20434692967,
+          "size": "19.03 GB"
+        }
+      ],
+      "size_candidates": [
+        {
+          "text": "Download APK v0.1.0 286.7 MB · Full APK",
+          "size": "286.7 MB"
+        },
+        {
+          "text-obb": "Download OBB/Cache v0.1.0 19.03 GB OBB",
+          "size-obb": "19.03 GB"
+        }
+      ],
+      "download_size": "286.7 MB",
+      "obb_expected": true,
+      "emu_link": "https://dl.apkvision.org/resident-evil-3/Project-Nemesis-v0.1.0-APKVISION.apk",
+      "direct_apk": "https://dl.apkvision.org/resident-evil-3/Project-Nemesis-v0.1.0-APKVISION.apk",
+      "obb_link": "https://dl.apkvision.net/resident-evil-3/Project-Nemesis-apkvision.7z",
+      "data_links": [
+        {
+          "type": "7Z",
+          "role": "data",
+          "size": "286.7 MB",
+          "bytes": 479933563,
+          "url": "https://dl.apkvision.net/resident-evil-3/resident-evil-3-dlc-apkvision.7z",
+          "mirror": null,
+          "verified": true,
+          "label": "Download"
+        },
+        {
+          "type": "7Z",
+          "role": "obb",
+          "size": "19.03 GB",
+          "bytes": 20434692967,
+          "url": "https://dl.apkvision.net/resident-evil-3/Project-Nemesis-apkvision.7z",
+          "mirror": "https://dl2.apkvision.net/resident-evil-3/Project-Nemesis-apkvision.7z",
+          "verified": true,
+          "label": "Download OBB / Cache · APKVision Server 1 19.03 GB · 7Z"
+        }
+      ],
+      "has_data_files": true,
+      "obb_missing": false,
+      "shots_ok": true,
+      "links_ok": true,
+      "new_game_status": true
+    },
+    {
+      "thumbnail": "https://apkvision.org/wp-content/uploads/2026/12/resident_evil_zero-square_1-140x140.jpg",
+      "id": 136601,
+      "title": "Resident Evil 0",
+      "url": "https://apkvision.org/games/action/resident-evil-0-136601/",
+      "genre": "action",
+      "edition": "Full",
+      "version": "vBETA 1.0",
+      "description": "Resident Evil 0 is a survival horror adventure that takes you back to the very beginning of the nightmare that would eventually engulf Raccoon City. Set",
+      "short_description": "Resident Evil 0 is a survival horror adventure that takes you back to the very beginning of the nightmare that would eventually engulf Raccoon City. Set",
+      "rating": {
+        "value": 4.52,
+        "votes": 48,
+        "scale": 5
+      },
+      "works_percent": {
+        "votes": 144,
+        "percent": 84
+      },
+      "developer": "CAPCOM CO.",
+      "min_config": {
+        "os_version": "Android 10",
+        "other_requirements": [
+          "arm64-v8a"
+        ]
+      },
+      "images": [
+        "https://img.apkvision.org/resident-evil-0/resident-evil-0-1.webp",
+        "https://img.apkvision.org/resident-evil-0/resident-evil-0-2.webp",
+        "https://img.apkvision.org/resident-evil-0/resident-evil-0-3.webp",
+        "https://img.apkvision.org/resident-evil-0/resident-evil-0-4.webp"
+      ],
+      "download_links": [
+        {
+          "label": "Download APK · APKVision Server 1 65.28 MB · Full · APK",
+          "url": "https://dl.apkvision.org/resident-evil-0/Resident-Evil-0-vBETA-1.0-full-apkvision.apk",
+          "type": "apk",
+          "file": "APK",
+          "button": "Download APK vBETA 1.0 65.28 MB · Full APK",
+          "verified": true,
+          "status": 200,
+          "bytes": 68451273,
+          "size": "65.28 MB"
+        }
+      ],
+      "size_candidates": [
+        {
+          "text": "Download APK vBETA 1.0 65.28 MB · Full APK",
+          "size": "65.28 MB"
+        }
+      ],
+      "download_size": "65.28 MB",
+      "obb_expected": false,
+      "emu_link": "https://dl.apkvision.org/resident-evil-0/Resident-Evil-0-vBETA-1.0-full-apkvision.apk",
+      "direct_apk": "https://dl.apkvision.org/resident-evil-0/Resident-Evil-0-vBETA-1.0-full-apkvision.apk",
+      "obb_link": null,
+      "data_links": [],
+      "has_data_files": false,
+      "obb_missing": false,
+      "shots_ok": true,
+      "links_ok": true,
+      "new_game_status": true
+    },
+    {
+      "thumbnail": "https://apkvision.org/wp-content/uploads/2026/12/test_drive_unlimited-square_1-140x140.jpg",
+      "id": 136589,
+      "title": "Test Drive Unlimited",
+      "url": "https://apkvision.org/games/racing/test-drive-unlimited-136589/",
+      "genre": "racing",
+      "edition": "Full",
+      "version": "v0.1.1",
+      "description": "Test Drive Unlimited is an open-world racing game that invites you to leave everyday life behind and experience the ultimate island getaway on the",
+      "short_description": "Test Drive Unlimited is an open-world racing game that invites you to leave everyday life behind and experience the ultimate island getaway on the",
+      "rating": {
+        "value": 4.44,
+        "votes": 48,
+        "scale": 5
+      },
+      "works_percent": {
+        "votes": 90,
+        "percent": 64
+      },
+      "developer": "Eden Games",
+      "min_config": {
+        "os_version": "Android 10",
+        "other_requirements": [
+          "arm64-v8a"
+        ]
+      },
+      "images": [
+        "https://img.apkvision.org/test-drive-unlimited/test-drive-unlimited-1.webp",
+        "https://img.apkvision.org/test-drive-unlimited/test-drive-unlimited-2.webp",
+        "https://img.apkvision.org/test-drive-unlimited/test-drive-unlimited-3.webp",
+        "https://img.apkvision.org/test-drive-unlimited/test-drive-unlimited-4.webp"
+      ],
+      "download_links": [
+        {
+          "label": "Download APK · APKVision Server 1 103.17 MB · Full · APK",
+          "url": "https://dl.apkvision.org/test-drive-unlimited/Test-Drive-Unlimited-v0.1.1-full-apkvision.apk",
+          "type": "apk",
+          "file": "APK",
+          "button": "Download APK v0.1.1 103.17 MB · Full APK",
+          "verified": true,
+          "status": 200,
+          "bytes": 108177729,
+          "size": "103.17 MB"
+        },
+        {
+          "label": "Download 7Z · APKVision Server 1 2.09 GB · 7Z",
+          "url": "https://dl.apkvision.net/test-drive-unlimited/TestDriveUnlimited-apkvision.7z",
+          "type": "7z",
+          "file": "7Z",
+          "button": "Download 7Z v0.1.1 2.09 GB 7Z",
+          "verified": true,
+          "status": 200,
+          "bytes": 2239084112,
+          "size": "2.09 GB"
+        },
+        {
+          "label": "Download 7Z · APKVision Server 2 2.09 GB · 7Z",
+          "url": "https://dl2.apkvision.net/test-drive-unlimited/TestDriveUnlimited-apkvision.7z",
+          "type": "7z",
+          "file": "7Z",
+          "button": "Download 7Z v0.1.1 2.09 GB 7Z",
+          "verified": true,
+          "status": 200,
+          "bytes": 2239084112,
+          "size": "2.09 GB"
+        }
+      ],
+      "size_candidates": [
+        {
+          "text": "Download APK v0.1.1 103.17 MB · Full APK",
+          "size": "103.17 MB"
+        },
+        {
+          "text": "Download 7Z v0.1.1 2.09 GB 7Z",
+          "size": "2.09 GB"
+        }
+      ],
+      "download_size": "103.17 MB",
+      "obb_expected": false,
+      "emu_link": "https://dl.apkvision.org/test-drive-unlimited/Test-Drive-Unlimited-v0.1.1-full-apkvision.apk",
+      "direct_apk": "https://dl.apkvision.org/test-drive-unlimited/Test-Drive-Unlimited-v0.1.1-full-apkvision.apk",
+      "obb_link": null,
+      "data_links": [
+        {
+          "type": "7Z",
+          "role": "data",
+          "size": "2.09 GB",
+          "bytes": 2239084112,
+          "url": "https://dl.apkvision.net/test-drive-unlimited/TestDriveUnlimited-apkvision.7z",
+          "mirror": "https://dl2.apkvision.net/test-drive-unlimited/TestDriveUnlimited-apkvision.7z",
+          "verified": true,
+          "label": "Download 7Z · APKVision Server 1 2.09 GB · 7Z"
+        }
+      ],
+      "has_data_files": true,
+      "obb_missing": false,
+      "shots_ok": true,
+      "links_ok": true,
+      "new_game_status": true
+    },
+    {
+      "thumbnail": "https://apkvision.org/wp-content/uploads/2026/12/medal-of-honor-frontline-140x140.jpg",
+      "id": 136612,
+      "title": "Medal of Honor: Frontline",
+      "url": "https://apkvision.org/games/action/medal-of-honor-frontline-136612/",
+      "genre": "action",
+      "edition": "Full",
+      "version": "v1.0",
+      "description": "Medal of Honor: Frontline is a classic World War II first-person shooter that puts players in the role of Lieutenant Jimmy Patterson, an American OSS",
+      "short_description": "Medal of Honor: Frontline is a classic World War II first-person shooter that puts players in the role of Lieutenant Jimmy Patterson, an American OSS",
+      "rating": {
+        "value": 4.43,
+        "votes": 23,
+        "scale": 5
+      },
+      "works_percent": {
+        "votes": 53,
+        "percent": 79
+      },
+      "developer": "ELECTRONIC ARTS",
+      "min_config": {
+        "os_version": "Android 5.0",
+        "other_requirements": [
+          "arm64-v8a"
+        ]
+      },
+      "images": [
+        "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/47790/ss_4be04024e44a72c1f336085a5bb26d94e6b7df1d.1920x1080.jpg?t=1777494872",
+        "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/47790/ss_70a9c0a543b17d60a4a1c884604bb0ca2a2079c9.1920x1080.jpg?t=1777494872",
+        "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/47790/ss_e35adf28af437c7251eff16293dabaf4ab5f2de5.1920x1080.jpg?t=1777494872",
+        "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/47790/ss_455a0a95d26c9eeee9424952dc3b03bb200533ed.1920x1080.jpg?t=1777494872"
+      ],
+      "download_links": [
+        {
+          "label": "Download APK · APKVision Server 1 119.34 MB · Full · APK",
+          "url": "https://dl.apkvision.org/medal-of-honor-frontline/Medal-of-Honor-Frontline-v1.0-APKVISION.apk",
+          "type": "apk",
+          "file": "APK",
+          "button": "Download APK v1.0 119.34 MB · Full APK",
+          "verified": true,
+          "status": 200,
+          "bytes": 125139369,
+          "size": "119.34 MB"
+        }
+      ],
+      "size_candidates": [
+        {
+          "text": "Download APK v1.0 119.34 MB · Full APK",
+          "size": "119.34 MB"
+        }
+      ],
+      "download_size": "119.34 MB",
+      "obb_expected": false,
+      "emu_link": "https://dl.apkvision.org/medal-of-honor-frontline/Medal-of-Honor-Frontline-v1.0-APKVISION.apk",
+      "direct_apk": "https://dl.apkvision.org/medal-of-honor-frontline/Medal-of-Honor-Frontline-v1.0-APKVISION.apk",
+      "obb_link": null,
+      "data_links": [],
+      "has_data_files": false,
+      "obb_missing": false,
+      "steam_appid": 47790,
+      "shots_ok": true,
+      "links_ok": true,
+      "new_game_status": true
+    },
     {
       "thumbnail": "https://apkvision.org/wp-content/uploads/2026/12/metal_gear_solid_3_snake_eater-square_2-140x140.png",
       "id": 136585,
@@ -100,7 +735,7 @@
       "obb_missing": false,
       "shots_ok": true,
       "links_ok": true,
-      "new_game_status": true
+      "new_game_status": false
     },
     {
       "thumbnail": "https://apkvision.org/wp-content/uploads/2026/12/driver-parallel-lines-140x140.jpg",
@@ -164,7 +799,7 @@
       "steam_appid": 21780,
       "shots_ok": true,
       "links_ok": true,
-      "new_game_status": true
+      "new_game_status": false
     },
     {
       "thumbnail": "https://apkvision.org/wp-content/uploads/2026/12/spider-man_web_of_shadows-square-140x140.jpg",
