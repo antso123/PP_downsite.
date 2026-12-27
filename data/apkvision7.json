@@ -8976,27 +8976,27 @@
       ],
       "download_links": [
         {
-          "label": "Download APK · APKVision Server 1 865.92 MB · Full · APK",
-          "url": "https://dl.apkvision.org/no-im-not-a-human/No-I-m-not-a-Human-v1.8-full-apkvision.apk",
+          "label": "Download APK · APKVision Server 1 864.21 MB · Full · APK",
+          "url": "https://dl.apkvision.org/no-im-not-a-human/No-I-m-not-a-Human-v1.9.0-full-apkvision.apk",
           "type": "apk",
           "file": "APK",
-          "button": "Download APK v1.8 865.92 MB · Full APK",
+          "button": "Download APK v1.9.0 864.21 MB · Full APK",
           "verified": true,
           "status": 200,
-          "bytes": 907979929,
-          "size": "865.92 MB"
+          "bytes": 906194893,
+          "size": "864.21 MB"
         }
       ],
       "size_candidates": [
         {
-          "text": "Download APK v1.8 865.92 MB · Full APK",
-          "size": "865.92 MB"
+          "text": "Download APK v1.9.0 864.21 MB · Full APK",
+          "size": "864.21 MB"
         }
       ],
-      "download_size": "865.92 MB",
+      "download_size": "864.21 MB",
       "obb_expected": false,
-      "emu_link": "https://dl.apkvision.org/no-im-not-a-human/No-I-m-not-a-Human-v1.8-full-apkvision.apk",
-      "direct_apk": "https://dl.apkvision.org/no-im-not-a-human/No-I-m-not-a-Human-v1.8-full-apkvision.apk",
+      "emu_link": "https://dl.apkvision.org/no-im-not-a-human/No-I-m-not-a-Human-v1.9.0-full-apkvision.apk",
+      "direct_apk": "https://dl.apkvision.org/no-im-not-a-human/No-I-m-not-a-Human-v1.9.0-full-apkvision.apk",
       "obb_link": null,
       "data_links": [],
       "has_data_files": false,
@@ -9040,64 +9040,64 @@
       ],
       "download_links": [
         {
-          "label": "Download APK · APKVision Server 1 37.86 MB · Full · APK",
-          "url": "https://dl.apkvision.org/x-men-origins-wolverine/X-Men-Origins-Wolverine-v1.0.0-full-apkvision.apk",
+          "label": "Download APK · APKVision Server 1 72.59 MB · Full · APK",
+          "url": "https://dl.apkvision.org/x-men-origins-wolverine/X-Men-Origins-Wolverine-v0.3.1-APKVISION.apk?v=6c5bce323af6ef26",
           "type": "apk",
           "file": "APK",
-          "button": "Download APK v1.0.0 37.86 MB · Full APK",
+          "button": "Download APK v0.3.1 72.59 MB · Full APK",
           "verified": true,
           "status": 200,
-          "bytes": 39701324,
-          "size": "37.86 MB"
+          "bytes": 76119946,
+          "size": "72.59 MB"
         },
         {
-          "label": "Download ZIP · APKVision Server 1 6.04 GB · ZIP",
-          "url": "https://dl.apkvision.net/x-men-origins-wolverine/Xmen-Origins-Wolverine-apkvision.zip",
-          "type": "zip",
-          "file": "ZIP",
-          "button": "Download ZIP v1.0.0 6.04 GB ZIP",
+          "label": "Download OBB / Cache · APKVision Server 1 5.21 GB · 7Z",
+          "url": "https://dl.apkvision.net/x-men-origins-wolverine/XMenOriginsWolverine-apkvision.7z",
+          "type": "obb",
+          "file": "7Z",
+          "button": "Download OBB/Cache v0.3.1 5.21 GB OBB",
           "verified": true,
           "status": 200,
-          "bytes": 6490043737,
-          "size": "6.04 GB"
+          "bytes": 5589319525,
+          "size": "5.21 GB"
         },
         {
-          "label": "Download ZIP · APKVision Server 2 6.04 GB · ZIP",
-          "url": "https://dl2.apkvision.net/x-men-origins-wolverine/Xmen-Origins-Wolverine-apkvision.zip",
-          "type": "zip",
-          "file": "ZIP",
-          "button": "Download ZIP v1.0.0 6.04 GB ZIP",
+          "label": "Download OBB / Cache · APKVision Server 2 5.21 GB · 7Z",
+          "url": "https://dl2.apkvision.net/x-men-origins-wolverine/XMenOriginsWolverine-apkvision.7z",
+          "type": "obb",
+          "file": "7Z",
+          "button": "Download OBB/Cache v0.3.1 5.21 GB OBB",
           "verified": true,
           "status": 200,
-          "bytes": 6490043737,
-          "size": "6.04 GB"
+          "bytes": 5589319525,
+          "size": "5.21 GB"
         }
       ],
       "size_candidates": [
         {
-          "text": "Download APK v1.0.0 37.86 MB · Full APK",
-          "size": "37.86 MB"
+          "text": "Download APK v0.3.1 72.59 MB · Full APK",
+          "size": "72.59 MB"
         },
         {
-          "text": "Download ZIP v1.0.0 6.04 GB ZIP",
-          "size": "6.04 GB"
+          "text-obb": "Download OBB/Cache v0.3.1 5.21 GB OBB",
+          "size-obb": "5.21 GB"
         }
       ],
-      "download_size": "37.86 MB",
-      "obb_expected": false,
-      "emu_link": "https://dl.apkvision.org/x-men-origins-wolverine/X-Men-Origins-Wolverine-v1.0.0-full-apkvision.apk",
-      "direct_apk": "https://dl.apkvision.org/x-men-origins-wolverine/X-Men-Origins-Wolverine-v1.0.0-full-apkvision.apk",
-      "obb_link": null,
+      "download_size": "72.59 MB",
+      "obb_expected": true,
+      "emu_link": "https://dl.apkvision.org/x-men-origins-wolverine/X-Men-Origins-Wolverine-v0.3.1-APKVISION.apk?v=6c5bce323af6ef26",
+      "direct_apk": "https://dl.apkvision.org/x-men-origins-wolverine/X-Men-Origins-Wolverine-v0.3.1-APKVISION.apk?v=6c5bce323af6ef26",
+      "obb_link": "https://dl.apkvision.net/x-men-origins-wolverine/XMenOriginsWolverine-apkvision.7z",
       "data_links": [
         {
-          "type": "ZIP",
-          "role": "data",
-          "size": "6.04 GB",
-          "bytes": 6490043737,
-          "url": "https://dl.apkvision.net/x-men-origins-wolverine/Xmen-Origins-Wolverine-apkvision.zip",
-          "mirror": "https://dl2.apkvision.net/x-men-origins-wolverine/Xmen-Origins-Wolverine-apkvision.zip",
+          "type": "7Z",
+          "role": "obb",
+          "size": "5.21 GB",
+          "bytes": 5589319525,
+          "url": "https://dl.apkvision.net/x-men-origins-wolverine/XMenOriginsWolverine-apkvision.7z",
+          "mirror": "https://dl2.apkvision.net/x-men-origins-wolverine/XMenOriginsWolverine-apkvision.7z",
           "verified": true,
-          "label": "Download ZIP · APKVision Server 1 6.04 GB · ZIP"
+          "label": "Download OBB / Cache · APKVision Server 1 5.21 GB · 7Z"
         }
       ],
       "has_data_files": true,
@@ -9269,26 +9269,26 @@
       "download_links": [
         {
           "label": "Download APK · APKVision Server 1 3.26 GB · Full · APK",
-          "url": "https://dl.apkvision.org/gothic-ii-complete-classic/Gothic-II-v1.0.1-full-apkvision.apk?v=4c3e3c22db93c856",
+          "url": "https://dl.apkvision.org/gothic-ii-complete-classic/Gothic-II-v1.0.9-full-apkvision.apk?v=508c619545bcba60",
           "type": "apk",
           "file": "APK",
-          "button": "Download APK v1.0.1 3.26 GB · Full APK",
+          "button": "Download APK v1.0.9 3.26 GB · Full APK",
           "verified": true,
           "status": 200,
-          "bytes": 3495587215,
+          "bytes": 3498819028,
           "size": "3.26 GB"
         }
       ],
       "size_candidates": [
         {
-          "text": "Download APK v1.0.1 3.26 GB · Full APK",
+          "text": "Download APK v1.0.9 3.26 GB · Full APK",
           "size": "3.26 GB"
         }
       ],
       "download_size": "3.26 GB",
       "obb_expected": false,
-      "emu_link": "https://dl.apkvision.org/gothic-ii-complete-classic/Gothic-II-v1.0.1-full-apkvision.apk?v=4c3e3c22db93c856",
-      "direct_apk": "https://dl.apkvision.org/gothic-ii-complete-classic/Gothic-II-v1.0.1-full-apkvision.apk?v=4c3e3c22db93c856",
+      "emu_link": "https://dl.apkvision.org/gothic-ii-complete-classic/Gothic-II-v1.0.9-full-apkvision.apk?v=508c619545bcba60",
+      "direct_apk": "https://dl.apkvision.org/gothic-ii-complete-classic/Gothic-II-v1.0.9-full-apkvision.apk?v=508c619545bcba60",
       "obb_link": null,
       "data_links": [],
       "has_data_files": false,
@@ -21228,27 +21228,27 @@
       ],
       "download_links": [
         {
-          "label": "Download APK · APKVision Server 1 54.92 MB · Full · APK",
-          "url": "https://dl.apkvision.org/your-only-move-is-hustle/Your-Only-Move-Is-Hustle-v1.11.2.1-full-apkvision.apk",
+          "label": "Download APK · APKVision Server 1 55.02 MB · Full · APK",
+          "url": "https://dl.apkvision.org/your-only-move-is-hustle/Your-Only-Move-Is-Hustle-v1.11.5.1-full-apkvision.apk",
           "type": "apk",
           "file": "APK",
-          "button": "Download APK v1.11.2.1 54.92 MB · Full APK",
+          "button": "Download APK v1.11.5.1 55.02 MB · Full APK",
           "verified": true,
           "status": 200,
-          "bytes": 57587410,
-          "size": "54.92 MB"
+          "bytes": 57694294,
+          "size": "55.02 MB"
         }
       ],
       "size_candidates": [
         {
-          "text": "Download APK v1.11.2.1 54.92 MB · Full APK",
-          "size": "54.92 MB"
+          "text": "Download APK v1.11.5.1 55.02 MB · Full APK",
+          "size": "55.02 MB"
         }
       ],
-      "download_size": "54.92 MB",
+      "download_size": "55.02 MB",
       "obb_expected": false,
-      "emu_link": "https://dl.apkvision.org/your-only-move-is-hustle/Your-Only-Move-Is-Hustle-v1.11.2.1-full-apkvision.apk",
-      "direct_apk": "https://dl.apkvision.org/your-only-move-is-hustle/Your-Only-Move-Is-Hustle-v1.11.2.1-full-apkvision.apk",
+      "emu_link": "https://dl.apkvision.org/your-only-move-is-hustle/Your-Only-Move-Is-Hustle-v1.11.5.1-full-apkvision.apk",
+      "direct_apk": "https://dl.apkvision.org/your-only-move-is-hustle/Your-Only-Move-Is-Hustle-v1.11.5.1-full-apkvision.apk",
       "obb_link": null,
       "data_links": [],
       "has_data_files": false,
@@ -25221,26 +25221,26 @@
       "download_links": [
         {
           "label": "Download APK · APKVision Server 1 3.58 GB · Full · APK",
-          "url": "https://dl.apkvision.org/gothic-classic/Gothic-Classic-v1.3.4-APKVISION.apk?v=6830a7ccb24ab51a",
+          "url": "https://dl.apkvision.org/gothic-classic/Gothic-Classic-v1.3.11-APKVISION.apk?v=147d0ff142879b3e",
           "type": "apk",
           "file": "APK",
-          "button": "Download APK v1.3.4 3.58 GB · Full APK",
+          "button": "Download APK v1.3.11 3.58 GB · Full APK",
           "verified": true,
           "status": 200,
-          "bytes": 3840828195,
+          "bytes": 3840795483,
           "size": "3.58 GB"
         }
       ],
       "size_candidates": [
         {
-          "text": "Download APK v1.3.4 3.58 GB · Full APK",
+          "text": "Download APK v1.3.11 3.58 GB · Full APK",
           "size": "3.58 GB"
         }
       ],
       "download_size": "3.58 GB",
       "obb_expected": false,
-      "emu_link": "https://dl.apkvision.org/gothic-classic/Gothic-Classic-v1.3.4-APKVISION.apk?v=6830a7ccb24ab51a",
-      "direct_apk": "https://dl.apkvision.org/gothic-classic/Gothic-Classic-v1.3.4-APKVISION.apk?v=6830a7ccb24ab51a",
+      "emu_link": "https://dl.apkvision.org/gothic-classic/Gothic-Classic-v1.3.11-APKVISION.apk?v=147d0ff142879b3e",
+      "direct_apk": "https://dl.apkvision.org/gothic-classic/Gothic-Classic-v1.3.11-APKVISION.apk?v=147d0ff142879b3e",
       "obb_link": null,
       "data_links": [],
       "has_data_files": false,
@@ -36369,27 +36369,27 @@
       ],
       "download_links": [
         {
-          "label": "Download APK · APKVision Server 1 3.8 GB · Full · APK",
-          "url": "https://dl.apkvision.org/no-mans-sky/No-Mans-Sky-v7.10.4-full-apkvision.apk",
+          "label": "Download APK · APKVision Server 1 3.89 GB · Full · APK",
+          "url": "https://dl.apkvision.org/no-mans-sky/No-Mans-Sky-v7.16.6-full-apkvision.apk?v=9d4d97778e9b81d8",
           "type": "apk",
           "file": "APK",
-          "button": "Download APK v7.10.4 3.8 GB · Full APK",
+          "button": "Download APK v7.16.6 3.89 GB · Full APK",
           "verified": true,
           "status": 200,
-          "bytes": 4080871480,
-          "size": "3.8 GB"
+          "bytes": 4172136829,
+          "size": "3.89 GB"
         }
       ],
       "size_candidates": [
         {
-          "text": "Download APK v7.10.4 3.8 GB · Full APK",
-          "size": "3.8 GB"
+          "text": "Download APK v7.16.6 3.89 GB · Full APK",
+          "size": "3.89 GB"
         }
       ],
-      "download_size": "3.8 GB",
+      "download_size": "3.89 GB",
       "obb_expected": false,
-      "emu_link": "https://dl.apkvision.org/no-mans-sky/No-Mans-Sky-v7.10.4-full-apkvision.apk",
-      "direct_apk": "https://dl.apkvision.org/no-mans-sky/No-Mans-Sky-v7.10.4-full-apkvision.apk",
+      "emu_link": "https://dl.apkvision.org/no-mans-sky/No-Mans-Sky-v7.16.6-full-apkvision.apk?v=9d4d97778e9b81d8",
+      "direct_apk": "https://dl.apkvision.org/no-mans-sky/No-Mans-Sky-v7.16.6-full-apkvision.apk?v=9d4d97778e9b81d8",
       "obb_link": null,
       "data_links": [],
       "has_data_files": false,
