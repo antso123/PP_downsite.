@@ -1,7 +1,911 @@
 {
   "source": "https://apkvision.org/ports/",
-  "total_games": 451,
+  "total_games": 460,
   "games": [
+    {
+      "thumbnail": "https://apkvision.org/wp-content/uploads/2026/12/one_piece_burning_blood-square-140x140.jpg",
+      "id": 136660,
+      "title": "One Piece Burning Blood",
+      "url": "https://apkvision.org/games/action/one-piece-burning-blood-136660/",
+      "genre": "action",
+      "edition": "Full",
+      "version": "v1.0-beta",
+      "description": "One Piece: Burning Blood is a fast-paced fighting game that brings the explosive world of One Piece to life, letting you step into the shoes of your",
+      "short_description": "One Piece: Burning Blood is a fast-paced fighting game that brings the explosive world of One Piece to life, letting you step into the shoes of your",
+      "rating": {
+        "value": 4.35,
+        "votes": 23,
+        "scale": 5
+      },
+      "works_percent": {
+        "votes": 52,
+        "percent": 81
+      },
+      "developer": "BANDAI NAMCO Entertainment Inc.",
+      "min_config": {
+        "os_version": "Android 10",
+        "other_requirements": [
+          "arm64-v8a"
+        ]
+      },
+      "images": [
+        "https://img.apkvision.org/one-piece-burning-blood/one-piece-burning-blood-1.webp",
+        "https://img.apkvision.org/one-piece-burning-blood/one-piece-burning-blood-2.webp",
+        "https://img.apkvision.org/one-piece-burning-blood/one-piece-burning-blood-3.webp",
+        "https://img.apkvision.org/one-piece-burning-blood/one-piece-burning-blood-4.webp"
+      ],
+      "download_links": [
+        {
+          "label": "Download APK · APKVision Server 1 44.49 MB · Full · APK",
+          "url": "https://dl.apkvision.org/one-piece-burning-blood/One-Piece-Burning-Blood-v1.0-beta-full-apkvision.apk",
+          "type": "apk",
+          "file": "APK",
+          "button": "Download APK v1.0-beta 44.49 MB · Full APK",
+          "verified": true,
+          "status": 200,
+          "bytes": 46654716,
+          "size": "44.49 MB"
+        }
+      ],
+      "size_candidates": [
+        {
+          "text": "Download APK v1.0-beta 44.49 MB · Full APK",
+          "size": "44.49 MB"
+        }
+      ],
+      "download_size": "44.49 MB",
+      "obb_expected": false,
+      "emu_link": "https://dl.apkvision.org/one-piece-burning-blood/One-Piece-Burning-Blood-v1.0-beta-full-apkvision.apk",
+      "direct_apk": "https://dl.apkvision.org/one-piece-burning-blood/One-Piece-Burning-Blood-v1.0-beta-full-apkvision.apk",
+      "obb_link": null,
+      "data_links": [],
+      "has_data_files": false,
+      "obb_missing": false,
+      "shots_ok": true,
+      "links_ok": true,
+      "new_game_status": true
+    },
+    {
+      "thumbnail": "https://apkvision.org/wp-content/uploads/2026/12/the-amazing-spider-man-2-pc-port-140x140.webp",
+      "id": 136647,
+      "title": "The Amazing Spider-Man 2 (PC Port)",
+      "url": "https://apkvision.org/games/adventure/the-amazing-spider-man-2-pc-port-136647/",
+      "genre": "adventure",
+      "edition": "Full",
+      "version": "v1.0.0",
+      "description": "The Amazing Spider-Man 2 is an open-world action-adventure game based on the Marvel superhero universe. Play as Peter Parker and explore Manhattan while",
+      "short_description": "The Amazing Spider-Man 2 is an open-world action-adventure game based on the Marvel superhero universe. Play as Peter Parker and explore Manhattan while",
+      "rating": {
+        "value": 4.21,
+        "votes": 72,
+        "scale": 5
+      },
+      "works_percent": {
+        "votes": 157,
+        "percent": 77
+      },
+      "developer": "Activision",
+      "min_config": {
+        "os_version": "Android 5.0",
+        "other_requirements": [
+          "arm64-v8a"
+        ]
+      },
+      "images": [
+        "https://apkvision.org/wp-content/uploads/2026/12/the-amazing-spider-man-2-pc-port.webp"
+      ],
+      "download_links": [
+        {
+          "label": "Download APK · APKVision Server 1 32.19 MB · Full · APK",
+          "url": "https://dl.apkvision.org/the-amazing-spider-man-2-pc-port/The-Amazing-Spider-Man-2-v1.0.0-APKVISION.apk",
+          "type": "apk",
+          "file": "APK",
+          "button": "Download APK v1.0.0 32.19 MB · Full APK",
+          "verified": true,
+          "status": 200,
+          "bytes": 33753193,
+          "size": "32.19 MB"
+        },
+        {
+          "label": "Download OBB / Cache · APKVision Server 1 7.38 GB · ZIP",
+          "url": "https://dl.apkvision.net/the-amazing-spider-man-2-pc-port/The-Amazing-Spider-Man-2-apkvision.zip",
+          "type": "obb",
+          "file": "ZIP",
+          "button": "Download OBB/Cache v1.0.0 7.38 GB OBB",
+          "verified": true,
+          "status": 200,
+          "bytes": 7928804973,
+          "size": "7.38 GB"
+        },
+        {
+          "label": "Download OBB / Cache · APKVision Server 2 7.38 GB · ZIP",
+          "url": "https://dl2.apkvision.net/the-amazing-spider-man-2-pc-port/The-Amazing-Spider-Man-2-apkvision.zip",
+          "type": "obb",
+          "file": "ZIP",
+          "button": "Download OBB/Cache v1.0.0 7.38 GB OBB",
+          "verified": true,
+          "status": 200,
+          "bytes": 7928804973,
+          "size": "7.38 GB"
+        }
+      ],
+      "size_candidates": [
+        {
+          "text": "Download APK v1.0.0 32.19 MB · Full APK",
+          "size": "32.19 MB"
+        },
+        {
+          "text-obb": "Download OBB/Cache v1.0.0 7.38 GB OBB",
+          "size-obb": "7.38 GB"
+        }
+      ],
+      "download_size": "32.19 MB",
+      "obb_expected": true,
+      "emu_link": "https://dl.apkvision.org/the-amazing-spider-man-2-pc-port/The-Amazing-Spider-Man-2-v1.0.0-APKVISION.apk",
+      "direct_apk": "https://dl.apkvision.org/the-amazing-spider-man-2-pc-port/The-Amazing-Spider-Man-2-v1.0.0-APKVISION.apk",
+      "obb_link": "https://dl.apkvision.net/the-amazing-spider-man-2-pc-port/The-Amazing-Spider-Man-2-apkvision.zip",
+      "data_links": [
+        {
+          "type": "ZIP",
+          "role": "obb",
+          "size": "7.38 GB",
+          "bytes": 7928804973,
+          "url": "https://dl.apkvision.net/the-amazing-spider-man-2-pc-port/The-Amazing-Spider-Man-2-apkvision.zip",
+          "mirror": "https://dl2.apkvision.net/the-amazing-spider-man-2-pc-port/The-Amazing-Spider-Man-2-apkvision.zip",
+          "verified": true,
+          "label": "Download OBB / Cache · APKVision Server 1 7.38 GB · ZIP"
+        }
+      ],
+      "has_data_files": true,
+      "obb_missing": false,
+      "steam_appid": null,
+      "shots_ok": false,
+      "links_ok": true,
+      "new_game_status": true
+    },
+    {
+      "thumbnail": "https://apkvision.org/wp-content/uploads/2026/12/Cryostasis-512-140x140.webp",
+      "id": 136645,
+      "title": "Cryostasis: Sleep of Reason",
+      "url": "https://apkvision.org/games/cryostasis-sleep-of-reason-136645/",
+      "genre": null,
+      "edition": "Full",
+      "version": "v0.1.1-dev",
+      "description": "Cryostasis: Sleep of Reason is a first-person survival horror game set aboard the North Wind, a nuclear icebreaker trapped in the Arctic ice. You play as",
+      "short_description": "Cryostasis: Sleep of Reason is a first-person survival horror game set aboard the North Wind, a nuclear icebreaker trapped in the Arctic ice. You play as",
+      "rating": {
+        "value": 4.11,
+        "votes": 36,
+        "scale": 5
+      },
+      "works_percent": {
+        "votes": 44,
+        "percent": 84
+      },
+      "developer": "Action Forms",
+      "min_config": {
+        "os_version": "Android 10",
+        "other_requirements": [
+          "arm64-v8a"
+        ]
+      },
+      "images": [
+        "https://img.apkvision.org/cryostasis-sleep-of-reason/cryostasis-sleep-of-reason-1.webp",
+        "https://img.apkvision.org/cryostasis-sleep-of-reason/cryostasis-sleep-of-reason-2.webp",
+        "https://img.apkvision.org/cryostasis-sleep-of-reason/cryostasis-sleep-of-reason-3.webp",
+        "https://img.apkvision.org/cryostasis-sleep-of-reason/cryostasis-sleep-of-reason-4.webp"
+      ],
+      "download_links": [
+        {
+          "label": "Download APK · APKVision Server 1 17.81 MB · Full · APK",
+          "url": "https://dl.apkvision.org/cryostasis-sleep-of-reason/Cryostasis-v0.1.1-dev-full-apkvision.apk",
+          "type": "apk",
+          "file": "APK",
+          "button": "Download APK v0.1.1-dev 17.81 MB · Full APK",
+          "verified": true,
+          "status": 200,
+          "bytes": 18674997,
+          "size": "17.81 MB"
+        },
+        {
+          "label": "Download ZIP · APKVision Server 1 2.93 GB · ZIP",
+          "url": "https://dl.apkvision.net/cryostasis-sleep-of-reason/Cryostasis-game-data-apkvision.zip",
+          "type": "zip",
+          "file": "ZIP",
+          "button": "Download ZIP v0.1.1-dev 2.93 GB ZIP",
+          "verified": true,
+          "status": 200,
+          "bytes": 3141537939,
+          "size": "2.93 GB"
+        },
+        {
+          "label": "Download ZIP · APKVision Server 2 2.93 GB · ZIP",
+          "url": "https://dl2.apkvision.net/cryostasis-sleep-of-reason/Cryostasis-game-data-apkvision.zip",
+          "type": "zip",
+          "file": "ZIP",
+          "button": "Download ZIP v0.1.1-dev 2.93 GB ZIP",
+          "verified": true,
+          "status": 200,
+          "bytes": 3141537939,
+          "size": "2.93 GB"
+        },
+        {
+          "label": "Download ZIP · Pixeldrain 2.93 GB · ZIP",
+          "url": "https://pixeldrain.com/d/KPQSDUyf/cryostasis/cryostasis-game-data-eng-rus-md5_5246457d6ce34d65df60eb8ebe4a541a.zip",
+          "type": "zip",
+          "file": "ZIP",
+          "button": "Download ZIP v0.1.1-dev 2.93 GB ZIP",
+          "verified": true,
+          "status": 200,
+          "bytes": null,
+          "size": "2.93 GB"
+        },
+        {
+          "label": "Download ZIP · Mirror 2 2.93 GB · ZIP",
+          "url": "https://cloud.mail.ru/public/ogCE/ix1W974hV",
+          "type": "zip",
+          "file": "ZIP",
+          "button": "Download ZIP v0.1.1-dev 2.93 GB ZIP",
+          "verified": true,
+          "status": 200,
+          "bytes": null,
+          "size": "2.93 GB"
+        }
+      ],
+      "size_candidates": [
+        {
+          "text": "Download APK v0.1.1-dev 17.81 MB · Full APK",
+          "size": "17.81 MB"
+        },
+        {
+          "text": "Download ZIP v0.1.1-dev 2.93 GB ZIP",
+          "size": "2.93 GB"
+        }
+      ],
+      "download_size": "17.81 MB",
+      "obb_expected": false,
+      "emu_link": "https://dl.apkvision.org/cryostasis-sleep-of-reason/Cryostasis-v0.1.1-dev-full-apkvision.apk",
+      "direct_apk": "https://dl.apkvision.org/cryostasis-sleep-of-reason/Cryostasis-v0.1.1-dev-full-apkvision.apk",
+      "obb_link": null,
+      "data_links": [
+        {
+          "type": "ZIP",
+          "role": "data",
+          "size": "2.93 GB",
+          "bytes": 3141537939,
+          "url": "https://dl.apkvision.net/cryostasis-sleep-of-reason/Cryostasis-game-data-apkvision.zip",
+          "mirror": "https://dl2.apkvision.net/cryostasis-sleep-of-reason/Cryostasis-game-data-apkvision.zip",
+          "verified": true,
+          "label": "Download ZIP · APKVision Server 1 2.93 GB · ZIP"
+        },
+        {
+          "type": "ZIP",
+          "role": "data",
+          "size": "2.93 GB",
+          "bytes": null,
+          "url": "https://pixeldrain.com/d/KPQSDUyf/cryostasis/cryostasis-game-data-eng-rus-md5_5246457d6ce34d65df60eb8ebe4a541a.zip",
+          "mirror": "https://cloud.mail.ru/public/ogCE/ix1W974hV",
+          "verified": true,
+          "label": "Download ZIP · Pixeldrain 2.93 GB · ZIP"
+        }
+      ],
+      "has_data_files": true,
+      "obb_missing": false,
+      "shots_ok": true,
+      "links_ok": true,
+      "new_game_status": true
+    },
+    {
+      "thumbnail": "https://apkvision.org/wp-content/uploads/2026/12/call-of-duty-finest-hour-140x140.webp",
+      "id": 136651,
+      "title": "Call of Duty: Finest Hour",
+      "url": "https://apkvision.org/games/action/call-of-duty-finest-hour-136651/",
+      "genre": "action",
+      "edition": "Full",
+      "version": "v1.0",
+      "description": "Call of Duty: Finest Hour is a classic World War II first-person shooter that takes players into intense battles across Europe and North Africa.",
+      "short_description": "Call of Duty: Finest Hour is a classic World War II first-person shooter that takes players into intense battles across Europe and North Africa.",
+      "rating": {
+        "value": 4.16,
+        "votes": 37,
+        "scale": 5
+      },
+      "works_percent": {
+        "votes": 88,
+        "percent": 74
+      },
+      "developer": "Activision",
+      "min_config": {
+        "os_version": "Android 5.0",
+        "other_requirements": [
+          "arm64-v8a"
+        ]
+      },
+      "images": [
+        "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1938090/ee5f6b6aebe4dc9e86b49c4e309d361b132df308/ss_ee5f6b6aebe4dc9e86b49c4e309d361b132df308.1920x1080.jpg?t=1797617946",
+        "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1938090/6b8f4040a1e923f036e04d9eb21ecb0f866be57e/ss_6b8f4040a1e923f036e04d9eb21ecb0f866be57e.1920x1080.jpg?t=1797617946",
+        "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1938090/10d6a60711209aa8019cedab4667532af49f5d2a/ss_10d6a60711209aa8019cedab4667532af49f5d2a.1920x1080.jpg?t=1797617946",
+        "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1938090/c487faffcf6ee3dab12f7973265fc0608c621275/ss_c487faffcf6ee3dab12f7973265fc0608c621275.1920x1080.jpg?t=1797617946"
+      ],
+      "download_links": [
+        {
+          "label": "Download APK · APKVision Server 1 33.08 MB · Full · APK",
+          "url": "https://dl.apkvision.org/call-of-duty-finest-hour/Call-of-Duty-Finest-Hour-v1.0-APKVISION.apk",
+          "type": "apk",
+          "file": "APK",
+          "button": "Download APK v1.0 33.08 MB · Full APK",
+          "verified": true,
+          "status": 200,
+          "bytes": 34688098,
+          "size": "33.08 MB"
+        }
+      ],
+      "size_candidates": [
+        {
+          "text": "Download APK v1.0 33.08 MB · Full APK",
+          "size": "33.08 MB"
+        }
+      ],
+      "download_size": "33.08 MB",
+      "obb_expected": false,
+      "emu_link": "https://dl.apkvision.org/call-of-duty-finest-hour/Call-of-Duty-Finest-Hour-v1.0-APKVISION.apk",
+      "direct_apk": "https://dl.apkvision.org/call-of-duty-finest-hour/Call-of-Duty-Finest-Hour-v1.0-APKVISION.apk",
+      "obb_link": null,
+      "data_links": [],
+      "has_data_files": false,
+      "obb_missing": false,
+      "steam_appid": 1938090,
+      "shots_ok": true,
+      "links_ok": true,
+      "new_game_status": true
+    },
+    {
+      "thumbnail": "https://apkvision.org/wp-content/uploads/2026/12/split_second-square-140x140.jpg",
+      "id": 136632,
+      "title": "Split/Second",
+      "url": "https://apkvision.org/games/racing/split-second-136632/",
+      "genre": "racing",
+      "edition": "Full",
+      "version": "v0.1-dev",
+      "description": "Split/Second is an adrenaline-fueled arcade racing game where the racetrack itself becomes your deadliest weapon. Set inside a spectacular reality TV",
+      "short_description": "Split/Second is an adrenaline-fueled arcade racing game where the racetrack itself becomes your deadliest weapon. Set inside a spectacular reality TV",
+      "rating": {
+        "value": 4.14,
+        "votes": 56,
+        "scale": 5
+      },
+      "works_percent": {
+        "votes": 88,
+        "percent": 88
+      },
+      "developer": "Black Rock Studio",
+      "min_config": {
+        "os_version": "Android 8",
+        "other_requirements": [
+          "arm64-v8a"
+        ]
+      },
+      "images": [
+        "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/297860/ss_b7a279601cf7b9ce2332e2286d48149dc3579dd4.1920x1080.jpg?t=1741811299",
+        "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/297860/ss_e2a9020183325906ed0d019da91828bbb63b3b2c.1920x1080.jpg?t=1741811299",
+        "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/297860/ss_120f1a89fe4ccccb3e835314665945f4f7ced658.1920x1080.jpg?t=1741811299",
+        "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/297860/ss_c9126c12ab66cf28bb4f2a72e696c1b0168639a7.1920x1080.jpg?t=1741811299"
+      ],
+      "download_links": [
+        {
+          "label": "Download APK · APKVision Server 1 60.05 MB · Full · APK",
+          "url": "https://dl.apkvision.org/split-second/Split-Second-v0.1-dev-full-apkvision.apk",
+          "type": "apk",
+          "file": "APK",
+          "button": "Download APK v0.1-dev 60.05 MB · Full APK",
+          "verified": true,
+          "status": 200,
+          "bytes": 62964921,
+          "size": "60.05 MB"
+        },
+        {
+          "label": "Download ZIP · APKVision Server 1 7.84 GB · ZIP",
+          "url": "https://dl.apkvision.net/split-second/Split-Second-game-data-apkvision.zip",
+          "type": "zip",
+          "file": "ZIP",
+          "button": "Download ZIP v0.1-dev 7.84 GB ZIP",
+          "verified": true,
+          "status": 200,
+          "bytes": 8419062726,
+          "size": "7.84 GB"
+        },
+        {
+          "label": "Download ZIP · APKVision Server 2 7.84 GB · ZIP",
+          "url": "https://dl2.apkvision.net/split-second/Split-Second-game-data-apkvision.zip",
+          "type": "zip",
+          "file": "ZIP",
+          "button": "Download ZIP v0.1-dev 7.84 GB ZIP",
+          "verified": true,
+          "status": 200,
+          "bytes": 8419062726,
+          "size": "7.84 GB"
+        },
+        {
+          "label": "Download ZIP · Pixeldrain 7.84 GB · ZIP",
+          "url": "https://pixeldrain.com/d/KPQSDUyf/split%20second/split-second-game-data-md5_e8e0f8d9c51fa8aca9027d0bacbc0849.zip",
+          "type": "zip",
+          "file": "ZIP",
+          "button": "Download ZIP v0.1-dev 7.84 GB ZIP",
+          "verified": true,
+          "status": 200,
+          "bytes": null,
+          "size": "7.84 GB"
+        },
+        {
+          "label": "Download ZIP · Mirror 2 7.84 GB · ZIP",
+          "url": "https://cloud.mail.ru/public/79x9/RVKpawAUV",
+          "type": "zip",
+          "file": "ZIP",
+          "button": "Download ZIP v0.1-dev 7.84 GB ZIP",
+          "verified": true,
+          "status": 200,
+          "bytes": null,
+          "size": "7.84 GB"
+        }
+      ],
+      "size_candidates": [
+        {
+          "text": "Download APK v0.1-dev 60.05 MB · Full APK",
+          "size": "60.05 MB"
+        },
+        {
+          "text": "Download ZIP v0.1-dev 7.84 GB ZIP",
+          "size": "7.84 GB"
+        }
+      ],
+      "download_size": "60.05 MB",
+      "obb_expected": false,
+      "emu_link": "https://dl.apkvision.org/split-second/Split-Second-v0.1-dev-full-apkvision.apk",
+      "direct_apk": "https://dl.apkvision.org/split-second/Split-Second-v0.1-dev-full-apkvision.apk",
+      "obb_link": null,
+      "data_links": [
+        {
+          "type": "ZIP",
+          "role": "data",
+          "size": "7.84 GB",
+          "bytes": 8419062726,
+          "url": "https://dl.apkvision.net/split-second/Split-Second-game-data-apkvision.zip",
+          "mirror": "https://dl2.apkvision.net/split-second/Split-Second-game-data-apkvision.zip",
+          "verified": true,
+          "label": "Download ZIP · APKVision Server 1 7.84 GB · ZIP"
+        },
+        {
+          "type": "ZIP",
+          "role": "data",
+          "size": "7.84 GB",
+          "bytes": null,
+          "url": "https://pixeldrain.com/d/KPQSDUyf/split%20second/split-second-game-data-md5_e8e0f8d9c51fa8aca9027d0bacbc0849.zip",
+          "mirror": "https://cloud.mail.ru/public/79x9/RVKpawAUV",
+          "verified": true,
+          "label": "Download ZIP · Pixeldrain 7.84 GB · ZIP"
+        }
+      ],
+      "has_data_files": true,
+      "obb_missing": false,
+      "steam_appid": 297860,
+      "shots_ok": true,
+      "links_ok": true,
+      "new_game_status": true
+    },
+    {
+      "thumbnail": "https://apkvision.org/wp-content/uploads/2026/12/battlefield-2-modern-combat-140x140.jpg",
+      "id": 136642,
+      "title": "Battlefield 2: Modern Combat",
+      "url": "https://apkvision.org/games/action/battlefield-2-modern-combat-136642/",
+      "genre": "action",
+      "edition": "Full",
+      "version": "v1.0",
+      "description": "Battlefield 2: Modern Combat is a military first-person shooter that takes players into intense modern warfare across large battlefields. Fight as",
+      "short_description": "Battlefield 2: Modern Combat is a military first-person shooter that takes players into intense modern warfare across large battlefields. Fight as",
+      "rating": {
+        "value": 4.08,
+        "votes": 24,
+        "scale": 5
+      },
+      "works_percent": {
+        "votes": 75,
+        "percent": 81
+      },
+      "developer": "DICE",
+      "min_config": {
+        "os_version": "Android 5.0",
+        "other_requirements": [
+          "arm64-v8a"
+        ]
+      },
+      "images": [
+        "https://apkvision.org/wp-content/uploads/2026/12/battlefield-2-modern-combat.jpg"
+      ],
+      "download_links": [
+        {
+          "label": "Download APK · APKVision Server 1 34.16 MB · Full · APK",
+          "url": "https://dl.apkvision.org/battlefield-2-modern-combat/Battlefield-2-Modern-Combat-v1.0-APKVISION.apk",
+          "type": "apk",
+          "file": "APK",
+          "button": "Download APK v1.0 34.16 MB · Full APK",
+          "verified": true,
+          "status": 200,
+          "bytes": 35814148,
+          "size": "34.16 MB"
+        }
+      ],
+      "size_candidates": [
+        {
+          "text": "Download APK v1.0 34.16 MB · Full APK",
+          "size": "34.16 MB"
+        }
+      ],
+      "download_size": "34.16 MB",
+      "obb_expected": false,
+      "emu_link": "https://dl.apkvision.org/battlefield-2-modern-combat/Battlefield-2-Modern-Combat-v1.0-APKVISION.apk",
+      "direct_apk": "https://dl.apkvision.org/battlefield-2-modern-combat/Battlefield-2-Modern-Combat-v1.0-APKVISION.apk",
+      "obb_link": null,
+      "data_links": [],
+      "has_data_files": false,
+      "obb_missing": false,
+      "steam_appid": null,
+      "shots_ok": false,
+      "links_ok": true,
+      "new_game_status": true
+    },
+    {
+      "thumbnail": "https://apkvision.org/wp-content/uploads/2026/12/bioshock_2-square-140x140.jpg",
+      "id": 136623,
+      "title": "BioShock 2",
+      "url": "https://apkvision.org/games/action/bioshock-2-136623/",
+      "genre": "action",
+      "edition": "Full",
+      "version": "v0.1-dev",
+      "description": "BioShock 2 takes you back to the haunting underwater city of Rapture, nearly ten years after its downfall, where its once-grand streets and magnificent",
+      "short_description": "BioShock 2 takes you back to the haunting underwater city of Rapture, nearly ten years after its downfall, where its once-grand streets and magnificent",
+      "rating": {
+        "value": 4.47,
+        "votes": 55,
+        "scale": 5
+      },
+      "works_percent": {
+        "votes": 61,
+        "percent": 85
+      },
+      "developer": "2K Marin",
+      "min_config": {
+        "os_version": "Android 8",
+        "other_requirements": [
+          "arm64-v8a"
+        ]
+      },
+      "images": [
+        "https://img.apkvision.org/bioshock-2/bioshock-2-1.webp",
+        "https://img.apkvision.org/bioshock-2/bioshock-2-2.webp",
+        "https://img.apkvision.org/bioshock-2/bioshock-2-3.webp",
+        "https://img.apkvision.org/bioshock-2/bioshock-2-4.webp"
+      ],
+      "download_links": [
+        {
+          "label": "Download APK · APKVision Server 1 120.78 MB · Full · APK",
+          "url": "https://dl.apkvision.org/bioshock-2/BioShock-2-v0.1-dev-full-apkvision.apk",
+          "type": "apk",
+          "file": "APK",
+          "button": "Download APK v0.1-dev 120.78 MB · Full APK",
+          "verified": true,
+          "status": 200,
+          "bytes": 126642033,
+          "size": "120.78 MB"
+        },
+        {
+          "label": "Download ZIP · APKVision Server 1 12.17 GB · ZIP",
+          "url": "https://dl.apkvision.net/bioshock-2/BioShock-2-game-data-apkvision.zip",
+          "type": "zip",
+          "file": "ZIP",
+          "button": "Download ZIP v0.1-dev 12.17 GB ZIP",
+          "verified": true,
+          "status": 200,
+          "bytes": 13071022081,
+          "size": "12.17 GB"
+        },
+        {
+          "label": "Download ZIP · APKVision Server 2 12.17 GB · ZIP",
+          "url": "https://dl2.apkvision.net/bioshock-2/BioShock-2-game-data-apkvision.zip",
+          "type": "zip",
+          "file": "ZIP",
+          "button": "Download ZIP v0.1-dev 12.17 GB ZIP",
+          "verified": true,
+          "status": 200,
+          "bytes": 13071022081,
+          "size": "12.17 GB"
+        },
+        {
+          "label": "Download ZIP · Pixeldrain 12.17 GB · ZIP",
+          "url": "https://pixeldrain.com/d/KPQSDUyf/bioshock_2/bioshock-2-game-data-eng-rus-md5_c3935cd4834cef0971498e84e2c82e3b.zip",
+          "type": "zip",
+          "file": "ZIP",
+          "button": "Download ZIP v0.1-dev 12.17 GB ZIP",
+          "verified": true,
+          "status": 200,
+          "bytes": null,
+          "size": "12.17 GB"
+        },
+        {
+          "label": "Download ZIP · Mirror 2 12.17 GB · ZIP",
+          "url": "https://cloud.mail.ru/public/a7di/GgDQuuSsC",
+          "type": "zip",
+          "file": "ZIP",
+          "button": "Download ZIP v0.1-dev 12.17 GB ZIP",
+          "verified": true,
+          "status": 200,
+          "bytes": null,
+          "size": "12.17 GB"
+        }
+      ],
+      "size_candidates": [
+        {
+          "text": "Download APK v0.1-dev 120.78 MB · Full APK",
+          "size": "120.78 MB"
+        },
+        {
+          "text": "Download ZIP v0.1-dev 12.17 GB ZIP",
+          "size": "12.17 GB"
+        }
+      ],
+      "download_size": "120.78 MB",
+      "obb_expected": false,
+      "emu_link": "https://dl.apkvision.org/bioshock-2/BioShock-2-v0.1-dev-full-apkvision.apk",
+      "direct_apk": "https://dl.apkvision.org/bioshock-2/BioShock-2-v0.1-dev-full-apkvision.apk",
+      "obb_link": null,
+      "data_links": [
+        {
+          "type": "ZIP",
+          "role": "data",
+          "size": "12.17 GB",
+          "bytes": 13071022081,
+          "url": "https://dl.apkvision.net/bioshock-2/BioShock-2-game-data-apkvision.zip",
+          "mirror": "https://dl2.apkvision.net/bioshock-2/BioShock-2-game-data-apkvision.zip",
+          "verified": true,
+          "label": "Download ZIP · APKVision Server 1 12.17 GB · ZIP"
+        },
+        {
+          "type": "ZIP",
+          "role": "data",
+          "size": "12.17 GB",
+          "bytes": null,
+          "url": "https://pixeldrain.com/d/KPQSDUyf/bioshock_2/bioshock-2-game-data-eng-rus-md5_c3935cd4834cef0971498e84e2c82e3b.zip",
+          "mirror": "https://cloud.mail.ru/public/a7di/GgDQuuSsC",
+          "verified": true,
+          "label": "Download ZIP · Pixeldrain 12.17 GB · ZIP"
+        }
+      ],
+      "has_data_files": true,
+      "obb_missing": false,
+      "shots_ok": true,
+      "links_ok": true,
+      "new_game_status": true
+    },
+    {
+      "thumbnail": "https://apkvision.org/wp-content/uploads/2026/12/Witcher-EE-640-140x140.png",
+      "id": 136621,
+      "title": "The Witcher: Enhanced Edition",
+      "url": "https://apkvision.org/games/role-playing/the-witcher-enhanced-edition-136621/",
+      "genre": "role-playing",
+      "edition": "Full",
+      "version": "v0.0.10-hotfix",
+      "description": "The Witcher: Enhanced Edition is a gripping dark fantasy action RPG that puts you in the boots of Geralt of Rivia, a legendary monster hunter who has lost",
+      "short_description": "The Witcher: Enhanced Edition is a gripping dark fantasy action RPG that puts you in the boots of Geralt of Rivia, a legendary monster hunter who has lost",
+      "rating": {
+        "value": 4.21,
+        "votes": 66,
+        "scale": 5
+      },
+      "works_percent": {
+        "votes": 3,
+        "percent": 100
+      },
+      "developer": "CD Projekt Red",
+      "min_config": {
+        "os_version": "Android 9",
+        "other_requirements": [
+          "arm64-v8a"
+        ]
+      },
+      "images": [
+        "https://img.apkvision.org/the-witcher-enhanced-edition/the-witcher-enhanced-edition-1.webp",
+        "https://img.apkvision.org/the-witcher-enhanced-edition/the-witcher-enhanced-edition-2.webp",
+        "https://img.apkvision.org/the-witcher-enhanced-edition/the-witcher-enhanced-edition-3.webp",
+        "https://img.apkvision.org/the-witcher-enhanced-edition/the-witcher-enhanced-edition-4.webp"
+      ],
+      "download_links": [
+        {
+          "label": "Download APK · APKVision Server 1 77.33 MB · Full · APK",
+          "url": "https://dl.apkvision.org/the-witcher-enhanced-edition/The-Witcher-v0.0.10-hotfix-full-apkvision.apk?v=a1a2c4d219c9eecc",
+          "type": "apk",
+          "file": "APK",
+          "button": "Download APK v0.0.10-hotfix 77.33 MB · Full APK",
+          "verified": true,
+          "status": 200,
+          "bytes": 81083465,
+          "size": "77.33 MB"
+        },
+        {
+          "label": "Download ZIP · APKVision Server 1 9.35 GB · ZIP",
+          "url": "https://dl.apkvision.net/the-witcher-enhanced-edition/The-Witcher-Enhanced-Edition-apkvision.zip",
+          "type": "zip",
+          "file": "ZIP",
+          "button": "Download ZIP v0.0.10-hotfix 9.35 GB ZIP",
+          "verified": true,
+          "status": 200,
+          "bytes": 10035685770,
+          "size": "9.35 GB"
+        },
+        {
+          "label": "Download ZIP · APKVision Server 2 9.35 GB · ZIP",
+          "url": "https://dl2.apkvision.net/the-witcher-enhanced-edition/The-Witcher-Enhanced-Edition-apkvision.zip",
+          "type": "zip",
+          "file": "ZIP",
+          "button": "Download ZIP v0.0.10-hotfix 9.35 GB ZIP",
+          "verified": true,
+          "status": 200,
+          "bytes": 10035685770,
+          "size": "9.35 GB"
+        },
+        {
+          "label": "Download ZIP · Mirror 1 9.35 GB · ZIP",
+          "url": "https://gofile.io/d/LiA0ICrQ",
+          "type": "zip",
+          "file": "ZIP",
+          "button": "Download ZIP v0.0.10-hotfix 9.35 GB ZIP",
+          "verified": true,
+          "status": 200,
+          "bytes": null,
+          "size": "9.35 GB"
+        }
+      ],
+      "size_candidates": [
+        {
+          "text": "Download APK v0.0.10-hotfix 77.33 MB · Full APK",
+          "size": "77.33 MB"
+        },
+        {
+          "text": "Download ZIP v0.0.10-hotfix 9.35 GB ZIP",
+          "size": "9.35 GB"
+        }
+      ],
+      "download_size": "77.33 MB",
+      "obb_expected": false,
+      "emu_link": "https://dl.apkvision.org/the-witcher-enhanced-edition/The-Witcher-v0.0.10-hotfix-full-apkvision.apk?v=a1a2c4d219c9eecc",
+      "direct_apk": "https://dl.apkvision.org/the-witcher-enhanced-edition/The-Witcher-v0.0.10-hotfix-full-apkvision.apk?v=a1a2c4d219c9eecc",
+      "obb_link": null,
+      "data_links": [
+        {
+          "type": "ZIP",
+          "role": "data",
+          "size": "9.35 GB",
+          "bytes": 10035685770,
+          "url": "https://dl.apkvision.net/the-witcher-enhanced-edition/The-Witcher-Enhanced-Edition-apkvision.zip",
+          "mirror": "https://dl2.apkvision.net/the-witcher-enhanced-edition/The-Witcher-Enhanced-Edition-apkvision.zip",
+          "verified": true,
+          "label": "Download ZIP · APKVision Server 1 9.35 GB · ZIP"
+        },
+        {
+          "type": "ZIP",
+          "role": "data",
+          "size": "9.35 GB",
+          "bytes": null,
+          "url": "https://gofile.io/d/LiA0ICrQ",
+          "mirror": null,
+          "verified": true,
+          "label": "Download ZIP · Mirror 1 9.35 GB · ZIP"
+        }
+      ],
+      "has_data_files": true,
+      "obb_missing": false,
+      "shots_ok": true,
+      "links_ok": true,
+      "new_game_status": true
+    },
+    {
+      "thumbnail": "https://apkvision.org/wp-content/uploads/2026/12/1a25834cc7f20d1f0ca737bbbdb15fdd-140x140.jpg",
+      "id": 136618,
+      "title": "FIFA 19",
+      "url": "https://apkvision.org/games/sports/fifa-19-136618/",
+      "genre": "sports",
+      "edition": "Full",
+      "version": "v1.0.2",
+      "description": "FIFA 19 is an exciting football simulation that brings the passion, intensity, and drama of the beautiful game to life. Featuring the prestigious UEFA",
+      "short_description": "FIFA 19 is an exciting football simulation that brings the passion, intensity, and drama of the beautiful game to life. Featuring the prestigious UEFA",
+      "rating": {
+        "value": 3.91,
+        "votes": 151,
+        "scale": 5
+      },
+      "works_percent": {
+        "votes": 282,
+        "percent": 72
+      },
+      "developer": "ELECTRONIC ARTS",
+      "min_config": {
+        "os_version": "Android 8",
+        "other_requirements": [
+          "arm64-v8a"
+        ]
+      },
+      "images": [
+        "https://img.apkvision.org/fifa-19/fifa-19-1.webp",
+        "https://img.apkvision.org/fifa-19/fifa-19-2.webp",
+        "https://img.apkvision.org/fifa-19/fifa-19-3.webp",
+        "https://img.apkvision.org/fifa-19/fifa-19-4.webp"
+      ],
+      "download_links": [
+        {
+          "label": "Download APK · APKVision Server 1 138.63 MB · Full · APK",
+          "url": "https://dl.apkvision.org/fifa-19/FIFA-19-JP-v1.0.2-full-apkvision.apk",
+          "type": "apk",
+          "file": "APK",
+          "button": "Download APK v1.0.2 138.63 MB · Full APK",
+          "verified": true,
+          "status": 200,
+          "bytes": 145368027,
+          "size": "138.63 MB"
+        },
+        {
+          "label": "Download 7Z · APKVision Server 1 5.26 GB · 7Z",
+          "url": "https://dl.apkvision.net/fifa-19/FIFA19-LE-APKVISION.7z",
+          "type": "7z",
+          "file": "7Z",
+          "button": "Download 7Z v1.0.2 5.26 GB 7Z",
+          "verified": true,
+          "status": 200,
+          "bytes": 5642936181,
+          "size": "5.26 GB"
+        },
+        {
+          "label": "Download 7Z · APKVision Server 2 5.26 GB · 7Z",
+          "url": "https://dl2.apkvision.net/fifa-19/FIFA19-LE-APKVISION.7z",
+          "type": "7z",
+          "file": "7Z",
+          "button": "Download 7Z v1.0.2 5.26 GB 7Z",
+          "verified": true,
+          "status": 200,
+          "bytes": 5642936181,
+          "size": "5.26 GB"
+        }
+      ],
+      "size_candidates": [
+        {
+          "text": "Download APK v1.0.2 138.63 MB · Full APK",
+          "size": "138.63 MB"
+        },
+        {
+          "text": "Download 7Z v1.0.2 5.26 GB 7Z",
+          "size": "5.26 GB"
+        }
+      ],
+      "download_size": "138.63 MB",
+      "obb_expected": false,
+      "emu_link": "https://dl.apkvision.org/fifa-19/FIFA-19-JP-v1.0.2-full-apkvision.apk",
+      "direct_apk": "https://dl.apkvision.org/fifa-19/FIFA-19-JP-v1.0.2-full-apkvision.apk",
+      "obb_link": null,
+      "data_links": [
+        {
+          "type": "7Z",
+          "role": "data",
+          "size": "5.26 GB",
+          "bytes": 5642936181,
+          "url": "https://dl.apkvision.net/fifa-19/FIFA19-LE-APKVISION.7z",
+          "mirror": "https://dl2.apkvision.net/fifa-19/FIFA19-LE-APKVISION.7z",
+          "verified": true,
+          "label": "Download 7Z · APKVision Server 1 5.26 GB · 7Z"
+        }
+      ],
+      "has_data_files": true,
+      "obb_missing": false,
+      "shots_ok": true,
+      "links_ok": true,
+      "new_game_status": true
+    },
     {
       "thumbnail": "https://apkvision.org/wp-content/uploads/2026/12/17333-1666081380-140x140.jpg",
       "id": 136616,
@@ -100,7 +1004,7 @@
       "obb_missing": false,
       "shots_ok": true,
       "links_ok": true,
-      "new_game_status": true
+      "new_game_status": false
     },
     {
       "thumbnail": "https://apkvision.org/wp-content/uploads/2026/12/684a0r4yw2ib1-140x140.jpg",
@@ -161,7 +1065,7 @@
       "steam_appid": null,
       "shots_ok": false,
       "links_ok": true,
-      "new_game_status": true
+      "new_game_status": false
     },
     {
       "thumbnail": "https://apkvision.org/wp-content/uploads/2026/12/postal-brain-damaged-140x140.jpg",
@@ -224,7 +1128,7 @@
       "obb_missing": false,
       "shots_ok": true,
       "links_ok": true,
-      "new_game_status": true
+      "new_game_status": false
     },
     {
       "thumbnail": "https://apkvision.org/wp-content/uploads/2026/12/travellers-rest-140x140.jpg",
@@ -233,17 +1137,17 @@
       "url": "https://apkvision.org/games/adventure/travellers-rest-136604/",
       "genre": "adventure",
       "edition": "Full",
-      "version": "v0.84-native-offline-ui",
+      "version": "v110",
       "description": "Travellers Rest is a cozy pixel-art management simulator where you run your own medieval tavern. Brew beer, prepare delicious meals, grow crops, and serve",
       "short_description": "Travellers Rest is a cozy pixel-art management simulator where you run your own medieval tavern. Brew beer, prepare delicious meals, grow crops, and serve",
       "rating": {
-        "value": 3.81,
-        "votes": 36,
+        "value": 3.82,
+        "votes": 77,
         "scale": 5
       },
       "works_percent": {
-        "votes": 32,
-        "percent": 50
+        "votes": 58,
+        "percent": 57
       },
       "developer": "Isolated Games",
       "min_config": {
@@ -260,34 +1164,34 @@
       ],
       "download_links": [
         {
-          "label": "Download APK · APKVision Server 1 669.27 MB · Full · APK",
-          "url": "https://dl.apkvision.org/travellers-rest/Travellers-Rest-v0.84-APKVISION.apk",
+          "label": "Download APK · APKVision Server 1 1.91 GB · Full · APK",
+          "url": "https://dl.apkvision.org/travellers-rest/Travellers-Rest-v110-APKVISION.apk?v=44f95838f8c71842",
           "type": "apk",
           "file": "APK",
-          "button": "Download APK v0.84-native-offline-ui 669.27 MB · Full APK",
+          "button": "Download APK v110 1.91 GB · Full APK",
           "verified": true,
           "status": 200,
-          "bytes": 701785127,
-          "size": "669.27 MB"
+          "bytes": 2053616561,
+          "size": "1.91 GB"
         }
       ],
       "size_candidates": [
         {
-          "text": "Download APK v0.84-native-offline-ui 669.27 MB · Full APK",
-          "size": "669.27 MB"
+          "text": "Download APK v110 1.91 GB · Full APK",
+          "size": "1.91 GB"
         }
       ],
-      "download_size": "669.27 MB",
+      "download_size": "1.91 GB",
       "obb_expected": false,
-      "emu_link": "https://dl.apkvision.org/travellers-rest/Travellers-Rest-v0.84-APKVISION.apk",
-      "direct_apk": "https://dl.apkvision.org/travellers-rest/Travellers-Rest-v0.84-APKVISION.apk",
+      "emu_link": "https://dl.apkvision.org/travellers-rest/Travellers-Rest-v110-APKVISION.apk?v=44f95838f8c71842",
+      "direct_apk": "https://dl.apkvision.org/travellers-rest/Travellers-Rest-v110-APKVISION.apk?v=44f95838f8c71842",
       "obb_link": null,
       "data_links": [],
       "has_data_files": false,
       "obb_missing": false,
       "shots_ok": true,
       "links_ok": true,
-      "new_game_status": true
+      "new_game_status": false
     },
     {
       "thumbnail": "https://apkvision.org/wp-content/uploads/2026/12/resident-evil-3-140x140.webp",
@@ -296,24 +1200,22 @@
       "url": "https://apkvision.org/games/action/resident-evil-3-136594/",
       "genre": "action",
       "edition": "Full",
-      "version": "v0.1.0",
+      "version": "v0.1.6",
       "description": "Resident Evil 3 is a survival horror action game that follows Jill Valentine as she struggles to escape Raccoon City during a deadly zombie outbreak.",
       "short_description": "Resident Evil 3 is a survival horror action game that follows Jill Valentine as she struggles to escape Raccoon City during a deadly zombie outbreak.",
       "rating": {
-        "value": 4.44,
-        "votes": 25,
+        "value": 4.34,
+        "votes": 139,
         "scale": 5
       },
       "works_percent": {
-        "votes": 38,
-        "percent": 74
+        "votes": 1,
+        "percent": 100
       },
       "developer": "CAPCOM",
       "min_config": {
         "os_version": "Android 5.0",
-        "other_requirements": [
-          "arm64-v8a"
-        ]
+        "other_requirements": []
       },
       "images": [
         "https://img.apkvision.org/resident-evil-3/resident-evil-3-1.webp",
@@ -323,33 +1225,33 @@
       ],
       "download_links": [
         {
-          "label": "Download APK · APKVision Server 1 286.7 MB · Full · APK",
-          "url": "https://dl.apkvision.org/resident-evil-3/Project-Nemesis-v0.1.0-APKVISION.apk",
+          "label": "Download APK · APKVision Server 1 286.73 MB · Full · APK",
+          "url": "https://dl.apkvision.org/resident-evil-3/Project-Nemesis-v0.1.6-APKVISION.apk?v=c215b064a2d7f7a8",
           "type": "apk",
           "file": "APK",
-          "button": "Download APK v0.1.0 286.7 MB · Full APK",
+          "button": "Download APK v0.1.6 286.73 MB · Full APK",
           "verified": true,
           "status": 200,
-          "bytes": 300628827,
-          "size": "286.7 MB"
+          "bytes": 300653447,
+          "size": "286.73 MB"
         },
         {
           "label": "Download",
           "url": "https://dl.apkvision.net/resident-evil-3/resident-evil-3-dlc-apkvision.7z",
           "type": "7z",
           "file": "7Z",
-          "button": "Download APK v0.1.0 286.7 MB · Full APK",
+          "button": "Download APK v0.1.6 286.73 MB · Full APK",
           "verified": true,
           "status": 200,
           "bytes": 479933563,
-          "size": "286.7 MB"
+          "size": "286.73 MB"
         },
         {
           "label": "Download OBB / Cache · APKVision Server 1 19.03 GB · 7Z",
           "url": "https://dl.apkvision.net/resident-evil-3/Project-Nemesis-apkvision.7z",
           "type": "obb",
           "file": "7Z",
-          "button": "Download OBB/Cache v0.1.0 19.03 GB OBB",
+          "button": "Download OBB/Cache v0.1.6 19.03 GB OBB",
           "verified": true,
           "status": 200,
           "bytes": 20434692967,
@@ -360,7 +1262,7 @@
           "url": "https://dl2.apkvision.net/resident-evil-3/Project-Nemesis-apkvision.7z",
           "type": "obb",
           "file": "7Z",
-          "button": "Download OBB/Cache v0.1.0 19.03 GB OBB",
+          "button": "Download OBB/Cache v0.1.6 19.03 GB OBB",
           "verified": true,
           "status": 200,
           "bytes": 20434692967,
@@ -369,24 +1271,24 @@
       ],
       "size_candidates": [
         {
-          "text": "Download APK v0.1.0 286.7 MB · Full APK",
-          "size": "286.7 MB"
+          "text": "Download APK v0.1.6 286.73 MB · Full APK",
+          "size": "286.73 MB"
         },
         {
-          "text-obb": "Download OBB/Cache v0.1.0 19.03 GB OBB",
+          "text-obb": "Download OBB/Cache v0.1.6 19.03 GB OBB",
           "size-obb": "19.03 GB"
         }
       ],
-      "download_size": "286.7 MB",
+      "download_size": "286.73 MB",
       "obb_expected": true,
-      "emu_link": "https://dl.apkvision.org/resident-evil-3/Project-Nemesis-v0.1.0-APKVISION.apk",
-      "direct_apk": "https://dl.apkvision.org/resident-evil-3/Project-Nemesis-v0.1.0-APKVISION.apk",
+      "emu_link": "https://dl.apkvision.org/resident-evil-3/Project-Nemesis-v0.1.6-APKVISION.apk?v=c215b064a2d7f7a8",
+      "direct_apk": "https://dl.apkvision.org/resident-evil-3/Project-Nemesis-v0.1.6-APKVISION.apk?v=c215b064a2d7f7a8",
       "obb_link": "https://dl.apkvision.net/resident-evil-3/Project-Nemesis-apkvision.7z",
       "data_links": [
         {
           "type": "7Z",
           "role": "data",
-          "size": "286.7 MB",
+          "size": "286.73 MB",
           "bytes": 479933563,
           "url": "https://dl.apkvision.net/resident-evil-3/resident-evil-3-dlc-apkvision.7z",
           "mirror": null,
@@ -408,7 +1310,7 @@
       "obb_missing": false,
       "shots_ok": true,
       "links_ok": true,
-      "new_game_status": true
+      "new_game_status": false
     },
     {
       "thumbnail": "https://apkvision.org/wp-content/uploads/2026/12/resident_evil_zero-square_1-140x140.jpg",
@@ -471,7 +1373,7 @@
       "obb_missing": false,
       "shots_ok": true,
       "links_ok": true,
-      "new_game_status": true
+      "new_game_status": false
     },
     {
       "thumbnail": "https://apkvision.org/wp-content/uploads/2026/12/test_drive_unlimited-square_1-140x140.jpg",
@@ -571,7 +1473,7 @@
       "obb_missing": false,
       "shots_ok": true,
       "links_ok": true,
-      "new_game_status": true
+      "new_game_status": false
     },
     {
       "thumbnail": "https://apkvision.org/wp-content/uploads/2026/12/medal-of-honor-frontline-140x140.jpg",
@@ -635,7 +1537,7 @@
       "steam_appid": 47790,
       "shots_ok": true,
       "links_ok": true,
-      "new_game_status": true
+      "new_game_status": false
     },
     {
       "thumbnail": "https://apkvision.org/wp-content/uploads/2026/12/metal_gear_solid_3_snake_eater-square_2-140x140.png",
