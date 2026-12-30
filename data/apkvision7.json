@@ -1,7 +1,807 @@
 {
   "source": "https://apkvision.org/ports/",
-  "total_games": 460,
+  "total_games": 468,
   "games": [
+    {
+      "thumbnail": "https://apkvision.org/wp-content/uploads/2026/12/01-PlayStation-PS4-512-140x140.jpg",
+      "id": 136685,
+      "title": "Attack on Titan: Wings of Freedom",
+      "url": "https://apkvision.org/games/attack-on-titan-wings-of-freedom-136685/",
+      "genre": null,
+      "edition": "Full",
+      "version": "v1.0.5",
+      "description": "Attack on Titan: Wings of Freedom sends you soaring over the rooftops of Trost as Titans pour through a breach in the wall. Fire your anchors, swing past",
+      "short_description": "Attack on Titan: Wings of Freedom sends you soaring over the rooftops of Trost as Titans pour through a breach in the wall. Fire your anchors, swing past",
+      "rating": {
+        "value": 4.0,
+        "votes": 79,
+        "scale": 5
+      },
+      "works_percent": {
+        "votes": 211,
+        "percent": 66
+      },
+      "developer": "KOEI TECMO GAMES CO.",
+      "min_config": {
+        "os_version": "Android 10",
+        "other_requirements": [
+          "arm64-v8a"
+        ]
+      },
+      "images": [
+        "https://img.apkvision.org/attack-on-titan-wings-of-freedom/attack-on-titan-wings-of-freedom-1.webp",
+        "https://img.apkvision.org/attack-on-titan-wings-of-freedom/attack-on-titan-wings-of-freedom-2.webp",
+        "https://img.apkvision.org/attack-on-titan-wings-of-freedom/attack-on-titan-wings-of-freedom-3.webp",
+        "https://img.apkvision.org/attack-on-titan-wings-of-freedom/attack-on-titan-wings-of-freedom-4.webp"
+      ],
+      "download_links": [
+        {
+          "label": "Download APK · APKVision Server 1 27.97 MB · Full · APK",
+          "url": "https://dl.apkvision.org/attack-on-titan-wings-of-freedom/Attack-on-Titan-v1.0.5-full-apkvision.apk",
+          "type": "apk",
+          "file": "APK",
+          "button": "Download APK v1.0.5 27.97 MB · Full APK",
+          "verified": true,
+          "status": 200,
+          "bytes": 29330941,
+          "size": "27.97 MB"
+        },
+        {
+          "label": "Download ZIP · APKVision Server 1 2.97 GB · ZIP",
+          "url": "https://dl.apkvision.net/attack-on-titan-wings-of-freedom/Attack-On-Titan-Wings-Of-Freedom-apkvision.zip",
+          "type": "zip",
+          "file": "ZIP",
+          "button": "Download ZIP v1.0.5 2.97 GB ZIP",
+          "verified": true,
+          "status": 200,
+          "bytes": 3186493478,
+          "size": "2.97 GB"
+        },
+        {
+          "label": "Download ZIP · APKVision Server 2 2.97 GB · ZIP",
+          "url": "https://dl2.apkvision.net/attack-on-titan-wings-of-freedom/Attack-On-Titan-Wings-Of-Freedom-apkvision.zip",
+          "type": "zip",
+          "file": "ZIP",
+          "button": "Download ZIP v1.0.5 2.97 GB ZIP",
+          "verified": true,
+          "status": 200,
+          "bytes": 3186493478,
+          "size": "2.97 GB"
+        }
+      ],
+      "size_candidates": [
+        {
+          "text": "Download APK v1.0.5 27.97 MB · Full APK",
+          "size": "27.97 MB"
+        },
+        {
+          "text": "Download ZIP v1.0.5 2.97 GB ZIP",
+          "size": "2.97 GB"
+        }
+      ],
+      "download_size": "27.97 MB",
+      "obb_expected": false,
+      "emu_link": "https://dl.apkvision.org/attack-on-titan-wings-of-freedom/Attack-on-Titan-v1.0.5-full-apkvision.apk",
+      "direct_apk": "https://dl.apkvision.org/attack-on-titan-wings-of-freedom/Attack-on-Titan-v1.0.5-full-apkvision.apk",
+      "obb_link": null,
+      "data_links": [
+        {
+          "type": "ZIP",
+          "role": "data",
+          "size": "2.97 GB",
+          "bytes": 3186493478,
+          "url": "https://dl.apkvision.net/attack-on-titan-wings-of-freedom/Attack-On-Titan-Wings-Of-Freedom-apkvision.zip",
+          "mirror": "https://dl2.apkvision.net/attack-on-titan-wings-of-freedom/Attack-On-Titan-Wings-Of-Freedom-apkvision.zip",
+          "verified": true,
+          "label": "Download ZIP · APKVision Server 1 2.97 GB · ZIP"
+        }
+      ],
+      "has_data_files": true,
+      "obb_missing": false,
+      "shots_ok": true,
+      "links_ok": true,
+      "new_game_status": true
+    },
+    {
+      "thumbnail": "https://apkvision.org/wp-content/uploads/2026/12/2636465-sonic-all-stars-racing-transformed-ps-vita-front-cover-140x140.jpg",
+      "id": 136682,
+      "title": "Sonic & All-Stars Racing Transformed",
+      "url": "https://apkvision.org/games/racing/sonic-all-stars-racing-transformed-136682/",
+      "genre": "racing",
+      "edition": "Full",
+      "version": "v1.15",
+      "description": "Sonic & All-Stars Racing Transformed is a fast-paced arcade racing adventure that brings together Sonic and a colorful cast of iconic SEGA characters",
+      "short_description": "Sonic & All-Stars Racing Transformed is a fast-paced arcade racing adventure that brings together Sonic and a colorful cast of iconic SEGA characters",
+      "rating": {
+        "value": 3.76,
+        "votes": 38,
+        "scale": 5
+      },
+      "works_percent": {
+        "votes": 43,
+        "percent": 63
+      },
+      "developer": "SEGA",
+      "min_config": {
+        "os_version": "Android 11",
+        "other_requirements": [
+          "arm64-v8a"
+        ]
+      },
+      "images": [
+        "https://img.apkvision.org/sonic-all-stars-racing-transformed/sonic-all-stars-racing-transformed-1.webp",
+        "https://img.apkvision.org/sonic-all-stars-racing-transformed/sonic-all-stars-racing-transformed-2.webp",
+        "https://img.apkvision.org/sonic-all-stars-racing-transformed/sonic-all-stars-racing-transformed-3.webp",
+        "https://img.apkvision.org/sonic-all-stars-racing-transformed/sonic-all-stars-racing-transformed-4.webp"
+      ],
+      "download_links": [
+        {
+          "label": "Download APK · APKVision Server 1 11.36 MB · Full · APK",
+          "url": "https://dl.apkvision.org/sonic-all-stars-racing-transformed/Sonic-Transformed-v1.15-full-apkvision.apk",
+          "type": "apk",
+          "file": "APK",
+          "button": "Download APK v1.15 11.36 MB · Full APK",
+          "verified": true,
+          "status": 200,
+          "bytes": 11911642,
+          "size": "11.36 MB"
+        },
+        {
+          "label": "Download 7Z · APKVision Server 1 4.47 GB · 7Z",
+          "url": "https://dl.apkvision.net/sonic-all-stars-racing-transformed/Sonic-Transformed-apkvision.7z",
+          "type": "7z",
+          "file": "7Z",
+          "button": "Download 7Z v1.15 4.47 GB 7Z",
+          "verified": true,
+          "status": 200,
+          "bytes": 4800784354,
+          "size": "4.47 GB"
+        },
+        {
+          "label": "Download 7Z · APKVision Server 2 4.47 GB · 7Z",
+          "url": "https://dl2.apkvision.net/sonic-all-stars-racing-transformed/Sonic-Transformed-apkvision.7z",
+          "type": "7z",
+          "file": "7Z",
+          "button": "Download 7Z v1.15 4.47 GB 7Z",
+          "verified": true,
+          "status": 200,
+          "bytes": 4800784354,
+          "size": "4.47 GB"
+        }
+      ],
+      "size_candidates": [
+        {
+          "text": "Download APK v1.15 11.36 MB · Full APK",
+          "size": "11.36 MB"
+        },
+        {
+          "text": "Download 7Z v1.15 4.47 GB 7Z",
+          "size": "4.47 GB"
+        }
+      ],
+      "download_size": "11.36 MB",
+      "obb_expected": false,
+      "emu_link": "https://dl.apkvision.org/sonic-all-stars-racing-transformed/Sonic-Transformed-v1.15-full-apkvision.apk",
+      "direct_apk": "https://dl.apkvision.org/sonic-all-stars-racing-transformed/Sonic-Transformed-v1.15-full-apkvision.apk",
+      "obb_link": null,
+      "data_links": [
+        {
+          "type": "7Z",
+          "role": "data",
+          "size": "4.47 GB",
+          "bytes": 4800784354,
+          "url": "https://dl.apkvision.net/sonic-all-stars-racing-transformed/Sonic-Transformed-apkvision.7z",
+          "mirror": "https://dl2.apkvision.net/sonic-all-stars-racing-transformed/Sonic-Transformed-apkvision.7z",
+          "verified": true,
+          "label": "Download 7Z · APKVision Server 1 4.47 GB · 7Z"
+        }
+      ],
+      "has_data_files": true,
+      "obb_missing": false,
+      "shots_ok": true,
+      "links_ok": true,
+      "new_game_status": true
+    },
+    {
+      "thumbnail": "https://apkvision.org/wp-content/uploads/2026/12/Call-of-Duty-Deluxe-Edition-140x140.webp",
+      "id": 136680,
+      "title": "Call of Duty Deluxe Edition",
+      "url": "https://apkvision.org/games/action/call-of-duty-deluxe-edition-136680/",
+      "genre": "action",
+      "edition": "Full",
+      "version": "v0.3.0",
+      "description": "Call of Duty Deluxe Edition brings together the original Call of Duty and its expansion, United Offensive. Drop into Normandy under cover of darkness,",
+      "short_description": "Call of Duty Deluxe Edition brings together the original Call of Duty and its expansion, United Offensive. Drop into Normandy under cover of darkness,",
+      "rating": {
+        "value": 4.39,
+        "votes": 46,
+        "scale": 5
+      },
+      "works_percent": {
+        "votes": 77,
+        "percent": 91
+      },
+      "developer": "Activision Publishing",
+      "min_config": {
+        "os_version": "Android 8",
+        "other_requirements": [
+          "arm64-v8a"
+        ]
+      },
+      "images": [
+        "https://img.apkvision.org/call-of-duty-deluxe-edition/call-of-duty-deluxe-edition-1.webp",
+        "https://img.apkvision.org/call-of-duty-deluxe-edition/call-of-duty-deluxe-edition-2.webp",
+        "https://img.apkvision.org/call-of-duty-deluxe-edition/call-of-duty-deluxe-edition-3.webp",
+        "https://img.apkvision.org/call-of-duty-deluxe-edition/call-of-duty-deluxe-edition-4.webp"
+      ],
+      "download_links": [
+        {
+          "label": "Download APK · APKVision Server 1 92.33 MB · Full · APK",
+          "url": "https://dl.apkvision.org/call-of-duty-deluxe-edition/CallofRecomp-v0.3.0-full-apkvision.apk",
+          "type": "apk",
+          "file": "APK",
+          "button": "Download APK v0.3.0 92.33 MB · Full APK",
+          "verified": true,
+          "status": 200,
+          "bytes": 96818981,
+          "size": "92.33 MB"
+        },
+        {
+          "label": "Download 7Z · APKVision Server 1 2 GB · 7Z",
+          "url": "https://dl.apkvision.net/call-of-duty-deluxe-edition/Call-of-Duty-Deluxe-Edition-apkvision.7z",
+          "type": "7z",
+          "file": "7Z",
+          "button": "Download 7Z v0.3.0 2 GB 7Z",
+          "verified": true,
+          "status": 200,
+          "bytes": 2144326386,
+          "size": "2 GB"
+        },
+        {
+          "label": "Download 7Z · APKVision Server 2 2 GB · 7Z",
+          "url": "https://dl2.apkvision.net/call-of-duty-deluxe-edition/Call-of-Duty-Deluxe-Edition-apkvision.7z",
+          "type": "7z",
+          "file": "7Z",
+          "button": "Download 7Z v0.3.0 2 GB 7Z",
+          "verified": true,
+          "status": 200,
+          "bytes": 2144326386,
+          "size": "2 GB"
+        }
+      ],
+      "size_candidates": [
+        {
+          "text": "Download APK v0.3.0 92.33 MB · Full APK",
+          "size": "92.33 MB"
+        },
+        {
+          "text": "Download 7Z v0.3.0 2 GB 7Z",
+          "size": "2 GB"
+        }
+      ],
+      "download_size": "92.33 MB",
+      "obb_expected": false,
+      "emu_link": "https://dl.apkvision.org/call-of-duty-deluxe-edition/CallofRecomp-v0.3.0-full-apkvision.apk",
+      "direct_apk": "https://dl.apkvision.org/call-of-duty-deluxe-edition/CallofRecomp-v0.3.0-full-apkvision.apk",
+      "obb_link": null,
+      "data_links": [
+        {
+          "type": "7Z",
+          "role": "data",
+          "size": "2 GB",
+          "bytes": 2144326386,
+          "url": "https://dl.apkvision.net/call-of-duty-deluxe-edition/Call-of-Duty-Deluxe-Edition-apkvision.7z",
+          "mirror": "https://dl2.apkvision.net/call-of-duty-deluxe-edition/Call-of-Duty-Deluxe-Edition-apkvision.7z",
+          "verified": true,
+          "label": "Download 7Z · APKVision Server 1 2 GB · 7Z"
+        }
+      ],
+      "has_data_files": true,
+      "obb_missing": false,
+      "shots_ok": true,
+      "links_ok": true,
+      "new_game_status": true
+    },
+    {
+      "thumbnail": "https://apkvision.org/wp-content/uploads/2026/12/7260437aae9056d5bd34225e4fce98ca8bb0ef1cd8e6471f-140x140.webp",
+      "id": 136678,
+      "title": "God of War Sons of Sparta",
+      "url": "https://apkvision.org/games/god-of-war-sons-of-sparta-136678/",
+      "genre": null,
+      "edition": "Full",
+      "version": "v0.3.1",
+      "description": "God of War Sons of Sparta opens a chapter of Kratos’ past in his own voice. Long before he wielded the Blades of Chaos, he was a young Spartan who made a",
+      "short_description": "God of War Sons of Sparta opens a chapter of Kratos’ past in his own voice. Long before he wielded the Blades of Chaos, he was a young Spartan who made a",
+      "rating": {
+        "value": 4.69,
+        "votes": 51,
+        "scale": 5
+      },
+      "works_percent": {
+        "votes": 109,
+        "percent": 68
+      },
+      "developer": "SCE Santa Monica Studio",
+      "min_config": {
+        "os_version": "Android 11",
+        "other_requirements": [
+          "arm64-v8a"
+        ]
+      },
+      "images": [
+        "https://img.apkvision.org/god-of-war-sons-of-sparta/god-of-war-sons-of-sparta-1.webp",
+        "https://img.apkvision.org/god-of-war-sons-of-sparta/god-of-war-sons-of-sparta-2.webp",
+        "https://img.apkvision.org/god-of-war-sons-of-sparta/god-of-war-sons-of-sparta-3.webp",
+        "https://img.apkvision.org/god-of-war-sons-of-sparta/god-of-war-sons-of-sparta-4.webp"
+      ],
+      "download_links": [
+        {
+          "label": "Download APK · APKVision Server 1 47.72 MB · Full · APK",
+          "url": "https://dl.apkvision.org/god-of-war-sons-of-sparta/Sons-of-Sparta-PC-v0.3.1-full-apkvision.apk",
+          "type": "apk",
+          "file": "APK",
+          "button": "Download APK v0.3.1 47.72 MB · Full APK",
+          "verified": true,
+          "status": 200,
+          "bytes": 50040644,
+          "size": "47.72 MB"
+        },
+        {
+          "label": "Download PKG · APKVision Server 1 5.21 GB · PKG",
+          "url": "https://dl.apkvision.net/god-of-war-sons-of-sparta/God-of-War-Sons-of-Sparta-apkvision.pkg",
+          "type": "pkg",
+          "file": "PKG",
+          "button": "Download PKG v0.3.1 5.21 GB PKG",
+          "verified": true,
+          "status": 200,
+          "bytes": 5593890816,
+          "size": "5.21 GB"
+        },
+        {
+          "label": "Download PKG · APKVision Server 2 5.21 GB · PKG",
+          "url": "https://dl2.apkvision.net/god-of-war-sons-of-sparta/God-of-War-Sons-of-Sparta-apkvision.pkg",
+          "type": "pkg",
+          "file": "PKG",
+          "button": "Download PKG v0.3.1 5.21 GB PKG",
+          "verified": true,
+          "status": 200,
+          "bytes": 5593890816,
+          "size": "5.21 GB"
+        }
+      ],
+      "size_candidates": [
+        {
+          "text": "Download APK v0.3.1 47.72 MB · Full APK",
+          "size": "47.72 MB"
+        },
+        {
+          "text": "Download PKG v0.3.1 5.21 GB PKG",
+          "size": "5.21 GB"
+        }
+      ],
+      "download_size": "47.72 MB",
+      "obb_expected": false,
+      "emu_link": "https://dl.apkvision.org/god-of-war-sons-of-sparta/Sons-of-Sparta-PC-v0.3.1-full-apkvision.apk",
+      "direct_apk": "https://dl.apkvision.org/god-of-war-sons-of-sparta/Sons-of-Sparta-PC-v0.3.1-full-apkvision.apk",
+      "obb_link": null,
+      "data_links": [
+        {
+          "type": "PKG",
+          "role": "data",
+          "size": "5.21 GB",
+          "bytes": 5593890816,
+          "url": "https://dl.apkvision.net/god-of-war-sons-of-sparta/God-of-War-Sons-of-Sparta-apkvision.pkg",
+          "mirror": "https://dl2.apkvision.net/god-of-war-sons-of-sparta/God-of-War-Sons-of-Sparta-apkvision.pkg",
+          "verified": true,
+          "label": "Download PKG · APKVision Server 1 5.21 GB · PKG"
+        }
+      ],
+      "has_data_files": true,
+      "obb_missing": false,
+      "shots_ok": true,
+      "links_ok": true,
+      "new_game_status": true
+    },
+    {
+      "thumbnail": "https://apkvision.org/wp-content/uploads/2026/12/gravity_rush-square-140x140.png",
+      "id": 136675,
+      "title": "Gravity Rush",
+      "url": "https://apkvision.org/games/action/gravity-rush-136675/",
+      "genre": "action",
+      "edition": "Full",
+      "version": "v0.4.5",
+      "description": "Gravity Rush turns a simple fall into a way to explore an entire city. You play as Kat, a young woman who wakes up in Hekseville with no memory of her",
+      "short_description": "Gravity Rush turns a simple fall into a way to explore an entire city. You play as Kat, a young woman who wakes up in Hekseville with no memory of her",
+      "rating": {
+        "value": 4.03,
+        "votes": 39,
+        "scale": 5
+      },
+      "works_percent": {
+        "votes": 42,
+        "percent": 74
+      },
+      "developer": "Sony Computer Entertainment",
+      "min_config": {
+        "os_version": "Android 10",
+        "other_requirements": [
+          "arm64-v8a"
+        ]
+      },
+      "images": [
+        "https://img.apkvision.org/gravity-rush/gravity-rush-1.webp",
+        "https://img.apkvision.org/gravity-rush/gravity-rush-2.webp",
+        "https://img.apkvision.org/gravity-rush/gravity-rush-3.webp",
+        "https://img.apkvision.org/gravity-rush/gravity-rush-4.webp"
+      ],
+      "download_links": [
+        {
+          "label": "Download APK · APKVision Server 1 87.98 MB · Full · APK",
+          "url": "https://dl.apkvision.org/gravity-rush/Gravity-Rush-v0.4.5-full-apkvision.apk",
+          "type": "apk",
+          "file": "APK",
+          "button": "Download APK v0.4.5 87.98 MB · Full APK",
+          "verified": true,
+          "status": 200,
+          "bytes": 92253466,
+          "size": "87.98 MB"
+        },
+        {
+          "label": "Download ZIP · APKVision Server 1 1.42 GB · ZIP",
+          "url": "https://dl.apkvision.net/gravity-rush/Gravity-Rush-apkvision.zip",
+          "type": "zip",
+          "file": "ZIP",
+          "button": "Download ZIP v0.4.5 1.42 GB ZIP",
+          "verified": true,
+          "status": 200,
+          "bytes": 1522878052,
+          "size": "1.42 GB"
+        },
+        {
+          "label": "Download ZIP · APKVision Server 2 1.42 GB · ZIP",
+          "url": "https://dl2.apkvision.net/gravity-rush/Gravity-Rush-apkvision.zip",
+          "type": "zip",
+          "file": "ZIP",
+          "button": "Download ZIP v0.4.5 1.42 GB ZIP",
+          "verified": true,
+          "status": 200,
+          "bytes": 1522878052,
+          "size": "1.42 GB"
+        }
+      ],
+      "size_candidates": [
+        {
+          "text": "Download APK v0.4.5 87.98 MB · Full APK",
+          "size": "87.98 MB"
+        },
+        {
+          "text": "Download ZIP v0.4.5 1.42 GB ZIP",
+          "size": "1.42 GB"
+        }
+      ],
+      "download_size": "87.98 MB",
+      "obb_expected": false,
+      "emu_link": "https://dl.apkvision.org/gravity-rush/Gravity-Rush-v0.4.5-full-apkvision.apk",
+      "direct_apk": "https://dl.apkvision.org/gravity-rush/Gravity-Rush-v0.4.5-full-apkvision.apk",
+      "obb_link": null,
+      "data_links": [
+        {
+          "type": "ZIP",
+          "role": "data",
+          "size": "1.42 GB",
+          "bytes": 1522878052,
+          "url": "https://dl.apkvision.net/gravity-rush/Gravity-Rush-apkvision.zip",
+          "mirror": "https://dl2.apkvision.net/gravity-rush/Gravity-Rush-apkvision.zip",
+          "verified": true,
+          "label": "Download ZIP · APKVision Server 1 1.42 GB · ZIP"
+        }
+      ],
+      "has_data_files": true,
+      "obb_missing": false,
+      "shots_ok": true,
+      "links_ok": true,
+      "new_game_status": true
+    },
+    {
+      "thumbnail": "https://apkvision.org/wp-content/uploads/2026/12/Watch-Dogs-2-Icon-140x140.jpg",
+      "id": 136673,
+      "title": "Watch Dogs 2",
+      "url": "https://apkvision.org/games/action/watch-dogs-2-136673/",
+      "genre": "action",
+      "edition": "Full",
+      "version": "v1.0.6",
+      "description": "Watch Dogs 2 puts you in the shoes of Marcus Holloway, a young hacker who joins DedSec to take down ctOS 2.0, the surveillance system tracking people",
+      "short_description": "Watch Dogs 2 puts you in the shoes of Marcus Holloway, a young hacker who joins DedSec to take down ctOS 2.0, the surveillance system tracking people",
+      "rating": {
+        "value": 4.35,
+        "votes": 71,
+        "scale": 5
+      },
+      "works_percent": {
+        "votes": 207,
+        "percent": 74
+      },
+      "developer": "Ubisoft",
+      "min_config": {
+        "os_version": "Android 11",
+        "other_requirements": [
+          "arm64-v8a"
+        ]
+      },
+      "images": [
+        "https://img.apkvision.org/watch-dogs-2/watch-dogs-2-1.webp",
+        "https://img.apkvision.org/watch-dogs-2/watch-dogs-2-2.webp",
+        "https://img.apkvision.org/watch-dogs-2/watch-dogs-2-3.webp",
+        "https://img.apkvision.org/watch-dogs-2/watch-dogs-2-4.webp"
+      ],
+      "download_links": [
+        {
+          "label": "Download APK · APKVision Server 1 143.73 MB · Full · APK",
+          "url": "https://dl.apkvision.org/watch-dogs-2/Watch-Dogs-2-Port-v1.0.6-full-apkvision.apk",
+          "type": "apk",
+          "file": "APK",
+          "button": "Download APK v1.0.6 143.73 MB · Full APK",
+          "verified": true,
+          "status": 200,
+          "bytes": 150714082,
+          "size": "143.73 MB"
+        },
+        {
+          "label": "Download RAR · APKVision Server 1 28.06 GB · RAR",
+          "url": "https://dl.apkvision.net/watch-dogs-2/Watch-Dogs-2-apkvision.rar",
+          "type": "rar",
+          "file": "RAR",
+          "button": "Download RAR v1.0.6 28.06 GB RAR",
+          "verified": true,
+          "status": 200,
+          "bytes": 30132781057,
+          "size": "28.06 GB"
+        },
+        {
+          "label": "Download RAR · APKVision Server 2 28.06 GB · RAR",
+          "url": "https://dl2.apkvision.net/watch-dogs-2/Watch-Dogs-2-apkvision.rar",
+          "type": "rar",
+          "file": "RAR",
+          "button": "Download RAR v1.0.6 28.06 GB RAR",
+          "verified": true,
+          "status": 200,
+          "bytes": 30132781057,
+          "size": "28.06 GB"
+        }
+      ],
+      "size_candidates": [
+        {
+          "text": "Download APK v1.0.6 143.73 MB · Full APK",
+          "size": "143.73 MB"
+        },
+        {
+          "text": "Download RAR v1.0.6 28.06 GB RAR",
+          "size": "28.06 GB"
+        }
+      ],
+      "download_size": "143.73 MB",
+      "obb_expected": false,
+      "emu_link": "https://dl.apkvision.org/watch-dogs-2/Watch-Dogs-2-Port-v1.0.6-full-apkvision.apk",
+      "direct_apk": "https://dl.apkvision.org/watch-dogs-2/Watch-Dogs-2-Port-v1.0.6-full-apkvision.apk",
+      "obb_link": null,
+      "data_links": [
+        {
+          "type": "RAR",
+          "role": "data",
+          "size": "28.06 GB",
+          "bytes": 30132781057,
+          "url": "https://dl.apkvision.net/watch-dogs-2/Watch-Dogs-2-apkvision.rar",
+          "mirror": "https://dl2.apkvision.net/watch-dogs-2/Watch-Dogs-2-apkvision.rar",
+          "verified": true,
+          "label": "Download RAR · APKVision Server 1 28.06 GB · RAR"
+        }
+      ],
+      "has_data_files": true,
+      "obb_missing": false,
+      "shots_ok": true,
+      "links_ok": true,
+      "new_game_status": true
+    },
+    {
+      "thumbnail": "https://apkvision.org/wp-content/uploads/2026/12/god_of_war_ascension-square-140x140.png",
+      "id": 136669,
+      "title": "God of War: Ascension",
+      "url": "https://apkvision.org/games/god-of-war-ascension-136669/",
+      "genre": null,
+      "edition": "Full",
+      "version": "v1.0.3",
+      "description": "God of War: Ascension begins with Kratos in chains inside a prison built around the body of a hundred-armed giant. Then the giant starts to move. Long",
+      "short_description": "God of War: Ascension begins with Kratos in chains inside a prison built around the body of a hundred-armed giant. Then the giant starts to move. Long",
+      "rating": {
+        "value": 4.48,
+        "votes": 71,
+        "scale": 5
+      },
+      "works_percent": {
+        "votes": 233,
+        "percent": 75
+      },
+      "developer": "SCE Santa Monica Studio",
+      "min_config": {
+        "os_version": "Android 10",
+        "other_requirements": [
+          "arm64-v8a"
+        ]
+      },
+      "images": [
+        "https://img.apkvision.org/god-of-war-ascension/god-of-war-ascension-1.webp",
+        "https://img.apkvision.org/god-of-war-ascension/god-of-war-ascension-2.webp",
+        "https://img.apkvision.org/god-of-war-ascension/god-of-war-ascension-3.webp",
+        "https://img.apkvision.org/god-of-war-ascension/god-of-war-ascension-4.webp"
+      ],
+      "download_links": [
+        {
+          "label": "Download APK · APKVision Server 1 53.08 MB · Full · APK",
+          "url": "https://dl.apkvision.org/god-of-war-ascension/Ascension-Recomp-v1.0.3-full-apkvision.apk",
+          "type": "apk",
+          "file": "APK",
+          "button": "Download APK v1.0.3 53.08 MB · Full APK",
+          "verified": true,
+          "status": 200,
+          "bytes": 55659867,
+          "size": "53.08 MB"
+        },
+        {
+          "label": "Download 7Z · APKVision Server 1 33.88 GB · 7Z",
+          "url": "https://dl.apkvision.net/god-of-war-ascension/God-of-War-Ascension-apkvision.7z",
+          "type": "7z",
+          "file": "7Z",
+          "button": "Download 7Z v1.0.3 33.88 GB 7Z",
+          "verified": true,
+          "status": 200,
+          "bytes": 36377589663,
+          "size": "33.88 GB"
+        },
+        {
+          "label": "Download 7Z · APKVision Server 2 33.88 GB · 7Z",
+          "url": "https://dl2.apkvision.net/god-of-war-ascension/God-of-War-Ascension-apkvision.7z",
+          "type": "7z",
+          "file": "7Z",
+          "button": "Download 7Z v1.0.3 33.88 GB 7Z",
+          "verified": true,
+          "status": 200,
+          "bytes": 36377589663,
+          "size": "33.88 GB"
+        }
+      ],
+      "size_candidates": [
+        {
+          "text": "Download APK v1.0.3 53.08 MB · Full APK",
+          "size": "53.08 MB"
+        },
+        {
+          "text": "Download 7Z v1.0.3 33.88 GB 7Z",
+          "size": "33.88 GB"
+        }
+      ],
+      "download_size": "53.08 MB",
+      "obb_expected": false,
+      "emu_link": "https://dl.apkvision.org/god-of-war-ascension/Ascension-Recomp-v1.0.3-full-apkvision.apk",
+      "direct_apk": "https://dl.apkvision.org/god-of-war-ascension/Ascension-Recomp-v1.0.3-full-apkvision.apk",
+      "obb_link": null,
+      "data_links": [
+        {
+          "type": "7Z",
+          "role": "data",
+          "size": "33.88 GB",
+          "bytes": 36377589663,
+          "url": "https://dl.apkvision.net/god-of-war-ascension/God-of-War-Ascension-apkvision.7z",
+          "mirror": "https://dl2.apkvision.net/god-of-war-ascension/God-of-War-Ascension-apkvision.7z",
+          "verified": true,
+          "label": "Download 7Z · APKVision Server 1 33.88 GB · 7Z"
+        }
+      ],
+      "has_data_files": true,
+      "obb_missing": false,
+      "shots_ok": true,
+      "links_ok": true,
+      "new_game_status": true
+    },
+    {
+      "thumbnail": "https://apkvision.org/wp-content/uploads/2026/12/resident_evil_revelations_2-square-140x140.png",
+      "id": 136667,
+      "title": "Resident Evil Revelations 2",
+      "url": "https://apkvision.org/games/action/resident-evil-revelations-2-136667/",
+      "genre": "action",
+      "edition": "Full",
+      "version": "v1.0",
+      "description": "Resident Evil Revelations 2 is a gripping survival horror adventure that brings back fan-favorite Claire Redfield and legendary S.T.A.R.S. veteran Barry",
+      "short_description": "Resident Evil Revelations 2 is a gripping survival horror adventure that brings back fan-favorite Claire Redfield and legendary S.T.A.R.S. veteran Barry",
+      "rating": {
+        "value": 4.71,
+        "votes": 31,
+        "scale": 5
+      },
+      "works_percent": {
+        "votes": 61,
+        "percent": 85
+      },
+      "developer": "CAPCOM CO.",
+      "min_config": {
+        "os_version": "Android 10",
+        "other_requirements": [
+          "arm64-v8a"
+        ]
+      },
+      "images": [
+        "https://img.apkvision.org/resident-evil-revelations-2/resident-evil-revelations-2-1.webp",
+        "https://img.apkvision.org/resident-evil-revelations-2/resident-evil-revelations-2-2.webp",
+        "https://img.apkvision.org/resident-evil-revelations-2/resident-evil-revelations-2-3.webp",
+        "https://img.apkvision.org/resident-evil-revelations-2/resident-evil-revelations-2-4.webp"
+      ],
+      "download_links": [
+        {
+          "label": "Download APK · APKVision Server 1 19.32 MB · Full · APK",
+          "url": "https://dl.apkvision.org/resident-evil-revelations-2/Resident-Evil-Revelations-2-Port-v1.0-full-apkvision.apk",
+          "type": "apk",
+          "file": "APK",
+          "button": "Download APK v1.0 19.32 MB · Full APK",
+          "verified": true,
+          "status": 200,
+          "bytes": 20260742,
+          "size": "19.32 MB"
+        },
+        {
+          "label": "Download ZIP · APKVision Server 1 35.03 GB · ZIP",
+          "url": "https://dl.apkvision.net/resident-evil-revelations-2/ResidentEvilRevelations2-apkvision.zip",
+          "type": "zip",
+          "file": "ZIP",
+          "button": "Download ZIP v1.0 35.03 GB ZIP",
+          "verified": true,
+          "status": 200,
+          "bytes": 37613786841,
+          "size": "35.03 GB"
+        },
+        {
+          "label": "Download ZIP · APKVision Server 2 35.03 GB · ZIP",
+          "url": "https://dl2.apkvision.net/resident-evil-revelations-2/ResidentEvilRevelations2-apkvision.zip",
+          "type": "zip",
+          "file": "ZIP",
+          "button": "Download ZIP v1.0 35.03 GB ZIP",
+          "verified": true,
+          "status": 200,
+          "bytes": 37613786841,
+          "size": "35.03 GB"
+        }
+      ],
+      "size_candidates": [
+        {
+          "text": "Download APK v1.0 19.32 MB · Full APK",
+          "size": "19.32 MB"
+        },
+        {
+          "text": "Download ZIP v1.0 35.03 GB ZIP",
+          "size": "35.03 GB"
+        }
+      ],
+      "download_size": "19.32 MB",
+      "obb_expected": false,
+      "emu_link": "https://dl.apkvision.org/resident-evil-revelations-2/Resident-Evil-Revelations-2-Port-v1.0-full-apkvision.apk",
+      "direct_apk": "https://dl.apkvision.org/resident-evil-revelations-2/Resident-Evil-Revelations-2-Port-v1.0-full-apkvision.apk",
+      "obb_link": null,
+      "data_links": [
+        {
+          "type": "ZIP",
+          "role": "data",
+          "size": "35.03 GB",
+          "bytes": 37613786841,
+          "url": "https://dl.apkvision.net/resident-evil-revelations-2/ResidentEvilRevelations2-apkvision.zip",
+          "mirror": "https://dl2.apkvision.net/resident-evil-revelations-2/ResidentEvilRevelations2-apkvision.zip",
+          "verified": true,
+          "label": "Download ZIP · APKVision Server 1 35.03 GB · ZIP"
+        }
+      ],
+      "has_data_files": true,
+      "obb_missing": false,
+      "shots_ok": true,
+      "links_ok": true,
+      "new_game_status": true
+    },
     {
       "thumbnail": "https://apkvision.org/wp-content/uploads/2026/12/one_piece_burning_blood-square-140x140.jpg",
       "id": 136660,
@@ -63,7 +863,7 @@
       "obb_missing": false,
       "shots_ok": true,
       "links_ok": true,
-      "new_game_status": true
+      "new_game_status": false
     },
     {
       "thumbnail": "https://apkvision.org/wp-content/uploads/2026/12/the-amazing-spider-man-2-pc-port-140x140.webp",
@@ -161,7 +961,7 @@
       "steam_appid": null,
       "shots_ok": false,
       "links_ok": true,
-      "new_game_status": true
+      "new_game_status": false
     },
     {
       "thumbnail": "https://apkvision.org/wp-content/uploads/2026/12/Cryostasis-512-140x140.webp",
@@ -293,7 +1093,7 @@
       "obb_missing": false,
       "shots_ok": true,
       "links_ok": true,
-      "new_game_status": true
+      "new_game_status": false
     },
     {
       "thumbnail": "https://apkvision.org/wp-content/uploads/2026/12/call-of-duty-finest-hour-140x140.webp",
@@ -357,7 +1157,7 @@
       "steam_appid": 1938090,
       "shots_ok": true,
       "links_ok": true,
-      "new_game_status": true
+      "new_game_status": false
     },
     {
       "thumbnail": "https://apkvision.org/wp-content/uploads/2026/12/split_second-square-140x140.jpg",
@@ -490,7 +1290,7 @@
       "steam_appid": 297860,
       "shots_ok": true,
       "links_ok": true,
-      "new_game_status": true
+      "new_game_status": false
     },
     {
       "thumbnail": "https://apkvision.org/wp-content/uploads/2026/12/battlefield-2-modern-combat-140x140.jpg",
@@ -551,7 +1351,7 @@
       "steam_appid": null,
       "shots_ok": false,
       "links_ok": true,
-      "new_game_status": true
+      "new_game_status": false
     },
     {
       "thumbnail": "https://apkvision.org/wp-content/uploads/2026/12/bioshock_2-square-140x140.jpg",
@@ -683,7 +1483,7 @@
       "obb_missing": false,
       "shots_ok": true,
       "links_ok": true,
-      "new_game_status": true
+      "new_game_status": false
     },
     {
       "thumbnail": "https://apkvision.org/wp-content/uploads/2026/12/Witcher-EE-640-140x140.png",
@@ -804,7 +1604,7 @@
       "obb_missing": false,
       "shots_ok": true,
       "links_ok": true,
-      "new_game_status": true
+      "new_game_status": false
     },
     {
       "thumbnail": "https://apkvision.org/wp-content/uploads/2026/12/1a25834cc7f20d1f0ca737bbbdb15fdd-140x140.jpg",
@@ -904,7 +1704,7 @@
       "obb_missing": false,
       "shots_ok": true,
       "links_ok": true,
-      "new_game_status": true
+      "new_game_status": false
     },
     {
       "thumbnail": "https://apkvision.org/wp-content/uploads/2026/12/17333-1666081380-140x140.jpg",
