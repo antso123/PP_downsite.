@@ -349,7 +349,7 @@
         {
           "label": "Download PKG · APKVision Server 1 5.21 GB · PKG",
           "url": "https://dl.apkvision.net/god-of-war-sons-of-sparta/God-of-War-Sons-of-Sparta-apkvision.pkg",
-          "type": "pkg",
+          "type": "other",
           "file": "PKG",
           "button": "Download PKG v0.3.1 5.21 GB PKG",
           "verified": true,
