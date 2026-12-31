@@ -1,7 +1,370 @@
 {
   "source": "https://apkvision.org/ports/",
-  "total_games": 468,
+  "total_games": 472,
   "games": [
+    {
+      "thumbnail": "https://apkvision.org/wp-content/uploads/2026/12/castlevania_lords_of_shadow_2-square-140x140.jpg",
+      "id": 136695,
+      "title": "Castlevania: Lords of Shadow 2",
+      "url": "https://apkvision.org/games/action/castlevania-lords-of-shadow-2-136695/",
+      "genre": "action",
+      "edition": "Full",
+      "version": "v1.0",
+      "description": "Castlevania: Lords of Shadow 2 is a dark and epic action-adventure that puts you in the role of Dracula himself, the legendary Lord of Darkness, who",
+      "short_description": "Castlevania: Lords of Shadow 2 is a dark and epic action-adventure that puts you in the role of Dracula himself, the legendary Lord of Darkness, who",
+      "rating": {
+        "value": 4.19,
+        "votes": 42,
+        "scale": 5
+      },
+      "works_percent": {
+        "votes": 0,
+        "percent": 0
+      },
+      "developer": "KONAMI",
+      "min_config": {
+        "os_version": "Android 8",
+        "other_requirements": [
+          "arm64-v8a"
+        ]
+      },
+      "images": [
+        "https://img.apkvision.org/castlevania-lords-of-shadow-2/castlevania-lords-of-shadow-2-1.webp",
+        "https://img.apkvision.org/castlevania-lords-of-shadow-2/castlevania-lords-of-shadow-2-2.webp",
+        "https://img.apkvision.org/castlevania-lords-of-shadow-2/castlevania-lords-of-shadow-2-3.webp",
+        "https://img.apkvision.org/castlevania-lords-of-shadow-2/castlevania-lords-of-shadow-2-4.webp"
+      ],
+      "download_links": [
+        {
+          "label": "Download APK · APKVision Server 1 26.17 MB · Full · APK",
+          "url": "https://dl.apkvision.org/castlevania-lords-of-shadow-2/Castlevania-Lords-of-Shadow-2-v1.1-full-apkvision.apk?v=d82508af766449b8",
+          "type": "apk",
+          "file": "APK",
+          "button": "Download APK v1.1 26.17 MB · Full APK",
+          "verified": true,
+          "status": 200,
+          "bytes": 27445995,
+          "size": "26.17 MB"
+        },
+        {
+          "label": "Download ZIP · APKVision Server 1 7.59 GB · ZIP",
+          "url": "https://dl.apkvision.net/castlevania-lords-of-shadow-2/Castlevania-Lords-of-Shadow-2-apkvision.zip",
+          "type": "zip",
+          "file": "ZIP",
+          "button": "Download ZIP v1.1 7.59 GB ZIP",
+          "verified": true,
+          "status": 200,
+          "bytes": 8154545918,
+          "size": "7.59 GB"
+        },
+        {
+          "label": "Download ZIP · APKVision Server 2 7.59 GB · ZIP",
+          "url": "https://dl2.apkvision.net/castlevania-lords-of-shadow-2/Castlevania-Lords-of-Shadow-2-apkvision.zip",
+          "type": "zip",
+          "file": "ZIP",
+          "button": "Download ZIP v1.1 7.59 GB ZIP",
+          "verified": true,
+          "status": 200,
+          "bytes": 8154545918,
+          "size": "7.59 GB"
+        }
+      ],
+      "size_candidates": [
+        {
+          "text": "Download APK v1.1 26.17 MB · Full APK",
+          "size": "26.17 MB"
+        },
+        {
+          "text": "Download ZIP v1.1 7.59 GB ZIP",
+          "size": "7.59 GB"
+        }
+      ],
+      "download_size": "26.17 MB",
+      "obb_expected": false,
+      "emu_link": "https://dl.apkvision.org/castlevania-lords-of-shadow-2/Castlevania-Lords-of-Shadow-2-v1.1-full-apkvision.apk?v=d82508af766449b8",
+      "direct_apk": "https://dl.apkvision.org/castlevania-lords-of-shadow-2/Castlevania-Lords-of-Shadow-2-v1.1-full-apkvision.apk?v=d82508af766449b8",
+      "obb_link": null,
+      "data_links": [
+        {
+          "type": "ZIP",
+          "role": "data",
+          "size": "7.59 GB",
+          "bytes": 8154545918,
+          "url": "https://dl.apkvision.net/castlevania-lords-of-shadow-2/Castlevania-Lords-of-Shadow-2-apkvision.zip",
+          "mirror": "https://dl2.apkvision.net/castlevania-lords-of-shadow-2/Castlevania-Lords-of-Shadow-2-apkvision.zip",
+          "verified": true,
+          "label": "Download ZIP · APKVision Server 1 7.59 GB · ZIP"
+        }
+      ],
+      "has_data_files": true,
+      "obb_missing": false,
+      "shots_ok": true,
+      "links_ok": true,
+      "new_game_status": true
+    },
+    {
+      "thumbnail": "https://apkvision.org/wp-content/uploads/2026/12/Galvan-140x140.png",
+      "id": 136693,
+      "title": "Ben 10: Galvan",
+      "url": "https://apkvision.org/games/action/ben-10-galvan-136693/",
+      "genre": "action",
+      "edition": "Full",
+      "version": "v12.4.6",
+      "description": "Ben 10: Galvan puts the Omnitrix on your wrist and gives you an open city to explore as Ben Tennyson. Dial up Heatblast, rocket above the rooftops, and",
+      "short_description": "Ben 10: Galvan puts the Omnitrix on your wrist and gives you an open city to explore as Ben Tennyson. Dial up Heatblast, rocket above the rooftops, and",
+      "rating": {
+        "value": 4.25,
+        "votes": 76,
+        "scale": 5
+      },
+      "works_percent": {
+        "votes": 354,
+        "percent": 64
+      },
+      "developer": "Haez",
+      "min_config": {
+        "os_version": "Android 10",
+        "other_requirements": [
+          "arm64-v8a"
+        ]
+      },
+      "images": [
+        "https://img.apkvision.org/ben-10-galvan/ben-10-galvan-1.webp",
+        "https://img.apkvision.org/ben-10-galvan/ben-10-galvan-2.webp",
+        "https://img.apkvision.org/ben-10-galvan/ben-10-galvan-3.webp",
+        "https://img.apkvision.org/ben-10-galvan/ben-10-galvan-4.webp"
+      ],
+      "download_links": [
+        {
+          "label": "Download APK · APKVision Server 1 11.94 MB · Full · APK",
+          "url": "https://dl.apkvision.org/ben-10-galvan/Ben-10-Galvan-v12.4.6-full-apkvision.apk",
+          "type": "apk",
+          "file": "APK",
+          "button": "Download APK v12.4.6 11.94 MB · Full APK",
+          "verified": true,
+          "status": 200,
+          "bytes": 12525024,
+          "size": "11.94 MB"
+        },
+        {
+          "label": "Download 7Z · APKVision Server 1 2.5 GB · 7Z",
+          "url": "https://dl.apkvision.net/ben-10-galvan/Galvan-apkvision.7z",
+          "type": "7z",
+          "file": "7Z",
+          "button": "Download 7Z v12.4.6 2.5 GB 7Z",
+          "verified": true,
+          "status": 200,
+          "bytes": 2684760377,
+          "size": "2.5 GB"
+        },
+        {
+          "label": "Download 7Z · APKVision Server 2 2.5 GB · 7Z",
+          "url": "https://dl2.apkvision.net/ben-10-galvan/Galvan-apkvision.7z",
+          "type": "7z",
+          "file": "7Z",
+          "button": "Download 7Z v12.4.6 2.5 GB 7Z",
+          "verified": true,
+          "status": 200,
+          "bytes": 2684760377,
+          "size": "2.5 GB"
+        }
+      ],
+      "size_candidates": [
+        {
+          "text": "Download APK v12.4.6 11.94 MB · Full APK",
+          "size": "11.94 MB"
+        },
+        {
+          "text": "Download 7Z v12.4.6 2.5 GB 7Z",
+          "size": "2.5 GB"
+        }
+      ],
+      "download_size": "11.94 MB",
+      "obb_expected": false,
+      "emu_link": "https://dl.apkvision.org/ben-10-galvan/Ben-10-Galvan-v12.4.6-full-apkvision.apk",
+      "direct_apk": "https://dl.apkvision.org/ben-10-galvan/Ben-10-Galvan-v12.4.6-full-apkvision.apk",
+      "obb_link": null,
+      "data_links": [
+        {
+          "type": "7Z",
+          "role": "data",
+          "size": "2.5 GB",
+          "bytes": 2684760377,
+          "url": "https://dl.apkvision.net/ben-10-galvan/Galvan-apkvision.7z",
+          "mirror": "https://dl2.apkvision.net/ben-10-galvan/Galvan-apkvision.7z",
+          "verified": true,
+          "label": "Download 7Z · APKVision Server 1 2.5 GB · 7Z"
+        }
+      ],
+      "has_data_files": true,
+      "obb_missing": false,
+      "shots_ok": true,
+      "links_ok": true,
+      "new_game_status": true
+    },
+    {
+      "thumbnail": "https://apkvision.org/wp-content/uploads/2026/12/Dantes-Inferno-Icon-140x140.jpg",
+      "id": 136690,
+      "title": "Dante’s Inferno",
+      "url": "https://apkvision.org/games/action/dantes-inferno-136690/",
+      "genre": "action",
+      "edition": "Full",
+      "version": "v1.0.31",
+      "description": "Dante’s Inferno follows a crusader who returns home to find Beatrice murdered and her soul in Lucifer’s grasp. To bring her back, Dante must defeat Death,",
+      "short_description": "Dante’s Inferno follows a crusader who returns home to find Beatrice murdered and her soul in Lucifer’s grasp. To bring her back, Dante must defeat Death,",
+      "rating": {
+        "value": 4.62,
+        "votes": 65,
+        "scale": 5
+      },
+      "works_percent": {
+        "votes": 137,
+        "percent": 77
+      },
+      "developer": "Visceral Games",
+      "min_config": {
+        "os_version": "Android 8",
+        "other_requirements": [
+          "arm64-v8a"
+        ]
+      },
+      "images": [
+        "https://img.apkvision.org/dantes-inferno/dantes-inferno-1.webp",
+        "https://img.apkvision.org/dantes-inferno/dantes-inferno-2.webp",
+        "https://img.apkvision.org/dantes-inferno/dantes-inferno-3.webp",
+        "https://img.apkvision.org/dantes-inferno/dantes-inferno-4.webp"
+      ],
+      "download_links": [
+        {
+          "label": "Download APK · APKVision Server 1 39.57 MB · Full · APK",
+          "url": "https://dl.apkvision.org/dantes-inferno/Dantes-Inferno-v1.0.31-full-apkvision.apk",
+          "type": "apk",
+          "file": "APK",
+          "button": "Download APK v1.0.31 39.57 MB · Full APK",
+          "verified": true,
+          "status": 200,
+          "bytes": 41487887,
+          "size": "39.57 MB"
+        },
+        {
+          "label": "Download 7Z · APKVision Server 1 4.69 GB · 7Z",
+          "url": "https://dl.apkvision.net/dantes-inferno/Dantes-Inferno-apkvision.7z",
+          "type": "7z",
+          "file": "7Z",
+          "button": "Download 7Z v1.0.31 4.69 GB 7Z",
+          "verified": true,
+          "status": 200,
+          "bytes": 5032089402,
+          "size": "4.69 GB"
+        },
+        {
+          "label": "Download 7Z · APKVision Server 2 4.69 GB · 7Z",
+          "url": "https://dl2.apkvision.net/dantes-inferno/Dantes-Inferno-apkvision.7z",
+          "type": "7z",
+          "file": "7Z",
+          "button": "Download 7Z v1.0.31 4.69 GB 7Z",
+          "verified": true,
+          "status": 200,
+          "bytes": 5032089402,
+          "size": "4.69 GB"
+        }
+      ],
+      "size_candidates": [
+        {
+          "text": "Download APK v1.0.31 39.57 MB · Full APK",
+          "size": "39.57 MB"
+        },
+        {
+          "text": "Download 7Z v1.0.31 4.69 GB 7Z",
+          "size": "4.69 GB"
+        }
+      ],
+      "download_size": "39.57 MB",
+      "obb_expected": false,
+      "emu_link": "https://dl.apkvision.org/dantes-inferno/Dantes-Inferno-v1.0.31-full-apkvision.apk",
+      "direct_apk": "https://dl.apkvision.org/dantes-inferno/Dantes-Inferno-v1.0.31-full-apkvision.apk",
+      "obb_link": null,
+      "data_links": [
+        {
+          "type": "7Z",
+          "role": "data",
+          "size": "4.69 GB",
+          "bytes": 5032089402,
+          "url": "https://dl.apkvision.net/dantes-inferno/Dantes-Inferno-apkvision.7z",
+          "mirror": "https://dl2.apkvision.net/dantes-inferno/Dantes-Inferno-apkvision.7z",
+          "verified": true,
+          "label": "Download 7Z · APKVision Server 1 4.69 GB · 7Z"
+        }
+      ],
+      "has_data_files": true,
+      "obb_missing": false,
+      "shots_ok": true,
+      "links_ok": true,
+      "new_game_status": true
+    },
+    {
+      "thumbnail": "https://apkvision.org/wp-content/uploads/2026/12/Samurai-Jack-Icon-140x140.jpg",
+      "id": 136687,
+      "title": "Samurai Jack: Battle Through Time",
+      "url": "https://apkvision.org/games/action/samurai-jack-battle-through-time-136687/",
+      "genre": "action",
+      "edition": "Full",
+      "version": "v1.6.0.2",
+      "description": "Samurai Jack: Battle Through Time begins just as Jack is about to make it home. With one last trick, Aku traps him between moments in time, forcing him to",
+      "short_description": "Samurai Jack: Battle Through Time begins just as Jack is about to make it home. With one last trick, Aku traps him between moments in time, forcing him to",
+      "rating": {
+        "value": 4.37,
+        "votes": 89,
+        "scale": 5
+      },
+      "works_percent": {
+        "votes": 71,
+        "percent": 87
+      },
+      "developer": "Soleil Ltd.",
+      "min_config": {
+        "os_version": "Android 8",
+        "other_requirements": [
+          "arm64-v8a"
+        ]
+      },
+      "images": [
+        "https://img.apkvision.org/samurai-jack-battle-through-time/samurai-jack-battle-through-time-1.webp",
+        "https://img.apkvision.org/samurai-jack-battle-through-time/samurai-jack-battle-through-time-2.webp",
+        "https://img.apkvision.org/samurai-jack-battle-through-time/samurai-jack-battle-through-time-3.webp",
+        "https://img.apkvision.org/samurai-jack-battle-through-time/samurai-jack-battle-through-time-4.webp"
+      ],
+      "download_links": [
+        {
+          "label": "Download APK · APKVision Server 1 2.33 GB · Full · APK",
+          "url": "https://dl.apkvision.org/samurai-jack-battle-through-time/Samurai-Jack-v1.6.0.2-full-apkvision.apk",
+          "type": "apk",
+          "file": "APK",
+          "button": "Download APK v1.6.0.2 2.33 GB · Full APK",
+          "verified": true,
+          "status": 200,
+          "bytes": 2504715514,
+          "size": "2.33 GB"
+        }
+      ],
+      "size_candidates": [
+        {
+          "text": "Download APK v1.6.0.2 2.33 GB · Full APK",
+          "size": "2.33 GB"
+        }
+      ],
+      "download_size": "2.33 GB",
+      "obb_expected": false,
+      "emu_link": "https://dl.apkvision.org/samurai-jack-battle-through-time/Samurai-Jack-v1.6.0.2-full-apkvision.apk",
+      "direct_apk": "https://dl.apkvision.org/samurai-jack-battle-through-time/Samurai-Jack-v1.6.0.2-full-apkvision.apk",
+      "obb_link": null,
+      "data_links": [],
+      "has_data_files": false,
+      "obb_missing": false,
+      "shots_ok": true,
+      "links_ok": true,
+      "new_game_status": true
+    },
     {
       "thumbnail": "https://apkvision.org/wp-content/uploads/2026/12/01-PlayStation-PS4-512-140x140.jpg",
       "id": 136685,
@@ -100,7 +463,7 @@
       "obb_missing": false,
       "shots_ok": true,
       "links_ok": true,
-      "new_game_status": true
+      "new_game_status": false
     },
     {
       "thumbnail": "https://apkvision.org/wp-content/uploads/2026/12/2636465-sonic-all-stars-racing-transformed-ps-vita-front-cover-140x140.jpg",
@@ -200,7 +563,7 @@
       "obb_missing": false,
       "shots_ok": true,
       "links_ok": true,
-      "new_game_status": true
+      "new_game_status": false
     },
     {
       "thumbnail": "https://apkvision.org/wp-content/uploads/2026/12/Call-of-Duty-Deluxe-Edition-140x140.webp",
@@ -300,7 +663,7 @@
       "obb_missing": false,
       "shots_ok": true,
       "links_ok": true,
-      "new_game_status": true
+      "new_game_status": false
     },
     {
       "thumbnail": "https://apkvision.org/wp-content/uploads/2026/12/7260437aae9056d5bd34225e4fce98ca8bb0ef1cd8e6471f-140x140.webp",
@@ -400,7 +763,7 @@
       "obb_missing": false,
       "shots_ok": true,
       "links_ok": true,
-      "new_game_status": true
+      "new_game_status": false
     },
     {
       "thumbnail": "https://apkvision.org/wp-content/uploads/2026/12/gravity_rush-square-140x140.png",
@@ -500,7 +863,7 @@
       "obb_missing": false,
       "shots_ok": true,
       "links_ok": true,
-      "new_game_status": true
+      "new_game_status": false
     },
     {
       "thumbnail": "https://apkvision.org/wp-content/uploads/2026/12/Watch-Dogs-2-Icon-140x140.jpg",
@@ -600,7 +963,7 @@
       "obb_missing": false,
       "shots_ok": true,
       "links_ok": true,
-      "new_game_status": true
+      "new_game_status": false
     },
     {
       "thumbnail": "https://apkvision.org/wp-content/uploads/2026/12/god_of_war_ascension-square-140x140.png",
@@ -700,7 +1063,7 @@
       "obb_missing": false,
       "shots_ok": true,
       "links_ok": true,
-      "new_game_status": true
+      "new_game_status": false
     },
     {
       "thumbnail": "https://apkvision.org/wp-content/uploads/2026/12/resident_evil_revelations_2-square-140x140.png",
@@ -800,7 +1163,7 @@
       "obb_missing": false,
       "shots_ok": true,
       "links_ok": true,
-      "new_game_status": true
+      "new_game_status": false
     },
     {
       "thumbnail": "https://apkvision.org/wp-content/uploads/2026/12/one_piece_burning_blood-square-140x140.jpg",
