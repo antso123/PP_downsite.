@@ -1,7 +1,70 @@
 {
   "source": "https://apkvision.org/ports/",
-  "total_games": 487,
+  "total_games": 488,
   "games": [
+    {
+      "thumbnail": "https://apkvision.org/wp-content/uploads/2027/01/risk_of_rain_2-square-140x140.jpg",
+      "id": 136727,
+      "title": "Risk of Rain 2",
+      "url": "https://apkvision.org/games/action/risk-of-rain-2-136727/",
+      "genre": "action",
+      "edition": "Full",
+      "version": "v1.5.1",
+      "description": "Risk of Rain 2 is a fast-paced third-person roguelike shooter that throws you onto a mysterious alien planet teeming with hostile creatures, bizarre",
+      "short_description": "Risk of Rain 2 is a fast-paced third-person roguelike shooter that throws you onto a mysterious alien planet teeming with hostile creatures, bizarre",
+      "rating": {
+        "value": 4.25,
+        "votes": 88,
+        "scale": 5
+      },
+      "works_percent": {
+        "votes": 91,
+        "percent": 70
+      },
+      "developer": "Hopoo Games",
+      "min_config": {
+        "os_version": "Android 9",
+        "other_requirements": [
+          "arm64-v8a"
+        ]
+      },
+      "images": [
+        "https://img.apkvision.org/risk-of-rain-2/risk-of-rain-2-1.webp",
+        "https://img.apkvision.org/risk-of-rain-2/risk-of-rain-2-2.webp",
+        "https://img.apkvision.org/risk-of-rain-2/risk-of-rain-2-3.webp",
+        "https://img.apkvision.org/risk-of-rain-2/risk-of-rain-2-4.webp"
+      ],
+      "download_links": [
+        {
+          "label": "Download APK · APKVision Server 1 3.19 GB · Full · APK",
+          "url": "https://dl.apkvision.org/risk-of-rain-2/Risk-of-Rain-2-v1.5.1-full-apkvision.apk",
+          "type": "apk",
+          "file": "APK",
+          "button": "Download APK v1.5.1 3.19 GB · Full APK",
+          "verified": true,
+          "status": 200,
+          "bytes": 3422957112,
+          "size": "3.19 GB"
+        }
+      ],
+      "size_candidates": [
+        {
+          "text": "Download APK v1.5.1 3.19 GB · Full APK",
+          "size": "3.19 GB"
+        }
+      ],
+      "download_size": "3.19 GB",
+      "obb_expected": false,
+      "emu_link": "https://dl.apkvision.org/risk-of-rain-2/Risk-of-Rain-2-v1.5.1-full-apkvision.apk",
+      "direct_apk": "https://dl.apkvision.org/risk-of-rain-2/Risk-of-Rain-2-v1.5.1-full-apkvision.apk",
+      "obb_link": null,
+      "data_links": [],
+      "has_data_files": false,
+      "obb_missing": false,
+      "shots_ok": true,
+      "links_ok": true,
+      "new_game_status": true
+    },
     {
       "thumbnail": "https://apkvision.org/wp-content/uploads/2026/12/2048x2048bb-2-140x140.png",
       "id": 136698,
@@ -9,17 +72,17 @@
       "url": "https://apkvision.org/games/journey-136698/",
       "genre": null,
       "edition": "Full",
-      "version": "v1.0.3.1",
+      "version": "v1.0.3.3",
       "description": "Journey is a breathtaking adventure that takes you on an unforgettable journey through a vast, mysterious world buried beneath endless golden sands.",
       "short_description": "Journey is a breathtaking adventure that takes you on an unforgettable journey through a vast, mysterious world buried beneath endless golden sands.",
       "rating": {
-        "value": 4.68,
-        "votes": 76,
+        "value": 4.66,
+        "votes": 98,
         "scale": 5
       },
       "works_percent": {
-        "votes": 60,
-        "percent": 77
+        "votes": 50,
+        "percent": 84
       },
       "developer": "thatgamecompany",
       "min_config": {
@@ -36,34 +99,34 @@
       ],
       "download_links": [
         {
-          "label": "Download APK · APKVision Server 1 752.38 MB · Full · APK",
-          "url": "https://dl.apkvision.org/journey/Journey-v1.0.3.1-full-apkvision.apk",
+          "label": "Download APK · APKVision Server 1 752.46 MB · Full · APK",
+          "url": "https://dl.apkvision.org/journey/Journey-v1.0.3.3-full-apkvision.apk",
           "type": "apk",
           "file": "APK",
-          "button": "Download APK v1.0.3.1 752.38 MB · Full APK",
+          "button": "Download APK v1.0.3.3 752.46 MB · Full APK",
           "verified": true,
           "status": 200,
-          "bytes": 788927128,
-          "size": "752.38 MB"
+          "bytes": 789008392,
+          "size": "752.46 MB"
         }
       ],
       "size_candidates": [
         {
-          "text": "Download APK v1.0.3.1 752.38 MB · Full APK",
-          "size": "752.38 MB"
+          "text": "Download APK v1.0.3.3 752.46 MB · Full APK",
+          "size": "752.46 MB"
         }
       ],
-      "download_size": "752.38 MB",
+      "download_size": "752.46 MB",
       "obb_expected": false,
-      "emu_link": "https://dl.apkvision.org/journey/Journey-v1.0.3.1-full-apkvision.apk",
-      "direct_apk": "https://dl.apkvision.org/journey/Journey-v1.0.3.1-full-apkvision.apk",
+      "emu_link": "https://dl.apkvision.org/journey/Journey-v1.0.3.3-full-apkvision.apk",
+      "direct_apk": "https://dl.apkvision.org/journey/Journey-v1.0.3.3-full-apkvision.apk",
       "obb_link": null,
       "data_links": [],
       "has_data_files": false,
       "obb_missing": false,
       "shots_ok": true,
       "links_ok": true,
-      "new_game_status": true
+      "new_game_status": false
     },
     {
       "thumbnail": "https://apkvision.org/wp-content/uploads/2026/12/need_for_speed_prostreet-square-140x140.png",
@@ -182,7 +245,7 @@
       "obb_missing": false,
       "shots_ok": true,
       "links_ok": true,
-      "new_game_status": true
+      "new_game_status": false
     },
     {
       "thumbnail": "https://apkvision.org/wp-content/uploads/2026/12/dino-crisis-3-140x140.jpg",
@@ -243,7 +306,7 @@
       "steam_appid": null,
       "shots_ok": false,
       "links_ok": true,
-      "new_game_status": true
+      "new_game_status": false
     },
     {
       "thumbnail": "https://apkvision.org/wp-content/uploads/2026/12/lotr-the-return-of-the-king-136522-square-140x140.png",
@@ -304,7 +367,7 @@
       "steam_appid": null,
       "shots_ok": false,
       "links_ok": true,
-      "new_game_status": true
+      "new_game_status": false
     },
     {
       "thumbnail": "https://apkvision.org/wp-content/uploads/2026/12/p-t-140x140.jpg",
@@ -367,7 +430,7 @@
       "obb_missing": false,
       "shots_ok": true,
       "links_ok": true,
-      "new_game_status": true
+      "new_game_status": false
     },
     {
       "thumbnail": "https://apkvision.org/wp-content/uploads/2026/12/XIII_Logo-140x140.png",
@@ -466,7 +529,7 @@
       "obb_missing": false,
       "shots_ok": true,
       "links_ok": true,
-      "new_game_status": true
+      "new_game_status": false
     },
     {
       "thumbnail": "https://apkvision.org/wp-content/uploads/2026/12/tsukihime-a-piece-of-blue-glass-moon-140x140.jpg",
@@ -527,7 +590,7 @@
       "steam_appid": null,
       "shots_ok": false,
       "links_ok": true,
-      "new_game_status": true
+      "new_game_status": false
     },
     {
       "thumbnail": "https://apkvision.org/wp-content/uploads/2026/12/witch-on-the-holy-night-140x140.avif",
@@ -591,7 +654,7 @@
       "steam_appid": 2052410,
       "shots_ok": true,
       "links_ok": true,
-      "new_game_status": true
+      "new_game_status": false
     },
     {
       "thumbnail": "https://apkvision.org/wp-content/uploads/2026/12/breath-of-fire-iii-140x140.png",
@@ -648,7 +711,7 @@
       "steam_appid": null,
       "shots_ok": false,
       "links_ok": true,
-      "new_game_status": true
+      "new_game_status": false
     },
     {
       "thumbnail": "https://apkvision.org/wp-content/uploads/2026/12/harvest-moon-magical-melody-140x140.webp",
@@ -709,7 +772,7 @@
       "steam_appid": null,
       "shots_ok": false,
       "links_ok": true,
-      "new_game_status": true
+      "new_game_status": false
     },
     {
       "thumbnail": "https://apkvision.org/wp-content/uploads/2026/12/rain-debt-square-70b05443e9fe-q92-140x140.jpg",
@@ -773,7 +836,7 @@
       "steam_appid": 4385520,
       "shots_ok": true,
       "links_ok": true,
-      "new_game_status": true
+      "new_game_status": false
     },
     {
       "thumbnail": "https://apkvision.org/wp-content/uploads/2026/12/sid-meiers-simgolf-140x140.jpg",
@@ -835,7 +898,7 @@
       "steam_appid": null,
       "shots_ok": false,
       "links_ok": true,
-      "new_game_status": true
+      "new_game_status": false
     },
     {
       "thumbnail": "https://apkvision.org/wp-content/uploads/2026/12/call-of-duty-2-big-red-one-140x140.jpg",
@@ -899,7 +962,7 @@
       "steam_appid": 2630,
       "shots_ok": true,
       "links_ok": true,
-      "new_game_status": true
+      "new_game_status": false
     },
     {
       "thumbnail": "https://apkvision.org/wp-content/uploads/2025/09/hollow-knight-silksong-140x140.jpg",
@@ -989,7 +1052,7 @@
       "obb_missing": false,
       "shots_ok": true,
       "links_ok": true,
-      "new_game_status": true
+      "new_game_status": false
     },
     {
       "thumbnail": "https://apkvision.org/wp-content/uploads/2022/05/hollow-knight-mobile-1-140x140.png",
@@ -1068,7 +1131,7 @@
       "obb_missing": false,
       "shots_ok": true,
       "links_ok": true,
-      "new_game_status": true
+      "new_game_status": false
     },
     {
       "thumbnail": "https://apkvision.org/wp-content/uploads/2026/12/castlevania_lords_of_shadow_2-square-140x140.jpg",
@@ -10703,17 +10766,17 @@
       "url": "https://apkvision.org/games/strategy/mewgenics-apk-136069/",
       "genre": "strategy",
       "edition": "Full",
-      "version": "v1.1H",
+      "version": "v1.1R",
       "description": "Mewgenics is a turn-based tactical roguelite RPG that combines strategic combat, cat breeding, and dark humor in a bizarre world full of strange creatures",
       "short_description": "Mewgenics is a turn-based tactical roguelite RPG that combines strategic combat, cat breeding, and dark humor in a bizarre world full of strange creatures",
       "rating": {
-        "value": 3.77,
-        "votes": 209,
+        "value": 3.8,
+        "votes": 226,
         "scale": 5
       },
       "works_percent": {
-        "votes": 6,
-        "percent": 83
+        "votes": 36,
+        "percent": 75
       },
       "developer": "Edmund McMillen",
       "min_config": {
@@ -17625,22 +17688,22 @@
       ],
       "download_links": [
         {
-          "label": "Download APK · APKVision Server 1 45.66 MB · Full · APK",
-          "url": "https://dl.apkvision.org/lost-odyssey/Lost-Odyssey-Recomp-v1.2.3-apkvision.apk",
+          "label": "Download APK · APKVision Server 1 45.67 MB · Full · APK",
+          "url": "https://dl.apkvision.org/lost-odyssey/Lost-Odyssey-Recomp-v1.2.8-apkvision.apk",
           "type": "apk",
           "file": "APK",
-          "button": "Download APK v1.2.3 45.66 MB · Full APK",
+          "button": "Download APK v1.2.8 45.67 MB · Full APK",
           "verified": true,
           "status": 200,
-          "bytes": 47873422,
-          "size": "45.66 MB"
+          "bytes": 47885710,
+          "size": "45.67 MB"
         },
         {
           "label": "Download OBB / Cache · Google Drive 17 Gb · OBB",
           "url": "https://drive.google.com/file/d/1CyrGQ9epsPNGzn1OkqIQS3y8NUg9BBBm/view",
           "type": "obb",
           "file": "OBB",
-          "button": "Download OBB/Cache v1.2.3 17 Gb OBB",
+          "button": "Download OBB/Cache v1.2.8 17 Gb OBB",
           "verified": false,
           "status": 404,
           "bytes": null,
@@ -17649,18 +17712,18 @@
       ],
       "size_candidates": [
         {
-          "text": "Download APK v1.2.3 45.66 MB · Full APK",
-          "size": "45.66 MB"
+          "text": "Download APK v1.2.8 45.67 MB · Full APK",
+          "size": "45.67 MB"
         },
         {
-          "text-obb": "Download OBB/Cache v1.2.3 17 Gb OBB",
+          "text-obb": "Download OBB/Cache v1.2.8 17 Gb OBB",
           "size-obb": "17 Gb"
         }
       ],
-      "download_size": "45.66 MB",
+      "download_size": "45.67 MB",
       "obb_expected": true,
-      "emu_link": "https://dl.apkvision.org/lost-odyssey/Lost-Odyssey-Recomp-v1.2.3-apkvision.apk",
-      "direct_apk": "https://dl.apkvision.org/lost-odyssey/Lost-Odyssey-Recomp-v1.2.3-apkvision.apk",
+      "emu_link": "https://dl.apkvision.org/lost-odyssey/Lost-Odyssey-Recomp-v1.2.8-apkvision.apk",
+      "direct_apk": "https://dl.apkvision.org/lost-odyssey/Lost-Odyssey-Recomp-v1.2.8-apkvision.apk",
       "obb_link": null,
       "data_links": [
         {
@@ -32929,22 +32992,22 @@
       ],
       "download_links": [
         {
-          "label": "Download APK · APKVision Server 1 104.75 MB · Full · APK",
-          "url": "https://dl.apkvision.org/forza-horizon-2/Forza-Horizon-2-v0.4.5-full-apkvision.apk",
+          "label": "Download APK · APKVision Server 1 105.67 MB · Full · APK",
+          "url": "https://dl.apkvision.org/forza-horizon-2/Forza-Horizon-2-v0.6.0-apkvision.apk",
           "type": "apk",
           "file": "APK",
-          "button": "Download APK v0.4.5 104.75 MB · Full APK",
+          "button": "Download APK v0.6.0 105.67 MB · Full APK",
           "verified": true,
           "status": 200,
-          "bytes": 109835607,
-          "size": "104.75 MB"
+          "bytes": 110806937,
+          "size": "105.67 MB"
         },
         {
           "label": "Download OBB / Cache · Pixeldrain 8.74 GB · OBB",
           "url": "https://pixeldrain.com/u/g5Vo2e9k",
           "type": "obb",
           "file": "OBB",
-          "button": "Download OBB/Cache v0.4.5 8.74 GB OBB",
+          "button": "Download OBB/Cache v0.6.0 8.74 GB OBB",
           "verified": false,
           "status": 404,
           "bytes": null,
@@ -32953,18 +33016,18 @@
       ],
       "size_candidates": [
         {
-          "text": "Download APK v0.4.5 104.75 MB · Full APK",
-          "size": "104.75 MB"
+          "text": "Download APK v0.6.0 105.67 MB · Full APK",
+          "size": "105.67 MB"
         },
         {
-          "text-obb": "Download OBB/Cache v0.4.5 8.74 GB OBB",
+          "text-obb": "Download OBB/Cache v0.6.0 8.74 GB OBB",
           "size-obb": "8.74 GB"
         }
       ],
-      "download_size": "104.75 MB",
+      "download_size": "105.67 MB",
       "obb_expected": true,
-      "emu_link": "https://dl.apkvision.org/forza-horizon-2/Forza-Horizon-2-v0.4.5-full-apkvision.apk",
-      "direct_apk": "https://dl.apkvision.org/forza-horizon-2/Forza-Horizon-2-v0.4.5-full-apkvision.apk",
+      "emu_link": "https://dl.apkvision.org/forza-horizon-2/Forza-Horizon-2-v0.6.0-apkvision.apk",
+      "direct_apk": "https://dl.apkvision.org/forza-horizon-2/Forza-Horizon-2-v0.6.0-apkvision.apk",
       "obb_link": null,
       "data_links": [
         {
